@@ -1,0 +1,46 @@
+land_class,scenario,model,change_ha
+Cropland,SSP1,Chen,456952.0
+Cropland,SSP1,Zhang,-1144348.197033534
+Cropland,SSP1,Woodman,-123.07117644846588
+Cropland,SSP2,Chen,851431.0
+Cropland,SSP2,Zhang,-230803.3672386869
+Cropland,SSP2,Woodman,-4067.9287607700826
+Cropland,SSP3,Chen,1161111.0
+Cropland,SSP3,Zhang,-223409.0745691003
+Cropland,SSP3,Woodman,48392.42952350469
+Cropland,SSP4,Chen,990658.0
+Cropland,SSP4,Zhang,-264056.81461764546
+Cropland,SSP4,Woodman,53960.446774534124
+Cropland,SSP5,Chen,1856930.0
+Cropland,SSP5,Zhang,-214490.1177812917
+Cropland,SSP5,Woodman,-2117.8835427114395
+Forest and shrubland,SSP1,Chen,-244210.0
+Forest and shrubland,SSP1,Zhang,850668.3444034234
+Forest and shrubland,SSP1,Woodman,593841.257047485
+Forest and shrubland,SSP2,Chen,-498591.0
+Forest and shrubland,SSP2,Zhang,181477.70437614428
+Forest and shrubland,SSP2,Woodman,1047713.5777692602
+Forest and shrubland,SSP3,Chen,-821700.0
+Forest and shrubland,SSP3,Zhang,243444.89333503888
+Forest and shrubland,SSP3,Woodman,1439227.433296713
+Forest and shrubland,SSP4,Chen,-881948.0
+Forest and shrubland,SSP4,Zhang,367714.03724904574
+Forest and shrubland,SSP4,Woodman,1058523.4160011634
+Forest and shrubland,SSP5,Chen,-1383954.0
+Forest and shrubland,SSP5,Zhang,410819.0753569796
+Forest and shrubland,SSP5,Woodman,959771.304229031
+Grassland and pasture,SSP1,Chen,-228942.0
+Grassland and pasture,SSP1,Zhang,246620.60417339252
+Grassland and pasture,SSP1,Woodman,-593718.1858710365
+Grassland and pasture,SSP2,Chen,-362640.0
+Grassland and pasture,SSP2,Zhang,39929.83981885795
+Grassland and pasture,SSP2,Woodman,-1043645.6490084901
+Grassland and pasture,SSP3,Chen,-354216.0
+Grassland and pasture,SSP3,Zhang,-24735.303375683052
+Grassland and pasture,SSP3,Woodman,-1487619.8628202176
+Grassland and pasture,SSP4,Chen,-124469.0
+Grassland and pasture,SSP4,Zhang,-115232.47725714184
+Grassland and pasture,SSP4,Woodman,-1112360.7726787857
+Grassland and pasture,SSP5,Chen,-483774.0
+Grassland and pasture,SSP5,Zhang,-276748.43294249923
+Grassland and pasture,SSP5,Woodman,-957653.4206863197

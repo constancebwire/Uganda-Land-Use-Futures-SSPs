@@ -1,0 +1,26 @@
+region,Chen_class,official_approximate_group,official_2015_ha,Chen_2015_ha,difference_ha,ratio
+Uganda,Cropland,Small-scale farmland; Commercial farmland,10530819,11132835.0,602016.0,1.0571670636443375
+Uganda,Forest and shrubland,Broadleaved plantation; Coniferous plantation; THF well stocked; THF low stocked; Woodland; Bushland,3918896,8229669.0,4310773.0,2.099996784808783
+Uganda,Grassland and pasture,Grassland,5097372,978951.0,-4118421.0,0.19205013877739352
+Uganda,Water,Open water,3749581,3762616.0,13035.0,1.003476388428467
+Uganda,Categorical urban,Built-up area,135567,49686.0,-85881.0,0.36650512292814624
+Central,Cropland,Small-scale farmland; Commercial farmland,2101053,2787848.0,686795.0,1.3268813304566804
+Central,Forest and shrubland,Broadleaved plantation; Coniferous plantation; THF well stocked; THF low stocked; Woodland; Bushland,876723,941769.0,65046.0,1.074192190691929
+Central,Grassland and pasture,Grassland,669963,189549.0,-480414.0,0.2829245794170723
+Central,Water,Open water,2164464,2305330.0,140866.0,1.0650812395124152
+Central,Categorical urban,Built-up area,73141,41029.0,-32112.0,0.5609576024391244
+Eastern,Cropland,Small-scale farmland; Commercial farmland,2231145,2158118.0,-73027.0,0.9672692720553796
+Eastern,Forest and shrubland,Broadleaved plantation; Coniferous plantation; THF well stocked; THF low stocked; Woodland; Bushland,257135,664687.0,407552.0,2.584972874171155
+Eastern,Grassland and pasture,Grassland,214954,143965.0,-70989.0,0.6697479460721829
+Eastern,Water,Open water,965910,843088.0,-122822.0,0.8728432255593171
+Eastern,Categorical urban,Built-up area,15883,3952.0,-11931.0,0.24881949253919286
+Northern,Cropland,Small-scale farmland; Commercial farmland,3650955,2503497.0,-1147458.0,0.685710177200212
+Northern,Forest and shrubland,Broadleaved plantation; Coniferous plantation; THF well stocked; THF low stocked; Woodland; Bushland,1552666,5567034.0,4014368.0,3.585467834035137
+Northern,Grassland and pasture,Grassland,3045334,309837.0,-2735497.0,0.10174154953118443
+Northern,Water,Open water,173113,170066.0,-3047.0,0.9823987799876381
+Northern,Categorical urban,Built-up area,32885,2800.0,-30085.0,0.0851452029800821
+Western,Cropland,Small-scale farmland; Commercial farmland,2547666,3683372.0,1135706.0,1.4457829244492801
+Western,Forest and shrubland,Broadleaved plantation; Coniferous plantation; THF well stocked; THF low stocked; Woodland; Bushland,1232374,1056179.0,-176195.0,0.8570279801423918
+Western,Grassland and pasture,Grassland,1167122,335600.0,-831522.0,0.2875449181833604
+Western,Water,Open water,446094,444132.0,-1962.0,0.9956018238308518
+Western,Categorical urban,Built-up area,13658,1905.0,-11753.0,0.13947869380582809

@@ -1,0 +1,33 @@
+According to the SSP-RCP scenarios, the future global LULC dataset from 2015 to 2100 at 5-year intervals are put in different folders.
+
+"LULC Maps Color Legend.lyr", which can be used in ArcGIS, provides a color scheme recommended to the global LULC dataset containing 7 land types.
+
+Land classification：
+1	Water
+2	Forest
+3	Grassland
+4	Barren
+5	Cropland
+6	Urban
+7	Permanent snow and ice
+
+Native window (20219, 6756, 530, 731) (2851470.660489954, 1000.0, 0, 540708.8947459944, 0, -1000.0)
+SSP1_RCP26 read
+SSP2_RCP45 read
+SSP3_RCP70 read
+SSP4_RCP60 read
+SSP5_RCP85 read
+SSP4_RCP34 read
+Verified 6804 stock/gain/loss regional balances; max residual ha 0 stock closure 0 national closure 0 fixed water masks 103 of 103 national full area ha 24153857.0
+Independent CSV stock differences: 6804 max residual ha 0
+Independent matrix marginal checks: 13608 max residual ha 0
+Maximum 10x10 vs 20x20 net area difference ha: 59.0
+                         n  zeros
+land_class                       
+Barren                  85     85
+Categorical urban       85     28
+Cropland                85      0
+Forest and shrubland    85      5
+Grassland and pasture   85      0
+Permanent snow and ice  85     85
+Water                   85     85

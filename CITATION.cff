@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use these data or code, please cite this version and the original source datasets."
+title: "Uganda Land-Use Futures under Shared Socioeconomic Pathways: Data and Code"
+type: dataset
+authors:
+  - family-names: Bwire
+    given-names: Constance
+    orcid: "https://orcid.org/0000-0003-4341-1160"
+version: 1.0.0
+repository-code: "https://github.com/constancebwire/Uganda-Land-Use-Futures-SSPs"

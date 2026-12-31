@@ -1,0 +1,9 @@
+dataset,version_or_year,doi_or_public_url,role
+Chen 7-class global LULC,2022,https://doi.org/10.5281/zenodo.4584775,Primary categorical land cover 
+Gao Pesaresi urban extent fractions,2021,https://doi.org/10.7927/1z4r-ez63,Primary separate urban fraction
+GLWD,2.0,https://doi.org/10.6084/m9.figshare.28519994,Static wetland reference
+UBOS census geography,2024,https://statistics.ubos.org/nphc/api/get_geospatial_data.php?level=subregion&indicator=population_total,Fixed 17-subregion geography
+UBOS national land physical asset accounts,2019,https://www.ubos.org/wp-content/uploads/publications/11_2019UG_Physical_National_Land_accounts_Tech_Report_V9.pdf,2015 grouped reference
+GHSL GHS BUILT S,R2023A,https://doi.org/10.2905/9F06F36F-4B11-47EC-ABB0-4F8B7B1D72EA,2010 and 2020 built-surface reference
+Zhang global LULC,v1,https://doi.org/10.6084/m9.figshare.23542860.v1,Secondary model comparison
+Woodman harmonised global LULC,v1,https://doi.org/10.5281/zenodo.15017066,Secondary model comparison

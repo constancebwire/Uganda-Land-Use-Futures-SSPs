@@ -1,0 +1,973 @@
+start,end,transition,scenario_count,subregion,region,area_ha
+2020,2050,All gross cropland gain,0,Buganda,Central,5327382.0
+2020,2050,All gross cropland gain,0,Kampala,Central,17817.0
+2020,2050,All gross cropland gain,0,Busoga,Eastern,1610839.0
+2020,2050,All gross cropland gain,0,Bugisu,Eastern,185132.0
+2020,2050,All gross cropland gain,0,Bukedi,Eastern,427448.0
+2020,2050,All gross cropland gain,0,Teso,Eastern,1018130.0
+2020,2050,All gross cropland gain,0,Sebei,Eastern,83688.0
+2020,2050,All gross cropland gain,0,Acholi,Northern,2534332.0
+2020,2050,All gross cropland gain,0,Lango,Northern,1275041.0
+2020,2050,All gross cropland gain,0,Madi,Northern,357588.0
+2020,2050,All gross cropland gain,0,West Nile,Northern,886515.0
+2020,2050,All gross cropland gain,0,Karamoja,Northern,2431567.0
+2020,2050,All gross cropland gain,0,Ankole,Western,1410941.0
+2020,2050,All gross cropland gain,0,Kigezi,Western,437680.0
+2020,2050,All gross cropland gain,0,Bunyoro,Western,1525564.0
+2020,2050,All gross cropland gain,0,Tooro,Western,722520.0
+2020,2050,All gross cropland gain,0,Rwenzori,Western,357063.0
+2020,2050,All gross cropland gain,0,Uganda,National,20609247.0
+2020,2050,All gross cropland gain,1,Buganda,Central,161789.0
+2020,2050,All gross cropland gain,1,Kampala,Central,4.0
+2020,2050,All gross cropland gain,1,Busoga,Eastern,9578.0
+2020,2050,All gross cropland gain,1,Bugisu,Eastern,14246.0
+2020,2050,All gross cropland gain,1,Bukedi,Eastern,6649.0
+2020,2050,All gross cropland gain,1,Teso,Eastern,50277.0
+2020,2050,All gross cropland gain,1,Sebei,Eastern,16844.0
+2020,2050,All gross cropland gain,1,Acholi,Northern,128294.0
+2020,2050,All gross cropland gain,1,Lango,Northern,20014.0
+2020,2050,All gross cropland gain,1,Madi,Northern,46937.0
+2020,2050,All gross cropland gain,1,West Nile,Northern,53387.0
+2020,2050,All gross cropland gain,1,Karamoja,Northern,154061.0
+2020,2050,All gross cropland gain,1,Ankole,Western,45617.0
+2020,2050,All gross cropland gain,1,Kigezi,Western,19776.0
+2020,2050,All gross cropland gain,1,Bunyoro,Western,73761.0
+2020,2050,All gross cropland gain,1,Tooro,Western,23472.0
+2020,2050,All gross cropland gain,1,Rwenzori,Western,28716.0
+2020,2050,All gross cropland gain,1,Uganda,National,853422.0
+2020,2050,All gross cropland gain,2,Buganda,Central,175449.0
+2020,2050,All gross cropland gain,2,Kampala,Central,0.0
+2020,2050,All gross cropland gain,2,Busoga,Eastern,9325.0
+2020,2050,All gross cropland gain,2,Bugisu,Eastern,9555.0
+2020,2050,All gross cropland gain,2,Bukedi,Eastern,6421.0
+2020,2050,All gross cropland gain,2,Teso,Eastern,48692.0
+2020,2050,All gross cropland gain,2,Sebei,Eastern,18352.0
+2020,2050,All gross cropland gain,2,Acholi,Northern,73789.0
+2020,2050,All gross cropland gain,2,Lango,Northern,17182.0
+2020,2050,All gross cropland gain,2,Madi,Northern,25674.0
+2020,2050,All gross cropland gain,2,West Nile,Northern,39347.0
+2020,2050,All gross cropland gain,2,Karamoja,Northern,91314.0
+2020,2050,All gross cropland gain,2,Ankole,Western,41137.0
+2020,2050,All gross cropland gain,2,Kigezi,Western,16520.0
+2020,2050,All gross cropland gain,2,Bunyoro,Western,78237.0
+2020,2050,All gross cropland gain,2,Tooro,Western,20741.0
+2020,2050,All gross cropland gain,2,Rwenzori,Western,46370.0
+2020,2050,All gross cropland gain,2,Uganda,National,718105.0
+2020,2050,All gross cropland gain,3,Buganda,Central,240281.0
+2020,2050,All gross cropland gain,3,Kampala,Central,8.0
+2020,2050,All gross cropland gain,3,Busoga,Eastern,10517.0
+2020,2050,All gross cropland gain,3,Bugisu,Eastern,13369.0
+2020,2050,All gross cropland gain,3,Bukedi,Eastern,7362.0
+2020,2050,All gross cropland gain,3,Teso,Eastern,68377.0
+2020,2050,All gross cropland gain,3,Sebei,Eastern,21629.0
+2020,2050,All gross cropland gain,3,Acholi,Northern,56725.0
+2020,2050,All gross cropland gain,3,Lango,Northern,30093.0
+2020,2050,All gross cropland gain,3,Madi,Northern,10232.0
+2020,2050,All gross cropland gain,3,West Nile,Northern,46635.0
+2020,2050,All gross cropland gain,3,Karamoja,Northern,54070.0
+2020,2050,All gross cropland gain,3,Ankole,Western,55195.0
+2020,2050,All gross cropland gain,3,Kigezi,Western,23054.0
+2020,2050,All gross cropland gain,3,Bunyoro,Western,116506.0
+2020,2050,All gross cropland gain,3,Tooro,Western,25365.0
+2020,2050,All gross cropland gain,3,Rwenzori,Western,53628.0
+2020,2050,All gross cropland gain,3,Uganda,National,833046.0
+2020,2050,All gross cropland gain,4,Buganda,Central,222284.0
+2020,2050,All gross cropland gain,4,Kampala,Central,0.0
+2020,2050,All gross cropland gain,4,Busoga,Eastern,8621.0
+2020,2050,All gross cropland gain,4,Bugisu,Eastern,15278.0
+2020,2050,All gross cropland gain,4,Bukedi,Eastern,9329.0
+2020,2050,All gross cropland gain,4,Teso,Eastern,62980.0
+2020,2050,All gross cropland gain,4,Sebei,Eastern,21169.0
+2020,2050,All gross cropland gain,4,Acholi,Northern,46724.0
+2020,2050,All gross cropland gain,4,Lango,Northern,28054.0
+2020,2050,All gross cropland gain,4,Madi,Northern,4053.0
+2020,2050,All gross cropland gain,4,West Nile,Northern,45408.0
+2020,2050,All gross cropland gain,4,Karamoja,Northern,30917.0
+2020,2050,All gross cropland gain,4,Ankole,Western,53802.0
+2020,2050,All gross cropland gain,4,Kigezi,Western,21812.0
+2020,2050,All gross cropland gain,4,Bunyoro,Western,110292.0
+2020,2050,All gross cropland gain,4,Tooro,Western,23047.0
+2020,2050,All gross cropland gain,4,Rwenzori,Western,53070.0
+2020,2050,All gross cropland gain,4,Uganda,National,756840.0
+2020,2050,All gross cropland gain,5,Buganda,Central,120511.0
+2020,2050,All gross cropland gain,5,Kampala,Central,0.0
+2020,2050,All gross cropland gain,5,Busoga,Eastern,3198.0
+2020,2050,All gross cropland gain,5,Bugisu,Eastern,10107.0
+2020,2050,All gross cropland gain,5,Bukedi,Eastern,2759.0
+2020,2050,All gross cropland gain,5,Teso,Eastern,32989.0
+2020,2050,All gross cropland gain,5,Sebei,Eastern,11050.0
+2020,2050,All gross cropland gain,5,Acholi,Northern,15435.0
+2020,2050,All gross cropland gain,5,Lango,Northern,15440.0
+2020,2050,All gross cropland gain,5,Madi,Northern,600.0
+2020,2050,All gross cropland gain,5,West Nile,Northern,23197.0
+2020,2050,All gross cropland gain,5,Karamoja,Northern,10609.0
+2020,2050,All gross cropland gain,5,Ankole,Western,28884.0
+2020,2050,All gross cropland gain,5,Kigezi,Western,11927.0
+2020,2050,All gross cropland gain,5,Bunyoro,Western,55034.0
+2020,2050,All gross cropland gain,5,Tooro,Western,14372.0
+2020,2050,All gross cropland gain,5,Rwenzori,Western,27085.0
+2020,2050,All gross cropland gain,5,Uganda,National,383197.0
+2020,2050,Forest/shrubland to cropland,0,Buganda,Central,5492904.0
+2020,2050,Forest/shrubland to cropland,0,Kampala,Central,17829.0
+2020,2050,Forest/shrubland to cropland,0,Busoga,Eastern,1637535.0
+2020,2050,Forest/shrubland to cropland,0,Bugisu,Eastern,194639.0
+2020,2050,Forest/shrubland to cropland,0,Bukedi,Eastern,447480.0
+2020,2050,Forest/shrubland to cropland,0,Teso,Eastern,1066500.0
+2020,2050,Forest/shrubland to cropland,0,Sebei,Eastern,97054.0
+2020,2050,Forest/shrubland to cropland,0,Acholi,Northern,2580491.0
+2020,2050,Forest/shrubland to cropland,0,Lango,Northern,1289156.0
+2020,2050,Forest/shrubland to cropland,0,Madi,Northern,366150.0
+2020,2050,Forest/shrubland to cropland,0,West Nile,Northern,897158.0
+2020,2050,Forest/shrubland to cropland,0,Karamoja,Northern,2529213.0
+2020,2050,Forest/shrubland to cropland,0,Ankole,Western,1503851.0
+2020,2050,Forest/shrubland to cropland,0,Kigezi,Western,462105.0
+2020,2050,Forest/shrubland to cropland,0,Bunyoro,Western,1575476.0
+2020,2050,Forest/shrubland to cropland,0,Tooro,Western,745902.0
+2020,2050,Forest/shrubland to cropland,0,Rwenzori,Western,461769.0
+2020,2050,Forest/shrubland to cropland,0,Uganda,National,21365212.0
+2020,2050,Forest/shrubland to cropland,1,Buganda,Central,153686.0
+2020,2050,Forest/shrubland to cropland,1,Kampala,Central,0.0
+2020,2050,Forest/shrubland to cropland,1,Busoga,Eastern,7682.0
+2020,2050,Forest/shrubland to cropland,1,Bugisu,Eastern,14702.0
+2020,2050,Forest/shrubland to cropland,1,Bukedi,Eastern,5514.0
+2020,2050,Forest/shrubland to cropland,1,Teso,Eastern,50787.0
+2020,2050,Forest/shrubland to cropland,1,Sebei,Eastern,18129.0
+2020,2050,Forest/shrubland to cropland,1,Acholi,Northern,123536.0
+2020,2050,Forest/shrubland to cropland,1,Lango,Northern,18592.0
+2020,2050,Forest/shrubland to cropland,1,Madi,Northern,43543.0
+2020,2050,Forest/shrubland to cropland,1,West Nile,Northern,52685.0
+2020,2050,Forest/shrubland to cropland,1,Karamoja,Northern,129271.0
+2020,2050,Forest/shrubland to cropland,1,Ankole,Western,40131.0
+2020,2050,Forest/shrubland to cropland,1,Kigezi,Western,20425.0
+2020,2050,Forest/shrubland to cropland,1,Bunyoro,Western,73356.0
+2020,2050,Forest/shrubland to cropland,1,Tooro,Western,22996.0
+2020,2050,Forest/shrubland to cropland,1,Rwenzori,Western,29497.0
+2020,2050,Forest/shrubland to cropland,1,Uganda,National,804532.0
+2020,2050,Forest/shrubland to cropland,2,Buganda,Central,126218.0
+2020,2050,Forest/shrubland to cropland,2,Kampala,Central,0.0
+2020,2050,Forest/shrubland to cropland,2,Busoga,Eastern,2817.0
+2020,2050,Forest/shrubland to cropland,2,Bugisu,Eastern,8227.0
+2020,2050,Forest/shrubland to cropland,2,Bukedi,Eastern,1872.0
+2020,2050,Forest/shrubland to cropland,2,Teso,Eastern,39859.0
+2020,2050,Forest/shrubland to cropland,2,Sebei,Eastern,15987.0
+2020,2050,Forest/shrubland to cropland,2,Acholi,Northern,60204.0
+2020,2050,Forest/shrubland to cropland,2,Lango,Northern,12336.0
+2020,2050,Forest/shrubland to cropland,2,Madi,Northern,22000.0
+2020,2050,Forest/shrubland to cropland,2,West Nile,Northern,36182.0
+2020,2050,Forest/shrubland to cropland,2,Karamoja,Northern,57147.0
+2020,2050,Forest/shrubland to cropland,2,Ankole,Western,24644.0
+2020,2050,Forest/shrubland to cropland,2,Kigezi,Western,14731.0
+2020,2050,Forest/shrubland to cropland,2,Bunyoro,Western,69366.0
+2020,2050,Forest/shrubland to cropland,2,Tooro,Western,18874.0
+2020,2050,Forest/shrubland to cropland,2,Rwenzori,Western,22427.0
+2020,2050,Forest/shrubland to cropland,2,Uganda,National,532891.0
+2020,2050,Forest/shrubland to cropland,3,Buganda,Central,191375.0
+2020,2050,Forest/shrubland to cropland,3,Kampala,Central,0.0
+2020,2050,Forest/shrubland to cropland,3,Busoga,Eastern,2331.0
+2020,2050,Forest/shrubland to cropland,3,Bugisu,Eastern,11727.0
+2020,2050,Forest/shrubland to cropland,3,Bukedi,Eastern,2080.0
+2020,2050,Forest/shrubland to cropland,3,Teso,Eastern,52831.0
+2020,2050,Forest/shrubland to cropland,3,Sebei,Eastern,17983.0
+2020,2050,Forest/shrubland to cropland,3,Acholi,Northern,42088.0
+2020,2050,Forest/shrubland to cropland,3,Lango,Northern,25988.0
+2020,2050,Forest/shrubland to cropland,3,Madi,Northern,9176.0
+2020,2050,Forest/shrubland to cropland,3,West Nile,Northern,43162.0
+2020,2050,Forest/shrubland to cropland,3,Karamoja,Northern,33355.0
+2020,2050,Forest/shrubland to cropland,3,Ankole,Western,30683.0
+2020,2050,Forest/shrubland to cropland,3,Kigezi,Western,15931.0
+2020,2050,Forest/shrubland to cropland,3,Bunyoro,Western,100244.0
+2020,2050,Forest/shrubland to cropland,3,Tooro,Western,18995.0
+2020,2050,Forest/shrubland to cropland,3,Rwenzori,Western,22231.0
+2020,2050,Forest/shrubland to cropland,3,Uganda,National,620180.0
+2020,2050,Forest/shrubland to cropland,4,Buganda,Central,181445.0
+2020,2050,Forest/shrubland to cropland,4,Kampala,Central,0.0
+2020,2050,Forest/shrubland to cropland,4,Busoga,Eastern,1201.0
+2020,2050,Forest/shrubland to cropland,4,Bugisu,Eastern,10884.0
+2020,2050,Forest/shrubland to cropland,4,Bukedi,Eastern,2273.0
+2020,2050,Forest/shrubland to cropland,4,Teso,Eastern,49250.0
+2020,2050,Forest/shrubland to cropland,4,Sebei,Eastern,14691.0
+2020,2050,Forest/shrubland to cropland,4,Acholi,Northern,36294.0
+2020,2050,Forest/shrubland to cropland,4,Lango,Northern,25422.0
+2020,2050,Forest/shrubland to cropland,4,Madi,Northern,3615.0
+2020,2050,Forest/shrubland to cropland,4,West Nile,Northern,42705.0
+2020,2050,Forest/shrubland to cropland,4,Karamoja,Northern,17080.0
+2020,2050,Forest/shrubland to cropland,4,Ankole,Western,24082.0
+2020,2050,Forest/shrubland to cropland,4,Kigezi,Western,10868.0
+2020,2050,Forest/shrubland to cropland,4,Bunyoro,Western,92669.0
+2020,2050,Forest/shrubland to cropland,4,Tooro,Western,13791.0
+2020,2050,Forest/shrubland to cropland,4,Rwenzori,Western,20926.0
+2020,2050,Forest/shrubland to cropland,4,Uganda,National,547196.0
+2020,2050,Forest/shrubland to cropland,5,Buganda,Central,102068.0
+2020,2050,Forest/shrubland to cropland,5,Kampala,Central,0.0
+2020,2050,Forest/shrubland to cropland,5,Busoga,Eastern,512.0
+2020,2050,Forest/shrubland to cropland,5,Bugisu,Eastern,7508.0
+2020,2050,Forest/shrubland to cropland,5,Bukedi,Eastern,749.0
+2020,2050,Forest/shrubland to cropland,5,Teso,Eastern,22218.0
+2020,2050,Forest/shrubland to cropland,5,Sebei,Eastern,8888.0
+2020,2050,Forest/shrubland to cropland,5,Acholi,Northern,12686.0
+2020,2050,Forest/shrubland to cropland,5,Lango,Northern,14330.0
+2020,2050,Forest/shrubland to cropland,5,Madi,Northern,600.0
+2020,2050,Forest/shrubland to cropland,5,West Nile,Northern,22597.0
+2020,2050,Forest/shrubland to cropland,5,Karamoja,Northern,6472.0
+2020,2050,Forest/shrubland to cropland,5,Ankole,Western,12185.0
+2020,2050,Forest/shrubland to cropland,5,Kigezi,Western,6709.0
+2020,2050,Forest/shrubland to cropland,5,Bunyoro,Western,48283.0
+2020,2050,Forest/shrubland to cropland,5,Tooro,Western,8959.0
+2020,2050,Forest/shrubland to cropland,5,Rwenzori,Western,9082.0
+2020,2050,Forest/shrubland to cropland,5,Uganda,National,283846.0
+2020,2050,Grassland/pasture to cropland,0,Buganda,Central,6069114.0
+2020,2050,Grassland/pasture to cropland,0,Kampala,Central,17817.0
+2020,2050,Grassland/pasture to cropland,0,Busoga,Eastern,1624382.0
+2020,2050,Grassland/pasture to cropland,0,Bugisu,Eastern,236428.0
+2020,2050,Grassland/pasture to cropland,0,Bukedi,Eastern,439031.0
+2020,2050,Grassland/pasture to cropland,0,Teso,Eastern,1223684.0
+2020,2050,Grassland/pasture to cropland,0,Sebei,Eastern,154235.0
+2020,2050,Grassland/pasture to cropland,0,Acholi,Northern,2804737.0
+2020,2050,Grassland/pasture to cropland,0,Lango,Northern,1371357.0
+2020,2050,Grassland/pasture to cropland,0,Madi,Northern,436122.0
+2020,2050,Grassland/pasture to cropland,0,West Nile,Northern,1082549.0
+2020,2050,Grassland/pasture to cropland,0,Karamoja,Northern,2664226.0
+2020,2050,Grassland/pasture to cropland,0,Ankole,Western,1535205.0
+2020,2050,Grassland/pasture to cropland,0,Kigezi,Western,503569.0
+2020,2050,Grassland/pasture to cropland,0,Bunyoro,Western,1901482.0
+2020,2050,Grassland/pasture to cropland,0,Tooro,Western,805710.0
+2020,2050,Grassland/pasture to cropland,0,Rwenzori,Western,453068.0
+2020,2050,Grassland/pasture to cropland,0,Uganda,National,23322716.0
+2020,2050,Grassland/pasture to cropland,1,Buganda,Central,25363.0
+2020,2050,Grassland/pasture to cropland,1,Kampala,Central,4.0
+2020,2050,Grassland/pasture to cropland,1,Busoga,Eastern,3102.0
+2020,2050,Grassland/pasture to cropland,1,Bugisu,Eastern,1293.0
+2020,2050,Grassland/pasture to cropland,1,Bukedi,Eastern,2138.0
+2020,2050,Grassland/pasture to cropland,1,Teso,Eastern,10425.0
+2020,2050,Grassland/pasture to cropland,1,Sebei,Eastern,4622.0
+2020,2050,Grassland/pasture to cropland,1,Acholi,Northern,10662.0
+2020,2050,Grassland/pasture to cropland,1,Lango,Northern,1774.0
+2020,2050,Grassland/pasture to cropland,1,Madi,Northern,3994.0
+2020,2050,Grassland/pasture to cropland,1,West Nile,Northern,2298.0
+2020,2050,Grassland/pasture to cropland,1,Karamoja,Northern,40634.0
+2020,2050,Grassland/pasture to cropland,1,Ankole,Western,15289.0
+2020,2050,Grassland/pasture to cropland,1,Kigezi,Western,1939.0
+2020,2050,Grassland/pasture to cropland,1,Bunyoro,Western,9705.0
+2020,2050,Grassland/pasture to cropland,1,Tooro,Western,831.0
+2020,2050,Grassland/pasture to cropland,1,Rwenzori,Western,8277.0
+2020,2050,Grassland/pasture to cropland,1,Uganda,National,142350.0
+2020,2050,Grassland/pasture to cropland,2,Buganda,Central,49331.0
+2020,2050,Grassland/pasture to cropland,2,Kampala,Central,0.0
+2020,2050,Grassland/pasture to cropland,2,Busoga,Eastern,6404.0
+2020,2050,Grassland/pasture to cropland,2,Bugisu,Eastern,1692.0
+2020,2050,Grassland/pasture to cropland,2,Bukedi,Eastern,4608.0
+2020,2050,Grassland/pasture to cropland,2,Teso,Eastern,10278.0
+2020,2050,Grassland/pasture to cropland,2,Sebei,Eastern,3275.0
+2020,2050,Grassland/pasture to cropland,2,Acholi,Northern,13812.0
+2020,2050,Grassland/pasture to cropland,2,Lango,Northern,4998.0
+2020,2050,Grassland/pasture to cropland,2,Madi,Northern,3574.0
+2020,2050,Grassland/pasture to cropland,2,West Nile,Northern,3338.0
+2020,2050,Grassland/pasture to cropland,2,Karamoja,Northern,31942.0
+2020,2050,Grassland/pasture to cropland,2,Ankole,Western,17403.0
+2020,2050,Grassland/pasture to cropland,2,Kigezi,Western,2867.0
+2020,2050,Grassland/pasture to cropland,2,Bunyoro,Western,9971.0
+2020,2050,Grassland/pasture to cropland,2,Tooro,Western,2018.0
+2020,2050,Grassland/pasture to cropland,2,Rwenzori,Western,25950.0
+2020,2050,Grassland/pasture to cropland,2,Uganda,National,191461.0
+2020,2050,Grassland/pasture to cropland,3,Buganda,Central,47866.0
+2020,2050,Grassland/pasture to cropland,3,Kampala,Central,8.0
+2020,2050,Grassland/pasture to cropland,3,Busoga,Eastern,8470.0
+2020,2050,Grassland/pasture to cropland,3,Bugisu,Eastern,2075.0
+2020,2050,Grassland/pasture to cropland,3,Bukedi,Eastern,5575.0
+2020,2050,Grassland/pasture to cropland,3,Teso,Eastern,15871.0
+2020,2050,Grassland/pasture to cropland,3,Sebei,Eastern,4067.0
+2020,2050,Grassland/pasture to cropland,3,Acholi,Northern,13983.0
+2020,2050,Grassland/pasture to cropland,3,Lango,Northern,4053.0
+2020,2050,Grassland/pasture to cropland,3,Madi,Northern,1056.0
+2020,2050,Grassland/pasture to cropland,3,West Nile,Northern,3427.0
+2020,2050,Grassland/pasture to cropland,3,Karamoja,Northern,19310.0
+2020,2050,Grassland/pasture to cropland,3,Ankole,Western,22827.0
+2020,2050,Grassland/pasture to cropland,3,Kigezi,Western,7401.0
+2020,2050,Grassland/pasture to cropland,3,Bunyoro,Western,16862.0
+2020,2050,Grassland/pasture to cropland,3,Tooro,Western,6503.0
+2020,2050,Grassland/pasture to cropland,3,Rwenzori,Western,31456.0
+2020,2050,Grassland/pasture to cropland,3,Uganda,National,210810.0
+2020,2050,Grassland/pasture to cropland,4,Buganda,Central,38879.0
+2020,2050,Grassland/pasture to cropland,4,Kampala,Central,0.0
+2020,2050,Grassland/pasture to cropland,4,Busoga,Eastern,7340.0
+2020,2050,Grassland/pasture to cropland,4,Bugisu,Eastern,4200.0
+2020,2050,Grassland/pasture to cropland,4,Bukedi,Eastern,6806.0
+2020,2050,Grassland/pasture to cropland,4,Teso,Eastern,11960.0
+2020,2050,Grassland/pasture to cropland,4,Sebei,Eastern,4933.0
+2020,2050,Grassland/pasture to cropland,4,Acholi,Northern,9456.0
+2020,2050,Grassland/pasture to cropland,4,Lango,Northern,2632.0
+2020,2050,Grassland/pasture to cropland,4,Madi,Northern,338.0
+2020,2050,Grassland/pasture to cropland,4,West Nile,Northern,2377.0
+2020,2050,Grassland/pasture to cropland,4,Karamoja,Northern,13276.0
+2020,2050,Grassland/pasture to cropland,4,Ankole,Western,28453.0
+2020,2050,Grassland/pasture to cropland,4,Kigezi,Western,10677.0
+2020,2050,Grassland/pasture to cropland,4,Bunyoro,Western,15923.0
+2020,2050,Grassland/pasture to cropland,4,Tooro,Western,9242.0
+2020,2050,Grassland/pasture to cropland,4,Rwenzori,Western,30563.0
+2020,2050,Grassland/pasture to cropland,4,Uganda,National,197055.0
+2020,2050,Grassland/pasture to cropland,5,Buganda,Central,17143.0
+2020,2050,Grassland/pasture to cropland,5,Kampala,Central,0.0
+2020,2050,Grassland/pasture to cropland,5,Busoga,Eastern,2380.0
+2020,2050,Grassland/pasture to cropland,5,Bugisu,Eastern,1999.0
+2020,2050,Grassland/pasture to cropland,5,Bukedi,Eastern,1810.0
+2020,2050,Grassland/pasture to cropland,5,Teso,Eastern,9227.0
+2020,2050,Grassland/pasture to cropland,5,Sebei,Eastern,1600.0
+2020,2050,Grassland/pasture to cropland,5,Acholi,Northern,2649.0
+2020,2050,Grassland/pasture to cropland,5,Lango,Northern,1010.0
+2020,2050,Grassland/pasture to cropland,5,Madi,Northern,0.0
+2020,2050,Grassland/pasture to cropland,5,West Nile,Northern,500.0
+2020,2050,Grassland/pasture to cropland,5,Karamoja,Northern,3150.0
+2020,2050,Grassland/pasture to cropland,5,Ankole,Western,16399.0
+2020,2050,Grassland/pasture to cropland,5,Kigezi,Western,4316.0
+2020,2050,Grassland/pasture to cropland,5,Bunyoro,Western,5451.0
+2020,2050,Grassland/pasture to cropland,5,Tooro,Western,5213.0
+2020,2050,Grassland/pasture to cropland,5,Rwenzori,Western,16618.0
+2020,2050,Grassland/pasture to cropland,5,Uganda,National,89465.0
+2030,2050,All gross cropland gain,0,Buganda,Central,5393530.0
+2030,2050,All gross cropland gain,0,Kampala,Central,17817.0
+2030,2050,All gross cropland gain,0,Busoga,Eastern,1627221.0
+2030,2050,All gross cropland gain,0,Bugisu,Eastern,187909.0
+2030,2050,All gross cropland gain,0,Bukedi,Eastern,435558.0
+2030,2050,All gross cropland gain,0,Teso,Eastern,1035217.0
+2030,2050,All gross cropland gain,0,Sebei,Eastern,84041.0
+2030,2050,All gross cropland gain,0,Acholi,Northern,2514694.0
+2030,2050,All gross cropland gain,0,Lango,Northern,1281491.0
+2030,2050,All gross cropland gain,0,Madi,Northern,349931.0
+2030,2050,All gross cropland gain,0,West Nile,Northern,868234.0
+2030,2050,All gross cropland gain,0,Karamoja,Northern,2432112.0
+2030,2050,All gross cropland gain,0,Ankole,Western,1427196.0
+2030,2050,All gross cropland gain,0,Kigezi,Western,446132.0
+2030,2050,All gross cropland gain,0,Bunyoro,Western,1538932.0
+2030,2050,All gross cropland gain,0,Tooro,Western,718640.0
+2030,2050,All gross cropland gain,0,Rwenzori,Western,364660.0
+2030,2050,All gross cropland gain,0,Uganda,National,20723315.0
+2030,2050,All gross cropland gain,1,Buganda,Central,307032.0
+2030,2050,All gross cropland gain,1,Kampala,Central,12.0
+2030,2050,All gross cropland gain,1,Busoga,Eastern,11447.0
+2030,2050,All gross cropland gain,1,Bugisu,Eastern,25320.0
+2030,2050,All gross cropland gain,1,Bukedi,Eastern,9680.0
+2030,2050,All gross cropland gain,1,Teso,Eastern,95918.0
+2030,2050,All gross cropland gain,1,Sebei,Eastern,27546.0
+2030,2050,All gross cropland gain,1,Acholi,Northern,194092.0
+2030,2050,All gross cropland gain,1,Lango,Northern,46136.0
+2030,2050,All gross cropland gain,1,Madi,Northern,64215.0
+2030,2050,All gross cropland gain,1,West Nile,Northern,116519.0
+2030,2050,All gross cropland gain,1,Karamoja,Northern,182050.0
+2030,2050,All gross cropland gain,1,Ankole,Western,89694.0
+2030,2050,All gross cropland gain,1,Kigezi,Western,37655.0
+2030,2050,All gross cropland gain,1,Bunyoro,Western,160347.0
+2030,2050,All gross cropland gain,1,Tooro,Western,53498.0
+2030,2050,All gross cropland gain,1,Rwenzori,Western,70448.0
+2030,2050,All gross cropland gain,1,Uganda,National,1491609.0
+2030,2050,All gross cropland gain,2,Buganda,Central,247968.0
+2030,2050,All gross cropland gain,2,Kampala,Central,0.0
+2030,2050,All gross cropland gain,2,Busoga,Eastern,8310.0
+2030,2050,All gross cropland gain,2,Bugisu,Eastern,16184.0
+2030,2050,All gross cropland gain,2,Bukedi,Eastern,8956.0
+2030,2050,All gross cropland gain,2,Teso,Eastern,70776.0
+2030,2050,All gross cropland gain,2,Sebei,Eastern,29125.0
+2030,2050,All gross cropland gain,2,Acholi,Northern,85300.0
+2030,2050,All gross cropland gain,2,Lango,Northern,24828.0
+2030,2050,All gross cropland gain,2,Madi,Northern,23305.0
+2030,2050,All gross cropland gain,2,West Nile,Northern,56080.0
+2030,2050,All gross cropland gain,2,Karamoja,Northern,104589.0
+2030,2050,All gross cropland gain,2,Ankole,Western,62206.0
+2030,2050,All gross cropland gain,2,Kigezi,Western,23487.0
+2030,2050,All gross cropland gain,2,Bunyoro,Western,119382.0
+2030,2050,All gross cropland gain,2,Tooro,Western,31163.0
+2030,2050,All gross cropland gain,2,Rwenzori,Western,69503.0
+2030,2050,All gross cropland gain,2,Uganda,National,981162.0
+2030,2050,All gross cropland gain,3,Buganda,Central,200180.0
+2030,2050,All gross cropland gain,3,Kampala,Central,0.0
+2030,2050,All gross cropland gain,3,Busoga,Eastern,4365.0
+2030,2050,All gross cropland gain,3,Bugisu,Eastern,11108.0
+2030,2050,All gross cropland gain,3,Bukedi,Eastern,4603.0
+2030,2050,All gross cropland gain,3,Teso,Eastern,53878.0
+2030,2050,All gross cropland gain,3,Sebei,Eastern,20346.0
+2030,2050,All gross cropland gain,3,Acholi,Northern,43153.0
+2030,2050,All gross cropland gain,3,Lango,Northern,22169.0
+2030,2050,All gross cropland gain,3,Madi,Northern,6353.0
+2030,2050,All gross cropland gain,3,West Nile,Northern,39836.0
+2030,2050,All gross cropland gain,3,Karamoja,Northern,41744.0
+2030,2050,All gross cropland gain,3,Ankole,Western,41977.0
+2030,2050,All gross cropland gain,3,Kigezi,Western,17742.0
+2030,2050,All gross cropland gain,3,Bunyoro,Western,95959.0
+2030,2050,All gross cropland gain,3,Tooro,Western,18430.0
+2030,2050,All gross cropland gain,3,Rwenzori,Western,43375.0
+2030,2050,All gross cropland gain,3,Uganda,National,665218.0
+2030,2050,All gross cropland gain,4,Buganda,Central,81441.0
+2030,2050,All gross cropland gain,4,Kampala,Central,0.0
+2030,2050,All gross cropland gain,4,Busoga,Eastern,651.0
+2030,2050,All gross cropland gain,4,Bugisu,Eastern,5611.0
+2030,2050,All gross cropland gain,4,Bukedi,Eastern,1171.0
+2030,2050,All gross cropland gain,4,Teso,Eastern,23275.0
+2030,2050,All gross cropland gain,4,Sebei,Eastern,10324.0
+2030,2050,All gross cropland gain,4,Acholi,Northern,16370.0
+2030,2050,All gross cropland gain,4,Lango,Northern,9260.0
+2030,2050,All gross cropland gain,4,Madi,Northern,1280.0
+2030,2050,All gross cropland gain,4,West Nile,Northern,11820.0
+2030,2050,All gross cropland gain,4,Karamoja,Northern,10843.0
+2030,2050,All gross cropland gain,4,Ankole,Western,13248.0
+2030,2050,All gross cropland gain,4,Kigezi,Western,5253.0
+2030,2050,All gross cropland gain,4,Bunyoro,Western,37642.0
+2030,2050,All gross cropland gain,4,Tooro,Western,6824.0
+2030,2050,All gross cropland gain,4,Rwenzori,Western,17240.0
+2030,2050,All gross cropland gain,4,Uganda,National,252253.0
+2030,2050,All gross cropland gain,5,Buganda,Central,17545.0
+2030,2050,All gross cropland gain,5,Kampala,Central,0.0
+2030,2050,All gross cropland gain,5,Busoga,Eastern,84.0
+2030,2050,All gross cropland gain,5,Bugisu,Eastern,1555.0
+2030,2050,All gross cropland gain,5,Bukedi,Eastern,0.0
+2030,2050,All gross cropland gain,5,Teso,Eastern,2381.0
+2030,2050,All gross cropland gain,5,Sebei,Eastern,1350.0
+2030,2050,All gross cropland gain,5,Acholi,Northern,1690.0
+2030,2050,All gross cropland gain,5,Lango,Northern,1940.0
+2030,2050,All gross cropland gain,5,Madi,Northern,0.0
+2030,2050,All gross cropland gain,5,West Nile,Northern,2000.0
+2030,2050,All gross cropland gain,5,Karamoja,Northern,1200.0
+2030,2050,All gross cropland gain,5,Ankole,Western,1255.0
+2030,2050,All gross cropland gain,5,Kigezi,Western,500.0
+2030,2050,All gross cropland gain,5,Bunyoro,Western,7132.0
+2030,2050,All gross cropland gain,5,Tooro,Western,962.0
+2030,2050,All gross cropland gain,5,Rwenzori,Western,706.0
+2030,2050,All gross cropland gain,5,Uganda,National,40300.0
+2030,2050,Forest/shrubland to cropland,0,Buganda,Central,5525019.0
+2030,2050,Forest/shrubland to cropland,0,Kampala,Central,17829.0
+2030,2050,Forest/shrubland to cropland,0,Busoga,Eastern,1646712.0
+2030,2050,Forest/shrubland to cropland,0,Bugisu,Eastern,194669.0
+2030,2050,Forest/shrubland to cropland,0,Bukedi,Eastern,453028.0
+2030,2050,Forest/shrubland to cropland,0,Teso,Eastern,1076906.0
+2030,2050,Forest/shrubland to cropland,0,Sebei,Eastern,93465.0
+2030,2050,Forest/shrubland to cropland,0,Acholi,Northern,2550287.0
+2030,2050,Forest/shrubland to cropland,0,Lango,Northern,1292343.0
+2030,2050,Forest/shrubland to cropland,0,Madi,Northern,356950.0
+2030,2050,Forest/shrubland to cropland,0,West Nile,Northern,876533.0
+2030,2050,Forest/shrubland to cropland,0,Karamoja,Northern,2519910.0
+2030,2050,Forest/shrubland to cropland,0,Ankole,Western,1507343.0
+2030,2050,Forest/shrubland to cropland,0,Kigezi,Western,468826.0
+2030,2050,Forest/shrubland to cropland,0,Bunyoro,Western,1577070.0
+2030,2050,Forest/shrubland to cropland,0,Tooro,Western,740414.0
+2030,2050,Forest/shrubland to cropland,0,Rwenzori,Western,466629.0
+2030,2050,Forest/shrubland to cropland,0,Uganda,National,21363933.0
+2030,2050,Forest/shrubland to cropland,1,Buganda,Central,262878.0
+2030,2050,Forest/shrubland to cropland,1,Kampala,Central,0.0
+2030,2050,Forest/shrubland to cropland,1,Busoga,Eastern,3750.0
+2030,2050,Forest/shrubland to cropland,1,Bugisu,Eastern,26186.0
+2030,2050,Forest/shrubland to cropland,1,Bukedi,Eastern,3706.0
+2030,2050,Forest/shrubland to cropland,1,Teso,Eastern,90456.0
+2030,2050,Forest/shrubland to cropland,1,Sebei,Eastern,29332.0
+2030,2050,Forest/shrubland to cropland,1,Acholi,Northern,183666.0
+2030,2050,Forest/shrubland to cropland,1,Lango,Northern,40483.0
+2030,2050,Forest/shrubland to cropland,1,Madi,Northern,59942.0
+2030,2050,Forest/shrubland to cropland,1,West Nile,Northern,113209.0
+2030,2050,Forest/shrubland to cropland,1,Karamoja,Northern,152395.0
+2030,2050,Forest/shrubland to cropland,1,Ankole,Western,66784.0
+2030,2050,Forest/shrubland to cropland,1,Kigezi,Western,35929.0
+2030,2050,Forest/shrubland to cropland,1,Bunyoro,Western,155498.0
+2030,2050,Forest/shrubland to cropland,1,Tooro,Western,49204.0
+2030,2050,Forest/shrubland to cropland,1,Rwenzori,Western,48183.0
+2030,2050,Forest/shrubland to cropland,1,Uganda,National,1321601.0
+2030,2050,Forest/shrubland to cropland,2,Buganda,Central,195022.0
+2030,2050,Forest/shrubland to cropland,2,Kampala,Central,0.0
+2030,2050,Forest/shrubland to cropland,2,Busoga,Eastern,1267.0
+2030,2050,Forest/shrubland to cropland,2,Bugisu,Eastern,12725.0
+2030,2050,Forest/shrubland to cropland,2,Bukedi,Eastern,1862.0
+2030,2050,Forest/shrubland to cropland,2,Teso,Eastern,56123.0
+2030,2050,Forest/shrubland to cropland,2,Sebei,Eastern,26274.0
+2030,2050,Forest/shrubland to cropland,2,Acholi,Northern,69880.0
+2030,2050,Forest/shrubland to cropland,2,Lango,Northern,21338.0
+2030,2050,Forest/shrubland to cropland,2,Madi,Northern,20900.0
+2030,2050,Forest/shrubland to cropland,2,West Nile,Northern,52905.0
+2030,2050,Forest/shrubland to cropland,2,Karamoja,Northern,65646.0
+2030,2050,Forest/shrubland to cropland,2,Ankole,Western,31794.0
+2030,2050,Forest/shrubland to cropland,2,Kigezi,Western,13893.0
+2030,2050,Forest/shrubland to cropland,2,Bunyoro,Western,102991.0
+2030,2050,Forest/shrubland to cropland,2,Tooro,Western,22536.0
+2030,2050,Forest/shrubland to cropland,2,Rwenzori,Western,28381.0
+2030,2050,Forest/shrubland to cropland,2,Uganda,National,723537.0
+2030,2050,Forest/shrubland to cropland,3,Buganda,Central,173539.0
+2030,2050,Forest/shrubland to cropland,3,Kampala,Central,0.0
+2030,2050,Forest/shrubland to cropland,3,Busoga,Eastern,222.0
+2030,2050,Forest/shrubland to cropland,3,Bugisu,Eastern,8441.0
+2030,2050,Forest/shrubland to cropland,3,Bukedi,Eastern,1278.0
+2030,2050,Forest/shrubland to cropland,3,Teso,Eastern,38639.0
+2030,2050,Forest/shrubland to cropland,3,Sebei,Eastern,15107.0
+2030,2050,Forest/shrubland to cropland,3,Acholi,Northern,35382.0
+2030,2050,Forest/shrubland to cropland,3,Lango,Northern,20785.0
+2030,2050,Forest/shrubland to cropland,3,Madi,Northern,6012.0
+2030,2050,Forest/shrubland to cropland,3,West Nile,Northern,38222.0
+2030,2050,Forest/shrubland to cropland,3,Karamoja,Northern,26703.0
+2030,2050,Forest/shrubland to cropland,3,Ankole,Western,20639.0
+2030,2050,Forest/shrubland to cropland,3,Kigezi,Western,9421.0
+2030,2050,Forest/shrubland to cropland,3,Bunyoro,Western,83185.0
+2030,2050,Forest/shrubland to cropland,3,Tooro,Western,11264.0
+2030,2050,Forest/shrubland to cropland,3,Rwenzori,Western,15366.0
+2030,2050,Forest/shrubland to cropland,3,Uganda,National,504205.0
+2030,2050,Forest/shrubland to cropland,4,Buganda,Central,73993.0
+2030,2050,Forest/shrubland to cropland,4,Kampala,Central,0.0
+2030,2050,Forest/shrubland to cropland,4,Busoga,Eastern,106.0
+2030,2050,Forest/shrubland to cropland,4,Bugisu,Eastern,4311.0
+2030,2050,Forest/shrubland to cropland,4,Bukedi,Eastern,94.0
+2030,2050,Forest/shrubland to cropland,4,Teso,Eastern,17577.0
+2030,2050,Forest/shrubland to cropland,4,Sebei,Eastern,7704.0
+2030,2050,Forest/shrubland to cropland,4,Acholi,Northern,14394.0
+2030,2050,Forest/shrubland to cropland,4,Lango,Northern,8935.0
+2030,2050,Forest/shrubland to cropland,4,Madi,Northern,1280.0
+2030,2050,Forest/shrubland to cropland,4,West Nile,Northern,11620.0
+2030,2050,Forest/shrubland to cropland,4,Karamoja,Northern,6884.0
+2030,2050,Forest/shrubland to cropland,4,Ankole,Western,7861.0
+2030,2050,Forest/shrubland to cropland,4,Kigezi,Western,2400.0
+2030,2050,Forest/shrubland to cropland,4,Bunyoro,Western,34018.0
+2030,2050,Forest/shrubland to cropland,4,Tooro,Western,5224.0
+2030,2050,Forest/shrubland to cropland,4,Rwenzori,Western,6780.0
+2030,2050,Forest/shrubland to cropland,4,Uganda,National,203181.0
+2030,2050,Forest/shrubland to cropland,5,Buganda,Central,17245.0
+2030,2050,Forest/shrubland to cropland,5,Kampala,Central,0.0
+2030,2050,Forest/shrubland to cropland,5,Busoga,Eastern,21.0
+2030,2050,Forest/shrubland to cropland,5,Bugisu,Eastern,1355.0
+2030,2050,Forest/shrubland to cropland,5,Bukedi,Eastern,0.0
+2030,2050,Forest/shrubland to cropland,5,Teso,Eastern,1744.0
+2030,2050,Forest/shrubland to cropland,5,Sebei,Eastern,850.0
+2030,2050,Forest/shrubland to cropland,5,Acholi,Northern,1690.0
+2030,2050,Forest/shrubland to cropland,5,Lango,Northern,1940.0
+2030,2050,Forest/shrubland to cropland,5,Madi,Northern,0.0
+2030,2050,Forest/shrubland to cropland,5,West Nile,Northern,2000.0
+2030,2050,Forest/shrubland to cropland,5,Karamoja,Northern,1000.0
+2030,2050,Forest/shrubland to cropland,5,Ankole,Western,1155.0
+2030,2050,Forest/shrubland to cropland,5,Kigezi,Western,300.0
+2030,2050,Forest/shrubland to cropland,5,Bunyoro,Western,6632.0
+2030,2050,Forest/shrubland to cropland,5,Tooro,Western,875.0
+2030,2050,Forest/shrubland to cropland,5,Rwenzori,Western,593.0
+2030,2050,Forest/shrubland to cropland,5,Uganda,National,37400.0
+2030,2050,Grassland/pasture to cropland,0,Buganda,Central,6102889.0
+2030,2050,Grassland/pasture to cropland,0,Kampala,Central,17817.0
+2030,2050,Grassland/pasture to cropland,0,Busoga,Eastern,1631897.0
+2030,2050,Grassland/pasture to cropland,0,Bugisu,Eastern,238105.0
+2030,2050,Grassland/pasture to cropland,0,Bukedi,Eastern,441332.0
+2030,2050,Grassland/pasture to cropland,0,Teso,Eastern,1226062.0
+2030,2050,Grassland/pasture to cropland,0,Sebei,Eastern,156501.0
+2030,2050,Grassland/pasture to cropland,0,Acholi,Northern,2813841.0
+2030,2050,Grassland/pasture to cropland,0,Lango,Northern,1374660.0
+2030,2050,Grassland/pasture to cropland,0,Madi,Northern,437585.0
+2030,2050,Grassland/pasture to cropland,0,West Nile,Northern,1085136.0
+2030,2050,Grassland/pasture to cropland,0,Karamoja,Northern,2665523.0
+2030,2050,Grassland/pasture to cropland,0,Ankole,Western,1549160.0
+2030,2050,Grassland/pasture to cropland,0,Kigezi,Western,503697.0
+2030,2050,Grassland/pasture to cropland,0,Bunyoro,Western,1911057.0
+2030,2050,Grassland/pasture to cropland,0,Tooro,Western,807108.0
+2030,2050,Grassland/pasture to cropland,0,Rwenzori,Western,456195.0
+2030,2050,Grassland/pasture to cropland,0,Uganda,National,23418565.0
+2030,2050,Grassland/pasture to cropland,1,Buganda,Central,62460.0
+2030,2050,Grassland/pasture to cropland,1,Kampala,Central,12.0
+2030,2050,Grassland/pasture to cropland,1,Busoga,Eastern,8486.0
+2030,2050,Grassland/pasture to cropland,1,Bugisu,Eastern,2616.0
+2030,2050,Grassland/pasture to cropland,1,Bukedi,Eastern,7884.0
+2030,2050,Grassland/pasture to cropland,1,Teso,Eastern,22593.0
+2030,2050,Grassland/pasture to cropland,1,Sebei,Eastern,6560.0
+2030,2050,Grassland/pasture to cropland,1,Acholi,Northern,18918.0
+2030,2050,Grassland/pasture to cropland,1,Lango,Northern,6077.0
+2030,2050,Grassland/pasture to cropland,1,Madi,Northern,5133.0
+2030,2050,Grassland/pasture to cropland,1,West Nile,Northern,4869.0
+2030,2050,Grassland/pasture to cropland,1,Karamoja,Northern,59892.0
+2030,2050,Grassland/pasture to cropland,1,Ankole,Western,32787.0
+2030,2050,Grassland/pasture to cropland,1,Kigezi,Western,7395.0
+2030,2050,Grassland/pasture to cropland,1,Bunyoro,Western,18334.0
+2030,2050,Grassland/pasture to cropland,1,Tooro,Western,5233.0
+2030,2050,Grassland/pasture to cropland,1,Rwenzori,Western,32625.0
+2030,2050,Grassland/pasture to cropland,1,Uganda,National,301874.0
+2030,2050,Grassland/pasture to cropland,2,Buganda,Central,53358.0
+2030,2050,Grassland/pasture to cropland,2,Kampala,Central,0.0
+2030,2050,Grassland/pasture to cropland,2,Busoga,Eastern,7250.0
+2030,2050,Grassland/pasture to cropland,2,Bugisu,Eastern,4361.0
+2030,2050,Grassland/pasture to cropland,2,Bukedi,Eastern,6572.0
+2030,2050,Grassland/pasture to cropland,2,Teso,Eastern,18038.0
+2030,2050,Grassland/pasture to cropland,2,Sebei,Eastern,4410.0
+2030,2050,Grassland/pasture to cropland,2,Acholi,Northern,14944.0
+2030,2050,Grassland/pasture to cropland,2,Lango,Northern,3578.0
+2030,2050,Grassland/pasture to cropland,2,Madi,Northern,2125.0
+2030,2050,Grassland/pasture to cropland,2,West Nile,Northern,3119.0
+2030,2050,Grassland/pasture to cropland,2,Karamoja,Northern,33311.0
+2030,2050,Grassland/pasture to cropland,2,Ankole,Western,28783.0
+2030,2050,Grassland/pasture to cropland,2,Kigezi,Western,10090.0
+2030,2050,Grassland/pasture to cropland,2,Bunyoro,Western,17305.0
+2030,2050,Grassland/pasture to cropland,2,Tooro,Western,8567.0
+2030,2050,Grassland/pasture to cropland,2,Rwenzori,Western,42175.0
+2030,2050,Grassland/pasture to cropland,2,Uganda,National,257986.0
+2030,2050,Grassland/pasture to cropland,3,Buganda,Central,23871.0
+2030,2050,Grassland/pasture to cropland,3,Kampala,Central,0.0
+2030,2050,Grassland/pasture to cropland,3,Busoga,Eastern,4059.0
+2030,2050,Grassland/pasture to cropland,3,Bugisu,Eastern,1505.0
+2030,2050,Grassland/pasture to cropland,3,Bukedi,Eastern,3303.0
+2030,2050,Grassland/pasture to cropland,3,Teso,Eastern,11215.0
+2030,2050,Grassland/pasture to cropland,3,Sebei,Eastern,3811.0
+2030,2050,Grassland/pasture to cropland,3,Acholi,Northern,6707.0
+2030,2050,Grassland/pasture to cropland,3,Lango,Northern,1184.0
+2030,2050,Grassland/pasture to cropland,3,Madi,Northern,241.0
+2030,2050,Grassland/pasture to cropland,3,West Nile,Northern,1265.0
+2030,2050,Grassland/pasture to cropland,3,Karamoja,Northern,12262.0
+2030,2050,Grassland/pasture to cropland,3,Ankole,Western,19941.0
+2030,2050,Grassland/pasture to cropland,3,Kigezi,Western,7634.0
+2030,2050,Grassland/pasture to cropland,3,Bunyoro,Western,10787.0
+2030,2050,Grassland/pasture to cropland,3,Tooro,Western,6922.0
+2030,2050,Grassland/pasture to cropland,3,Rwenzori,Western,25782.0
+2030,2050,Grassland/pasture to cropland,3,Uganda,National,140489.0
+2030,2050,Grassland/pasture to cropland,4,Buganda,Central,5118.0
+2030,2050,Grassland/pasture to cropland,4,Kampala,Central,0.0
+2030,2050,Grassland/pasture to cropland,4,Busoga,Eastern,386.0
+2030,2050,Grassland/pasture to cropland,4,Bugisu,Eastern,1100.0
+2030,2050,Grassland/pasture to cropland,4,Bukedi,Eastern,877.0
+2030,2050,Grassland/pasture to cropland,4,Teso,Eastern,3537.0
+2030,2050,Grassland/pasture to cropland,4,Sebei,Eastern,1450.0
+2030,2050,Grassland/pasture to cropland,4,Acholi,Northern,889.0
+2030,2050,Grassland/pasture to cropland,4,Lango,Northern,325.0
+2030,2050,Grassland/pasture to cropland,4,Madi,Northern,0.0
+2030,2050,Grassland/pasture to cropland,4,West Nile,Northern,100.0
+2030,2050,Grassland/pasture to cropland,4,Karamoja,Northern,1550.0
+2030,2050,Grassland/pasture to cropland,4,Ankole,Western,4905.0
+2030,2050,Grassland/pasture to cropland,4,Kigezi,Western,1953.0
+2030,2050,Grassland/pasture to cropland,4,Bunyoro,Western,1911.0
+2030,2050,Grassland/pasture to cropland,4,Tooro,Western,1687.0
+2030,2050,Grassland/pasture to cropland,4,Rwenzori,Western,9155.0
+2030,2050,Grassland/pasture to cropland,4,Uganda,National,34943.0
+2030,2050,Grassland/pasture to cropland,5,Buganda,Central,0.0
+2030,2050,Grassland/pasture to cropland,5,Kampala,Central,0.0
+2030,2050,Grassland/pasture to cropland,5,Busoga,Eastern,0.0
+2030,2050,Grassland/pasture to cropland,5,Bugisu,Eastern,0.0
+2030,2050,Grassland/pasture to cropland,5,Bukedi,Eastern,0.0
+2030,2050,Grassland/pasture to cropland,5,Teso,Eastern,0.0
+2030,2050,Grassland/pasture to cropland,5,Sebei,Eastern,0.0
+2030,2050,Grassland/pasture to cropland,5,Acholi,Northern,0.0
+2030,2050,Grassland/pasture to cropland,5,Lango,Northern,0.0
+2030,2050,Grassland/pasture to cropland,5,Madi,Northern,0.0
+2030,2050,Grassland/pasture to cropland,5,West Nile,Northern,0.0
+2030,2050,Grassland/pasture to cropland,5,Karamoja,Northern,0.0
+2030,2050,Grassland/pasture to cropland,5,Ankole,Western,0.0
+2030,2050,Grassland/pasture to cropland,5,Kigezi,Western,0.0
+2030,2050,Grassland/pasture to cropland,5,Bunyoro,Western,0.0
+2030,2050,Grassland/pasture to cropland,5,Tooro,Western,0.0
+2030,2050,Grassland/pasture to cropland,5,Rwenzori,Western,0.0
+2030,2050,Grassland/pasture to cropland,5,Uganda,National,0.0
+2020,2100,All gross cropland gain,0,Buganda,Central,5158425.0
+2020,2100,All gross cropland gain,0,Kampala,Central,17821.0
+2020,2100,All gross cropland gain,0,Busoga,Eastern,1610719.0
+2020,2100,All gross cropland gain,0,Bugisu,Eastern,168501.0
+2020,2100,All gross cropland gain,0,Bukedi,Eastern,426869.0
+2020,2100,All gross cropland gain,0,Teso,Eastern,916850.0
+2020,2100,All gross cropland gain,0,Sebei,Eastern,64517.0
+2020,2100,All gross cropland gain,0,Acholi,Northern,2251880.0
+2020,2100,All gross cropland gain,0,Lango,Northern,1232850.0
+2020,2100,All gross cropland gain,0,Madi,Northern,286391.0
+2020,2100,All gross cropland gain,0,West Nile,Northern,813401.0
+2020,2100,All gross cropland gain,0,Karamoja,Northern,1887487.0
+2020,2100,All gross cropland gain,0,Ankole,Western,1366616.0
+2020,2100,All gross cropland gain,0,Kigezi,Western,414268.0
+2020,2100,All gross cropland gain,0,Bunyoro,Western,1451568.0
+2020,2100,All gross cropland gain,0,Tooro,Western,701968.0
+2020,2100,All gross cropland gain,0,Rwenzori,Western,334365.0
+2020,2100,All gross cropland gain,0,Uganda,National,19104496.0
+2020,2100,All gross cropland gain,1,Buganda,Central,71610.0
+2020,2100,All gross cropland gain,1,Kampala,Central,0.0
+2020,2100,All gross cropland gain,1,Busoga,Eastern,9500.0
+2020,2100,All gross cropland gain,1,Bugisu,Eastern,10213.0
+2020,2100,All gross cropland gain,1,Bukedi,Eastern,6038.0
+2020,2100,All gross cropland gain,1,Teso,Eastern,45584.0
+2020,2100,All gross cropland gain,1,Sebei,Eastern,7551.0
+2020,2100,All gross cropland gain,1,Acholi,Northern,176550.0
+2020,2100,All gross cropland gain,1,Lango,Northern,28749.0
+2020,2100,All gross cropland gain,1,Madi,Northern,45256.0
+2020,2100,All gross cropland gain,1,West Nile,Northern,49201.0
+2020,2100,All gross cropland gain,1,Karamoja,Northern,255905.0
+2020,2100,All gross cropland gain,1,Ankole,Western,41558.0
+2020,2100,All gross cropland gain,1,Kigezi,Western,15970.0
+2020,2100,All gross cropland gain,1,Bunyoro,Western,47265.0
+2020,2100,All gross cropland gain,1,Tooro,Western,10221.0
+2020,2100,All gross cropland gain,1,Rwenzori,Western,17010.0
+2020,2100,All gross cropland gain,1,Uganda,National,838181.0
+2020,2100,All gross cropland gain,2,Buganda,Central,144532.0
+2020,2100,All gross cropland gain,2,Kampala,Central,0.0
+2020,2100,All gross cropland gain,2,Busoga,Eastern,7728.0
+2020,2100,All gross cropland gain,2,Bugisu,Eastern,8139.0
+2020,2100,All gross cropland gain,2,Bukedi,Eastern,5002.0
+2020,2100,All gross cropland gain,2,Teso,Eastern,79631.0
+2020,2100,All gross cropland gain,2,Sebei,Eastern,8545.0
+2020,2100,All gross cropland gain,2,Acholi,Northern,164764.0
+2020,2100,All gross cropland gain,2,Lango,Northern,30675.0
+2020,2100,All gross cropland gain,2,Madi,Northern,42137.0
+2020,2100,All gross cropland gain,2,West Nile,Northern,45550.0
+2020,2100,All gross cropland gain,2,Karamoja,Northern,355661.0
+2020,2100,All gross cropland gain,2,Ankole,Western,47626.0
+2020,2100,All gross cropland gain,2,Kigezi,Western,25959.0
+2020,2100,All gross cropland gain,2,Bunyoro,Western,60284.0
+2020,2100,All gross cropland gain,2,Tooro,Western,18382.0
+2020,2100,All gross cropland gain,2,Rwenzori,Western,23925.0
+2020,2100,All gross cropland gain,2,Uganda,National,1068540.0
+2020,2100,All gross cropland gain,3,Buganda,Central,174283.0
+2020,2100,All gross cropland gain,3,Kampala,Central,8.0
+2020,2100,All gross cropland gain,3,Busoga,Eastern,9987.0
+2020,2100,All gross cropland gain,3,Bugisu,Eastern,17357.0
+2020,2100,All gross cropland gain,3,Bukedi,Eastern,6403.0
+2020,2100,All gross cropland gain,3,Teso,Eastern,56121.0
+2020,2100,All gross cropland gain,3,Sebei,Eastern,13661.0
+2020,2100,All gross cropland gain,3,Acholi,Northern,110003.0
+2020,2100,All gross cropland gain,3,Lango,Northern,22561.0
+2020,2100,All gross cropland gain,3,Madi,Northern,39340.0
+2020,2100,All gross cropland gain,3,West Nile,Northern,47667.0
+2020,2100,All gross cropland gain,3,Karamoja,Northern,119458.0
+2020,2100,All gross cropland gain,3,Ankole,Western,45948.0
+2020,2100,All gross cropland gain,3,Kigezi,Western,19005.0
+2020,2100,All gross cropland gain,3,Bunyoro,Western,80949.0
+2020,2100,All gross cropland gain,3,Tooro,Western,23969.0
+2020,2100,All gross cropland gain,3,Rwenzori,Western,37995.0
+2020,2100,All gross cropland gain,3,Uganda,National,824715.0
+2020,2100,All gross cropland gain,4,Buganda,Central,296764.0
+2020,2100,All gross cropland gain,4,Kampala,Central,0.0
+2020,2100,All gross cropland gain,4,Busoga,Eastern,9141.0
+2020,2100,All gross cropland gain,4,Bugisu,Eastern,21604.0
+2020,2100,All gross cropland gain,4,Bukedi,Eastern,9733.0
+2020,2100,All gross cropland gain,4,Teso,Eastern,75354.0
+2020,2100,All gross cropland gain,4,Sebei,Eastern,34312.0
+2020,2100,All gross cropland gain,4,Acholi,Northern,104001.0
+2020,2100,All gross cropland gain,4,Lango,Northern,29258.0
+2020,2100,All gross cropland gain,4,Madi,Northern,25960.0
+2020,2100,All gross cropland gain,4,West Nile,Northern,81334.0
+2020,2100,All gross cropland gain,4,Karamoja,Northern,112458.0
+2020,2100,All gross cropland gain,4,Ankole,Western,64655.0
+2020,2100,All gross cropland gain,4,Kigezi,Western,29698.0
+2020,2100,All gross cropland gain,4,Bunyoro,Western,141415.0
+2020,2100,All gross cropland gain,4,Tooro,Western,38836.0
+2020,2100,All gross cropland gain,4,Rwenzori,Western,74506.0
+2020,2100,All gross cropland gain,4,Uganda,National,1149029.0
+2020,2100,All gross cropland gain,5,Buganda,Central,402082.0
+2020,2100,All gross cropland gain,5,Kampala,Central,0.0
+2020,2100,All gross cropland gain,5,Busoga,Eastern,5003.0
+2020,2100,All gross cropland gain,5,Bugisu,Eastern,21873.0
+2020,2100,All gross cropland gain,5,Bukedi,Eastern,5923.0
+2020,2100,All gross cropland gain,5,Teso,Eastern,107905.0
+2020,2100,All gross cropland gain,5,Sebei,Eastern,44146.0
+2020,2100,All gross cropland gain,5,Acholi,Northern,48101.0
+2020,2100,All gross cropland gain,5,Lango,Northern,41731.0
+2020,2100,All gross cropland gain,5,Madi,Northern,6000.0
+2020,2100,All gross cropland gain,5,West Nile,Northern,57336.0
+2020,2100,All gross cropland gain,5,Karamoja,Northern,41569.0
+2020,2100,All gross cropland gain,5,Ankole,Western,69173.0
+2020,2100,All gross cropland gain,5,Kigezi,Western,25869.0
+2020,2100,All gross cropland gain,5,Bunyoro,Western,177913.0
+2020,2100,All gross cropland gain,5,Tooro,Western,36141.0
+2020,2100,All gross cropland gain,5,Rwenzori,Western,78131.0
+2020,2100,All gross cropland gain,5,Uganda,National,1168896.0
+2020,2100,Forest/shrubland to cropland,0,Buganda,Central,5323853.0
+2020,2100,Forest/shrubland to cropland,0,Kampala,Central,17829.0
+2020,2100,Forest/shrubland to cropland,0,Busoga,Eastern,1637535.0
+2020,2100,Forest/shrubland to cropland,0,Bugisu,Eastern,177820.0
+2020,2100,Forest/shrubland to cropland,0,Bukedi,Eastern,446974.0
+2020,2100,Forest/shrubland to cropland,0,Teso,Eastern,969371.0
+2020,2100,Forest/shrubland to cropland,0,Sebei,Eastern,77571.0
+2020,2100,Forest/shrubland to cropland,0,Acholi,Northern,2294890.0
+2020,2100,Forest/shrubland to cropland,0,Lango,Northern,1247034.0
+2020,2100,Forest/shrubland to cropland,0,Madi,Northern,291234.0
+2020,2100,Forest/shrubland to cropland,0,West Nile,Northern,822929.0
+2020,2100,Forest/shrubland to cropland,0,Karamoja,Northern,2014689.0
+2020,2100,Forest/shrubland to cropland,0,Ankole,Western,1459424.0
+2020,2100,Forest/shrubland to cropland,0,Kigezi,Western,438393.0
+2020,2100,Forest/shrubland to cropland,0,Bunyoro,Western,1502794.0
+2020,2100,Forest/shrubland to cropland,0,Tooro,Western,725325.0
+2020,2100,Forest/shrubland to cropland,0,Rwenzori,Western,439196.0
+2020,2100,Forest/shrubland to cropland,0,Uganda,National,19886861.0
+2020,2100,Forest/shrubland to cropland,1,Buganda,Central,70541.0
+2020,2100,Forest/shrubland to cropland,1,Kampala,Central,0.0
+2020,2100,Forest/shrubland to cropland,1,Busoga,Eastern,7694.0
+2020,2100,Forest/shrubland to cropland,1,Bugisu,Eastern,10857.0
+2020,2100,Forest/shrubland to cropland,1,Bukedi,Eastern,5608.0
+2020,2100,Forest/shrubland to cropland,1,Teso,Eastern,50729.0
+2020,2100,Forest/shrubland to cropland,1,Sebei,Eastern,11215.0
+2020,2100,Forest/shrubland to cropland,1,Acholi,Northern,173102.0
+2020,2100,Forest/shrubland to cropland,1,Lango,Northern,27589.0
+2020,2100,Forest/shrubland to cropland,1,Madi,Northern,42558.0
+2020,2100,Forest/shrubland to cropland,1,West Nile,Northern,49029.0
+2020,2100,Forest/shrubland to cropland,1,Karamoja,Northern,250618.0
+2020,2100,Forest/shrubland to cropland,1,Ankole,Western,36734.0
+2020,2100,Forest/shrubland to cropland,1,Kigezi,Western,17585.0
+2020,2100,Forest/shrubland to cropland,1,Bunyoro,Western,49566.0
+2020,2100,Forest/shrubland to cropland,1,Tooro,Western,10260.0
+2020,2100,Forest/shrubland to cropland,1,Rwenzori,Western,17616.0
+2020,2100,Forest/shrubland to cropland,1,Uganda,National,831301.0
+2020,2100,Forest/shrubland to cropland,2,Buganda,Central,113153.0
+2020,2100,Forest/shrubland to cropland,2,Kampala,Central,0.0
+2020,2100,Forest/shrubland to cropland,2,Busoga,Eastern,2588.0
+2020,2100,Forest/shrubland to cropland,2,Bugisu,Eastern,7281.0
+2020,2100,Forest/shrubland to cropland,2,Bukedi,Eastern,1684.0
+2020,2100,Forest/shrubland to cropland,2,Teso,Eastern,69285.0
+2020,2100,Forest/shrubland to cropland,2,Sebei,Eastern,10111.0
+2020,2100,Forest/shrubland to cropland,2,Acholi,Northern,154463.0
+2020,2100,Forest/shrubland to cropland,2,Lango,Northern,26198.0
+2020,2100,Forest/shrubland to cropland,2,Madi,Northern,41106.0
+2020,2100,Forest/shrubland to cropland,2,West Nile,Northern,43581.0
+2020,2100,Forest/shrubland to cropland,2,Karamoja,Northern,293107.0
+2020,2100,Forest/shrubland to cropland,2,Ankole,Western,35503.0
+2020,2100,Forest/shrubland to cropland,2,Kigezi,Western,24169.0
+2020,2100,Forest/shrubland to cropland,2,Bunyoro,Western,50719.0
+2020,2100,Forest/shrubland to cropland,2,Tooro,Western,16908.0
+2020,2100,Forest/shrubland to cropland,2,Rwenzori,Western,17411.0
+2020,2100,Forest/shrubland to cropland,2,Uganda,National,907267.0
+2020,2100,Forest/shrubland to cropland,3,Buganda,Central,130458.0
+2020,2100,Forest/shrubland to cropland,3,Kampala,Central,0.0
+2020,2100,Forest/shrubland to cropland,3,Busoga,Eastern,2013.0
+2020,2100,Forest/shrubland to cropland,3,Bugisu,Eastern,15645.0
+2020,2100,Forest/shrubland to cropland,3,Bukedi,Eastern,1462.0
+2020,2100,Forest/shrubland to cropland,3,Teso,Eastern,46957.0
+2020,2100,Forest/shrubland to cropland,3,Sebei,Eastern,12063.0
+2020,2100,Forest/shrubland to cropland,3,Acholi,Northern,95354.0
+2020,2100,Forest/shrubland to cropland,3,Lango,Northern,17960.0
+2020,2100,Forest/shrubland to cropland,3,Madi,Northern,38663.0
+2020,2100,Forest/shrubland to cropland,3,West Nile,Northern,44606.0
+2020,2100,Forest/shrubland to cropland,3,Karamoja,Northern,91331.0
+2020,2100,Forest/shrubland to cropland,3,Ankole,Western,28576.0
+2020,2100,Forest/shrubland to cropland,3,Kigezi,Western,15231.0
+2020,2100,Forest/shrubland to cropland,3,Bunyoro,Western,67206.0
+2020,2100,Forest/shrubland to cropland,3,Tooro,Western,20386.0
+2020,2100,Forest/shrubland to cropland,3,Rwenzori,Western,20722.0
+2020,2100,Forest/shrubland to cropland,3,Uganda,National,648633.0
+2020,2100,Forest/shrubland to cropland,4,Buganda,Central,237531.0
+2020,2100,Forest/shrubland to cropland,4,Kampala,Central,0.0
+2020,2100,Forest/shrubland to cropland,4,Busoga,Eastern,1513.0
+2020,2100,Forest/shrubland to cropland,4,Bugisu,Eastern,19114.0
+2020,2100,Forest/shrubland to cropland,4,Bukedi,Eastern,2301.0
+2020,2100,Forest/shrubland to cropland,4,Teso,Eastern,64448.0
+2020,2100,Forest/shrubland to cropland,4,Sebei,Eastern,26298.0
+2020,2100,Forest/shrubland to cropland,4,Acholi,Northern,92360.0
+2020,2100,Forest/shrubland to cropland,4,Lango,Northern,26782.0
+2020,2100,Forest/shrubland to cropland,4,Madi,Northern,25523.0
+2020,2100,Forest/shrubland to cropland,4,West Nile,Northern,78165.0
+2020,2100,Forest/shrubland to cropland,4,Karamoja,Northern,88104.0
+2020,2100,Forest/shrubland to cropland,4,Ankole,Western,35743.0
+2020,2100,Forest/shrubland to cropland,4,Kigezi,Western,19330.0
+2020,2100,Forest/shrubland to cropland,4,Bunyoro,Western,124766.0
+2020,2100,Forest/shrubland to cropland,4,Tooro,Western,32711.0
+2020,2100,Forest/shrubland to cropland,4,Rwenzori,Western,35799.0
+2020,2100,Forest/shrubland to cropland,4,Uganda,National,910488.0
+2020,2100,Forest/shrubland to cropland,5,Buganda,Central,372160.0
+2020,2100,Forest/shrubland to cropland,5,Kampala,Central,0.0
+2020,2100,Forest/shrubland to cropland,5,Busoga,Eastern,735.0
+2020,2100,Forest/shrubland to cropland,5,Bugisu,Eastern,16970.0
+2020,2100,Forest/shrubland to cropland,5,Bukedi,Eastern,1939.0
+2020,2100,Forest/shrubland to cropland,5,Teso,Eastern,80655.0
+2020,2100,Forest/shrubland to cropland,5,Sebei,Eastern,35474.0
+2020,2100,Forest/shrubland to cropland,5,Acholi,Northern,45130.0
+2020,2100,Forest/shrubland to cropland,5,Lango,Northern,40261.0
+2020,2100,Forest/shrubland to cropland,5,Madi,Northern,6000.0
+2020,2100,Forest/shrubland to cropland,5,West Nile,Northern,56179.0
+2020,2100,Forest/shrubland to cropland,5,Karamoja,Northern,34689.0
+2020,2100,Forest/shrubland to cropland,5,Ankole,Western,39596.0
+2020,2100,Forest/shrubland to cropland,5,Kigezi,Western,16061.0
+2020,2100,Forest/shrubland to cropland,5,Bunyoro,Western,164343.0
+2020,2100,Forest/shrubland to cropland,5,Tooro,Western,23927.0
+2020,2100,Forest/shrubland to cropland,5,Rwenzori,Western,35188.0
+2020,2100,Forest/shrubland to cropland,5,Uganda,National,969307.0
+2020,2100,Grassland/pasture to cropland,0,Buganda,Central,6063908.0
+2020,2100,Grassland/pasture to cropland,0,Kampala,Central,17821.0
+2020,2100,Grassland/pasture to cropland,0,Busoga,Eastern,1624262.0
+2020,2100,Grassland/pasture to cropland,0,Bugisu,Eastern,236528.0
+2020,2100,Grassland/pasture to cropland,0,Bukedi,Eastern,438751.0
+2020,2100,Grassland/pasture to cropland,0,Teso,Eastern,1216590.0
+2020,2100,Grassland/pasture to cropland,0,Sebei,Eastern,151835.0
+2020,2100,Grassland/pasture to cropland,0,Acholi,Northern,2806149.0
+2020,2100,Grassland/pasture to cropland,0,Lango,Northern,1371257.0
+2020,2100,Grassland/pasture to cropland,0,Madi,Northern,439741.0
+2020,2100,Grassland/pasture to cropland,0,West Nile,Northern,1083564.0
+2020,2100,Grassland/pasture to cropland,0,Karamoja,Northern,2621020.0
+2020,2100,Grassland/pasture to cropland,0,Ankole,Western,1535007.0
+2020,2100,Grassland/pasture to cropland,0,Kigezi,Western,503469.0
+2020,2100,Grassland/pasture to cropland,0,Bunyoro,Western,1897636.0
+2020,2100,Grassland/pasture to cropland,0,Tooro,Western,805698.0
+2020,2100,Grassland/pasture to cropland,0,Rwenzori,Western,452280.0
+2020,2100,Grassland/pasture to cropland,0,Uganda,National,23265516.0
+2020,2100,Grassland/pasture to cropland,1,Buganda,Central,20629.0
+2020,2100,Grassland/pasture to cropland,1,Kampala,Central,0.0
+2020,2100,Grassland/pasture to cropland,1,Busoga,Eastern,2906.0
+2020,2100,Grassland/pasture to cropland,1,Bugisu,Eastern,1193.0
+2020,2100,Grassland/pasture to cropland,1,Bukedi,Eastern,1453.0
+2020,2100,Grassland/pasture to cropland,1,Teso,Eastern,8276.0
+2020,2100,Grassland/pasture to cropland,1,Sebei,Eastern,2605.0
+2020,2100,Grassland/pasture to cropland,1,Acholi,Northern,10311.0
+2020,2100,Grassland/pasture to cropland,1,Lango,Northern,1574.0
+2020,2100,Grassland/pasture to cropland,1,Madi,Northern,3498.0
+2020,2100,Grassland/pasture to cropland,1,West Nile,Northern,1769.0
+2020,2100,Grassland/pasture to cropland,1,Karamoja,Northern,40981.0
+2020,2100,Grassland/pasture to cropland,1,Ankole,Western,13607.0
+2020,2100,Grassland/pasture to cropland,1,Kigezi,Western,1373.0
+2020,2100,Grassland/pasture to cropland,1,Bunyoro,Western,9477.0
+2020,2100,Grassland/pasture to cropland,1,Tooro,Western,343.0
+2020,2100,Grassland/pasture to cropland,1,Rwenzori,Western,7065.0
+2020,2100,Grassland/pasture to cropland,1,Uganda,National,127060.0
+2020,2100,Grassland/pasture to cropland,2,Buganda,Central,36079.0
+2020,2100,Grassland/pasture to cropland,2,Kampala,Central,0.0
+2020,2100,Grassland/pasture to cropland,2,Busoga,Eastern,5148.0
+2020,2100,Grassland/pasture to cropland,2,Bugisu,Eastern,1307.0
+2020,2100,Grassland/pasture to cropland,2,Bukedi,Eastern,3746.0
+2020,2100,Grassland/pasture to cropland,2,Teso,Eastern,11360.0
+2020,2100,Grassland/pasture to cropland,2,Sebei,Eastern,2139.0
+2020,2100,Grassland/pasture to cropland,2,Acholi,Northern,12894.0
+2020,2100,Grassland/pasture to cropland,2,Lango,Northern,4598.0
+2020,2100,Grassland/pasture to cropland,2,Madi,Northern,831.0
+2020,2100,Grassland/pasture to cropland,2,West Nile,Northern,2467.0
+2020,2100,Grassland/pasture to cropland,2,Karamoja,Northern,57298.0
+2020,2100,Grassland/pasture to cropland,2,Ankole,Western,13983.0
+2020,2100,Grassland/pasture to cropland,2,Kigezi,Western,2468.0
+2020,2100,Grassland/pasture to cropland,2,Bunyoro,Western,11105.0
+2020,2100,Grassland/pasture to cropland,2,Tooro,Western,1635.0
+2020,2100,Grassland/pasture to cropland,2,Rwenzori,Western,9721.0
+2020,2100,Grassland/pasture to cropland,2,Uganda,National,176779.0
+2020,2100,Grassland/pasture to cropland,3,Buganda,Central,46055.0
+2020,2100,Grassland/pasture to cropland,3,Kampala,Central,8.0
+2020,2100,Grassland/pasture to cropland,3,Busoga,Eastern,8166.0
+2020,2100,Grassland/pasture to cropland,3,Bugisu,Eastern,1760.0
+2020,2100,Grassland/pasture to cropland,3,Bukedi,Eastern,4902.0
+2020,2100,Grassland/pasture to cropland,3,Teso,Eastern,10713.0
+2020,2100,Grassland/pasture to cropland,3,Sebei,Eastern,3267.0
+2020,2100,Grassland/pasture to cropland,3,Acholi,Northern,12834.0
+2020,2100,Grassland/pasture to cropland,3,Lango,Northern,4549.0
+2020,2100,Grassland/pasture to cropland,3,Madi,Northern,677.0
+2020,2100,Grassland/pasture to cropland,3,West Nile,Northern,2662.0
+2020,2100,Grassland/pasture to cropland,3,Karamoja,Northern,27760.0
+2020,2100,Grassland/pasture to cropland,3,Ankole,Western,16977.0
+2020,2100,Grassland/pasture to cropland,3,Kigezi,Western,4867.0
+2020,2100,Grassland/pasture to cropland,3,Bunyoro,Western,14657.0
+2020,2100,Grassland/pasture to cropland,3,Tooro,Western,3682.0
+2020,2100,Grassland/pasture to cropland,3,Rwenzori,Western,19077.0
+2020,2100,Grassland/pasture to cropland,3,Uganda,National,182613.0
+2020,2100,Grassland/pasture to cropland,4,Buganda,Central,54233.0
+2020,2100,Grassland/pasture to cropland,4,Kampala,Central,0.0
+2020,2100,Grassland/pasture to cropland,4,Busoga,Eastern,7820.0
+2020,2100,Grassland/pasture to cropland,4,Bugisu,Eastern,2899.0
+2020,2100,Grassland/pasture to cropland,4,Bukedi,Eastern,7694.0
+2020,2100,Grassland/pasture to cropland,4,Teso,Eastern,12752.0
+2020,2100,Grassland/pasture to cropland,4,Sebei,Eastern,7700.0
+2020,2100,Grassland/pasture to cropland,4,Acholi,Northern,10740.0
+2020,2100,Grassland/pasture to cropland,4,Lango,Northern,2476.0
+2020,2100,Grassland/pasture to cropland,4,Madi,Northern,337.0
+2020,2100,Grassland/pasture to cropland,4,West Nile,Northern,3070.0
+2020,2100,Grassland/pasture to cropland,4,Karamoja,Northern,19660.0
+2020,2100,Grassland/pasture to cropland,4,Ankole,Western,27795.0
+2020,2100,Grassland/pasture to cropland,4,Kigezi,Western,10071.0
+2020,2100,Grassland/pasture to cropland,4,Bunyoro,Western,15749.0
+2020,2100,Grassland/pasture to cropland,4,Tooro,Western,6226.0
+2020,2100,Grassland/pasture to cropland,4,Rwenzori,Western,38899.0
+2020,2100,Grassland/pasture to cropland,4,Uganda,National,228121.0
+2020,2100,Grassland/pasture to cropland,5,Buganda,Central,26792.0
+2020,2100,Grassland/pasture to cropland,5,Kampala,Central,0.0
+2020,2100,Grassland/pasture to cropland,5,Busoga,Eastern,3776.0
+2020,2100,Grassland/pasture to cropland,5,Bugisu,Eastern,4000.0
+2020,2100,Grassland/pasture to cropland,5,Bukedi,Eastern,3422.0
+2020,2100,Grassland/pasture to cropland,5,Teso,Eastern,21754.0
+2020,2100,Grassland/pasture to cropland,5,Sebei,Eastern,5186.0
+2020,2100,Grassland/pasture to cropland,5,Acholi,Northern,2371.0
+2020,2100,Grassland/pasture to cropland,5,Lango,Northern,1370.0
+2020,2100,Grassland/pasture to cropland,5,Madi,Northern,0.0
+2020,2100,Grassland/pasture to cropland,5,West Nile,Northern,957.0
+2020,2100,Grassland/pasture to cropland,5,Karamoja,Northern,5819.0
+2020,2100,Grassland/pasture to cropland,5,Ankole,Western,28207.0
+2020,2100,Grassland/pasture to cropland,5,Kigezi,Western,8521.0
+2020,2100,Grassland/pasture to cropland,5,Bunyoro,Western,10770.0
+2020,2100,Grassland/pasture to cropland,5,Tooro,Western,11933.0
+2020,2100,Grassland/pasture to cropland,5,Rwenzori,Western,38890.0
+2020,2100,Grassland/pasture to cropland,5,Uganda,National,173768.0

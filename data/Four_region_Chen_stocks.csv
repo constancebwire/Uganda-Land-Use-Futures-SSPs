@@ -1,0 +1,2885 @@
+scenario,year,region,class_code,land_class,area_ha,area_ha_boundary20
+Baseline,2015,Central,1,Water,2305330.0,2305274.5
+Baseline,2015,Central,2,Forest and shrubland,941769.0,941748.0
+Baseline,2015,Central,3,Grassland and pasture,189549.0,189562.0
+Baseline,2015,Central,4,Barren,0.0,0.0
+Baseline,2015,Central,5,Cropland,2787848.0,2787841.75
+Baseline,2015,Central,6,Categorical urban,41029.0,41025.0
+Baseline,2015,Central,7,Permanent snow and ice,0.0,0.0
+Baseline,2015,Eastern,1,Water,843088.0,842915.5
+Baseline,2015,Eastern,2,Forest and shrubland,664687.0,664702.5
+Baseline,2015,Eastern,3,Grassland and pasture,143965.0,143968.25
+Baseline,2015,Eastern,4,Barren,100.0,100.0
+Baseline,2015,Eastern,5,Cropland,2158118.0,2158129.5
+Baseline,2015,Eastern,6,Categorical urban,3952.0,3952.5
+Baseline,2015,Eastern,7,Permanent snow and ice,0.0,0.0
+Baseline,2015,Northern,1,Water,170066.0,170035.75
+Baseline,2015,Northern,2,Forest and shrubland,5567034.0,5566977.0
+Baseline,2015,Northern,3,Grassland and pasture,309837.0,309851.5
+Baseline,2015,Northern,4,Barren,0.0,0.0
+Baseline,2015,Northern,5,Cropland,2503497.0,2503514.75
+Baseline,2015,Northern,6,Categorical urban,2800.0,2800.0
+Baseline,2015,Northern,7,Permanent snow and ice,0.0,0.0
+Baseline,2015,Western,1,Water,444132.0,444181.75
+Baseline,2015,Western,2,Forest and shrubland,1056179.0,1056184.25
+Baseline,2015,Western,3,Grassland and pasture,335600.0,335579.0
+Baseline,2015,Western,4,Barren,0.0,0.0
+Baseline,2015,Western,5,Cropland,3683372.0,3683329.25
+Baseline,2015,Western,6,Categorical urban,1905.0,1904.5
+Baseline,2015,Western,7,Permanent snow and ice,0.0,0.0
+SSP1_RCP26,2020,Central,1,Water,2305330.0,2305274.5
+SSP1_RCP26,2020,Central,2,Forest and shrubland,913130.0,913109.0
+SSP1_RCP26,2020,Central,3,Grassland and pasture,173946.0,173957.25
+SSP1_RCP26,2020,Central,4,Barren,0.0,0.0
+SSP1_RCP26,2020,Central,5,Cropland,2827417.0,2827413.25
+SSP1_RCP26,2020,Central,6,Categorical urban,45702.0,45697.25
+SSP1_RCP26,2020,Central,7,Permanent snow and ice,0.0,0.0
+SSP1_RCP26,2020,Eastern,1,Water,843088.0,842915.5
+SSP1_RCP26,2020,Eastern,2,Forest and shrubland,645697.0,645709.0
+SSP1_RCP26,2020,Eastern,3,Grassland and pasture,134636.0,134639.0
+SSP1_RCP26,2020,Eastern,4,Barren,0.0,0.0
+SSP1_RCP26,2020,Eastern,5,Cropland,2185612.0,2185626.5
+SSP1_RCP26,2020,Eastern,6,Categorical urban,4877.0,4878.25
+SSP1_RCP26,2020,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP1_RCP26,2020,Northern,1,Water,170066.0,170035.75
+SSP1_RCP26,2020,Northern,2,Forest and shrubland,5596334.0,5596271.25
+SSP1_RCP26,2020,Northern,3,Grassland and pasture,295503.0,295516.5
+SSP1_RCP26,2020,Northern,4,Barren,0.0,0.0
+SSP1_RCP26,2020,Northern,5,Cropland,2488226.0,2488250.25
+SSP1_RCP26,2020,Northern,6,Categorical urban,3105.0,3105.25
+SSP1_RCP26,2020,Northern,7,Permanent snow and ice,0.0,0.0
+SSP1_RCP26,2020,Western,1,Water,444132.0,444181.75
+SSP1_RCP26,2020,Western,2,Forest and shrubland,1023306.0,1023313.75
+SSP1_RCP26,2020,Western,3,Grassland and pasture,312078.0,312061.75
+SSP1_RCP26,2020,Western,4,Barren,0.0,0.0
+SSP1_RCP26,2020,Western,5,Cropland,3739372.0,3739321.75
+SSP1_RCP26,2020,Western,6,Categorical urban,2300.0,2299.75
+SSP1_RCP26,2020,Western,7,Permanent snow and ice,0.0,0.0
+SSP1_RCP26,2025,Central,1,Water,2305330.0,2305274.5
+SSP1_RCP26,2025,Central,2,Forest and shrubland,865494.0,865469.25
+SSP1_RCP26,2025,Central,3,Grassland and pasture,158954.0,158965.0
+SSP1_RCP26,2025,Central,4,Barren,0.0,0.0
+SSP1_RCP26,2025,Central,5,Cropland,2885745.0,2885745.25
+SSP1_RCP26,2025,Central,6,Categorical urban,50002.0,49997.25
+SSP1_RCP26,2025,Central,7,Permanent snow and ice,0.0,0.0
+SSP1_RCP26,2025,Eastern,1,Water,843088.0,842915.5
+SSP1_RCP26,2025,Eastern,2,Forest and shrubland,613625.0,613639.75
+SSP1_RCP26,2025,Eastern,3,Grassland and pasture,128667.0,128668.75
+SSP1_RCP26,2025,Eastern,4,Barren,0.0,0.0
+SSP1_RCP26,2025,Eastern,5,Cropland,2223053.0,2223066.0
+SSP1_RCP26,2025,Eastern,6,Categorical urban,5477.0,5478.25
+SSP1_RCP26,2025,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP1_RCP26,2025,Northern,1,Water,170066.0,170035.75
+SSP1_RCP26,2025,Northern,2,Forest and shrubland,5616726.0,5616665.0
+SSP1_RCP26,2025,Northern,3,Grassland and pasture,261486.0,261501.25
+SSP1_RCP26,2025,Northern,4,Barren,0.0,0.0
+SSP1_RCP26,2025,Northern,5,Cropland,2501851.0,2501871.75
+SSP1_RCP26,2025,Northern,6,Categorical urban,3105.0,3105.25
+SSP1_RCP26,2025,Northern,7,Permanent snow and ice,0.0,0.0
+SSP1_RCP26,2025,Western,1,Water,444132.0,444181.75
+SSP1_RCP26,2025,Western,2,Forest and shrubland,975647.0,975638.5
+SSP1_RCP26,2025,Western,3,Grassland and pasture,297190.0,297192.5
+SSP1_RCP26,2025,Western,4,Barren,0.0,0.0
+SSP1_RCP26,2025,Western,5,Cropland,3801719.0,3801666.25
+SSP1_RCP26,2025,Western,6,Categorical urban,2500.0,2499.75
+SSP1_RCP26,2025,Western,7,Permanent snow and ice,0.0,0.0
+SSP1_RCP26,2030,Central,1,Water,2305330.0,2305274.5
+SSP1_RCP26,2030,Central,2,Forest and shrubland,839441.0,839420.75
+SSP1_RCP26,2030,Central,3,Grassland and pasture,132291.0,132306.75
+SSP1_RCP26,2030,Central,4,Barren,0.0,0.0
+SSP1_RCP26,2030,Central,5,Cropland,2935161.0,2935152.0
+SSP1_RCP26,2030,Central,6,Categorical urban,53302.0,53297.25
+SSP1_RCP26,2030,Central,7,Permanent snow and ice,0.0,0.0
+SSP1_RCP26,2030,Eastern,1,Water,843088.0,842915.5
+SSP1_RCP26,2030,Eastern,2,Forest and shrubland,596446.0,596460.25
+SSP1_RCP26,2030,Eastern,3,Grassland and pasture,112003.0,112004.5
+SSP1_RCP26,2030,Eastern,4,Barren,0.0,0.0
+SSP1_RCP26,2030,Eastern,5,Cropland,2256196.0,2256209.75
+SSP1_RCP26,2030,Eastern,6,Categorical urban,6177.0,6178.25
+SSP1_RCP26,2030,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP1_RCP26,2030,Northern,1,Water,170066.0,170035.75
+SSP1_RCP26,2030,Northern,2,Forest and shrubland,5646187.0,5646120.5
+SSP1_RCP26,2030,Northern,3,Grassland and pasture,237665.0,237681.0
+SSP1_RCP26,2030,Northern,4,Barren,0.0,0.0
+SSP1_RCP26,2030,Northern,5,Cropland,2496211.0,2496236.5
+SSP1_RCP26,2030,Northern,6,Categorical urban,3105.0,3105.25
+SSP1_RCP26,2030,Northern,7,Permanent snow and ice,0.0,0.0
+SSP1_RCP26,2030,Western,1,Water,444132.0,444181.75
+SSP1_RCP26,2030,Western,2,Forest and shrubland,949684.0,949679.75
+SSP1_RCP26,2030,Western,3,Grassland and pasture,261670.0,261674.25
+SSP1_RCP26,2030,Western,4,Barren,0.0,0.0
+SSP1_RCP26,2030,Western,5,Cropland,3863002.0,3862943.25
+SSP1_RCP26,2030,Western,6,Categorical urban,2700.0,2699.75
+SSP1_RCP26,2030,Western,7,Permanent snow and ice,0.0,0.0
+SSP1_RCP26,2035,Central,1,Water,2305330.0,2305274.5
+SSP1_RCP26,2035,Central,2,Forest and shrubland,801731.0,801711.5
+SSP1_RCP26,2035,Central,3,Grassland and pasture,105420.0,105437.25
+SSP1_RCP26,2035,Central,4,Barren,0.0,0.0
+SSP1_RCP26,2035,Central,5,Cropland,2996142.0,2996130.75
+SSP1_RCP26,2035,Central,6,Categorical urban,56902.0,56897.25
+SSP1_RCP26,2035,Central,7,Permanent snow and ice,0.0,0.0
+SSP1_RCP26,2035,Eastern,1,Water,843088.0,842915.5
+SSP1_RCP26,2035,Eastern,2,Forest and shrubland,581374.0,581383.25
+SSP1_RCP26,2035,Eastern,3,Grassland and pasture,91025.0,91034.25
+SSP1_RCP26,2035,Eastern,4,Barren,0.0,0.0
+SSP1_RCP26,2035,Eastern,5,Cropland,2291346.0,2291357.0
+SSP1_RCP26,2035,Eastern,6,Categorical urban,7077.0,7078.25
+SSP1_RCP26,2035,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP1_RCP26,2035,Northern,1,Water,170066.0,170035.75
+SSP1_RCP26,2035,Northern,2,Forest and shrubland,5669082.0,5669021.5
+SSP1_RCP26,2035,Northern,3,Grassland and pasture,199697.0,199699.5
+SSP1_RCP26,2035,Northern,4,Barren,0.0,0.0
+SSP1_RCP26,2035,Northern,5,Cropland,2511184.0,2511217.0
+SSP1_RCP26,2035,Northern,6,Categorical urban,3205.0,3205.25
+SSP1_RCP26,2035,Northern,7,Permanent snow and ice,0.0,0.0
+SSP1_RCP26,2035,Western,1,Water,444132.0,444181.75
+SSP1_RCP26,2035,Western,2,Forest and shrubland,905449.0,905448.0
+SSP1_RCP26,2035,Western,3,Grassland and pasture,222231.0,222231.75
+SSP1_RCP26,2035,Western,4,Barren,0.0,0.0
+SSP1_RCP26,2035,Western,5,Cropland,3946376.0,3946317.5
+SSP1_RCP26,2035,Western,6,Categorical urban,3000.0,2999.75
+SSP1_RCP26,2035,Western,7,Permanent snow and ice,0.0,0.0
+SSP1_RCP26,2040,Central,1,Water,2305330.0,2305274.5
+SSP1_RCP26,2040,Central,2,Forest and shrubland,797394.0,797374.0
+SSP1_RCP26,2040,Central,3,Grassland and pasture,86183.0,86197.75
+SSP1_RCP26,2040,Central,4,Barren,0.0,0.0
+SSP1_RCP26,2040,Central,5,Cropland,3017716.0,3017707.75
+SSP1_RCP26,2040,Central,6,Categorical urban,58902.0,58897.25
+SSP1_RCP26,2040,Central,7,Permanent snow and ice,0.0,0.0
+SSP1_RCP26,2040,Eastern,1,Water,843088.0,842915.5
+SSP1_RCP26,2040,Eastern,2,Forest and shrubland,580652.0,580652.0
+SSP1_RCP26,2040,Eastern,3,Grassland and pasture,77685.0,77701.0
+SSP1_RCP26,2040,Eastern,4,Barren,0.0,0.0
+SSP1_RCP26,2040,Eastern,5,Cropland,2304808.0,2304821.5
+SSP1_RCP26,2040,Eastern,6,Categorical urban,7677.0,7678.25
+SSP1_RCP26,2040,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP1_RCP26,2040,Northern,1,Water,170066.0,170035.75
+SSP1_RCP26,2040,Northern,2,Forest and shrubland,5695117.0,5695068.5
+SSP1_RCP26,2040,Northern,3,Grassland and pasture,180197.0,180187.75
+SSP1_RCP26,2040,Northern,4,Barren,0.0,0.0
+SSP1_RCP26,2040,Northern,5,Cropland,2504649.0,2504681.75
+SSP1_RCP26,2040,Northern,6,Categorical urban,3205.0,3205.25
+SSP1_RCP26,2040,Northern,7,Permanent snow and ice,0.0,0.0
+SSP1_RCP26,2040,Western,1,Water,444132.0,444181.75
+SSP1_RCP26,2040,Western,2,Forest and shrubland,901942.0,901936.0
+SSP1_RCP26,2040,Western,3,Grassland and pasture,194491.0,194495.0
+SSP1_RCP26,2040,Western,4,Barren,0.0,0.0
+SSP1_RCP26,2040,Western,5,Cropland,3977423.0,3977366.25
+SSP1_RCP26,2040,Western,6,Categorical urban,3200.0,3199.75
+SSP1_RCP26,2040,Western,7,Permanent snow and ice,0.0,0.0
+SSP1_RCP26,2045,Central,1,Water,2305330.0,2305274.5
+SSP1_RCP26,2045,Central,2,Forest and shrubland,797066.0,797053.25
+SSP1_RCP26,2045,Central,3,Grassland and pasture,69293.0,69299.0
+SSP1_RCP26,2045,Central,4,Barren,0.0,0.0
+SSP1_RCP26,2045,Central,5,Cropland,3033434.0,3033427.25
+SSP1_RCP26,2045,Central,6,Categorical urban,60402.0,60397.25
+SSP1_RCP26,2045,Central,7,Permanent snow and ice,0.0,0.0
+SSP1_RCP26,2045,Eastern,1,Water,843088.0,842915.5
+SSP1_RCP26,2045,Eastern,2,Forest and shrubland,578406.0,578411.0
+SSP1_RCP26,2045,Eastern,3,Grassland and pasture,69356.0,69368.25
+SSP1_RCP26,2045,Eastern,4,Barren,0.0,0.0
+SSP1_RCP26,2045,Eastern,5,Cropland,2314783.0,2314795.25
+SSP1_RCP26,2045,Eastern,6,Categorical urban,8277.0,8278.25
+SSP1_RCP26,2045,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP1_RCP26,2045,Northern,1,Water,170066.0,170035.75
+SSP1_RCP26,2045,Northern,2,Forest and shrubland,5722704.0,5722655.5
+SSP1_RCP26,2045,Northern,3,Grassland and pasture,181204.0,181192.75
+SSP1_RCP26,2045,Northern,4,Barren,0.0,0.0
+SSP1_RCP26,2045,Northern,5,Cropland,2476055.0,2476089.75
+SSP1_RCP26,2045,Northern,6,Categorical urban,3205.0,3205.25
+SSP1_RCP26,2045,Northern,7,Permanent snow and ice,0.0,0.0
+SSP1_RCP26,2045,Western,1,Water,444132.0,444181.75
+SSP1_RCP26,2045,Western,2,Forest and shrubland,906460.0,906453.0
+SSP1_RCP26,2045,Western,3,Grassland and pasture,161543.0,161541.5
+SSP1_RCP26,2045,Western,4,Barren,0.0,0.0
+SSP1_RCP26,2045,Western,5,Cropland,4005753.0,4005702.75
+SSP1_RCP26,2045,Western,6,Categorical urban,3300.0,3299.75
+SSP1_RCP26,2045,Western,7,Permanent snow and ice,0.0,0.0
+SSP1_RCP26,2050,Central,1,Water,2305330.0,2305274.5
+SSP1_RCP26,2050,Central,2,Forest and shrubland,654523.0,654508.75
+SSP1_RCP26,2050,Central,3,Grassland and pasture,89492.0,89503.0
+SSP1_RCP26,2050,Central,4,Barren,0.0,0.0
+SSP1_RCP26,2050,Central,5,Cropland,3151678.0,3151667.75
+SSP1_RCP26,2050,Central,6,Categorical urban,64502.0,64497.25
+SSP1_RCP26,2050,Central,7,Permanent snow and ice,0.0,0.0
+SSP1_RCP26,2050,Eastern,1,Water,843088.0,842915.5
+SSP1_RCP26,2050,Eastern,2,Forest and shrubland,528119.0,528126.75
+SSP1_RCP26,2050,Eastern,3,Grassland and pasture,83719.0,83730.0
+SSP1_RCP26,2050,Eastern,4,Barren,0.0,0.0
+SSP1_RCP26,2050,Eastern,5,Cropland,2349407.0,2349417.75
+SSP1_RCP26,2050,Eastern,6,Categorical urban,9577.0,9578.25
+SSP1_RCP26,2050,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP1_RCP26,2050,Northern,1,Water,170066.0,170035.75
+SSP1_RCP26,2050,Northern,2,Forest and shrubland,5767299.0,5767234.75
+SSP1_RCP26,2050,Northern,3,Grassland and pasture,172091.0,172081.25
+SSP1_RCP26,2050,Northern,4,Barren,0.0,0.0
+SSP1_RCP26,2050,Northern,5,Cropland,2440173.0,2440222.0
+SSP1_RCP26,2050,Northern,6,Categorical urban,3605.0,3605.25
+SSP1_RCP26,2050,Northern,7,Permanent snow and ice,0.0,0.0
+SSP1_RCP26,2050,Western,1,Water,444132.0,444181.75
+SSP1_RCP26,2050,Western,2,Forest and shrubland,837607.0,837608.25
+SSP1_RCP26,2050,Western,3,Grassland and pasture,169385.0,169382.25
+SSP1_RCP26,2050,Western,4,Barren,0.0,0.0
+SSP1_RCP26,2050,Western,5,Cropland,4066264.0,4066206.75
+SSP1_RCP26,2050,Western,6,Categorical urban,3800.0,3799.75
+SSP1_RCP26,2050,Western,7,Permanent snow and ice,0.0,0.0
+SSP1_RCP26,2055,Central,1,Water,2305330.0,2305274.5
+SSP1_RCP26,2055,Central,2,Forest and shrubland,572463.0,572433.25
+SSP1_RCP26,2055,Central,3,Grassland and pasture,61432.0,61439.5
+SSP1_RCP26,2055,Central,4,Barren,0.0,0.0
+SSP1_RCP26,2055,Central,5,Cropland,3257698.0,3257706.75
+SSP1_RCP26,2055,Central,6,Categorical urban,68602.0,68597.25
+SSP1_RCP26,2055,Central,7,Permanent snow and ice,0.0,0.0
+SSP1_RCP26,2055,Eastern,1,Water,843088.0,842915.5
+SSP1_RCP26,2055,Eastern,2,Forest and shrubland,499815.0,499808.25
+SSP1_RCP26,2055,Eastern,3,Grassland and pasture,68475.0,68502.75
+SSP1_RCP26,2055,Eastern,4,Barren,0.0,0.0
+SSP1_RCP26,2055,Eastern,5,Cropland,2391755.0,2391763.5
+SSP1_RCP26,2055,Eastern,6,Categorical urban,10777.0,10778.25
+SSP1_RCP26,2055,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP1_RCP26,2055,Northern,1,Water,170066.0,170035.75
+SSP1_RCP26,2055,Northern,2,Forest and shrubland,5780546.0,5780492.75
+SSP1_RCP26,2055,Northern,3,Grassland and pasture,224238.0,224215.75
+SSP1_RCP26,2055,Northern,4,Barren,0.0,0.0
+SSP1_RCP26,2055,Northern,5,Cropland,2374279.0,2374329.5
+SSP1_RCP26,2055,Northern,6,Categorical urban,4105.0,4105.25
+SSP1_RCP26,2055,Northern,7,Permanent snow and ice,0.0,0.0
+SSP1_RCP26,2055,Western,1,Water,444132.0,444181.75
+SSP1_RCP26,2055,Western,2,Forest and shrubland,806975.0,806992.0
+SSP1_RCP26,2055,Western,3,Grassland and pasture,135896.0,135899.5
+SSP1_RCP26,2055,Western,4,Barren,0.0,0.0
+SSP1_RCP26,2055,Western,5,Cropland,4130085.0,4130005.75
+SSP1_RCP26,2055,Western,6,Categorical urban,4100.0,4099.75
+SSP1_RCP26,2055,Western,7,Permanent snow and ice,0.0,0.0
+SSP1_RCP26,2060,Central,1,Water,2305330.0,2305274.5
+SSP1_RCP26,2060,Central,2,Forest and shrubland,567246.0,567220.25
+SSP1_RCP26,2060,Central,3,Grassland and pasture,58872.0,58879.5
+SSP1_RCP26,2060,Central,4,Barren,0.0,0.0
+SSP1_RCP26,2060,Central,5,Cropland,3265075.0,3265079.75
+SSP1_RCP26,2060,Central,6,Categorical urban,69002.0,68997.25
+SSP1_RCP26,2060,Central,7,Permanent snow and ice,0.0,0.0
+SSP1_RCP26,2060,Eastern,1,Water,843088.0,842915.5
+SSP1_RCP26,2060,Eastern,2,Forest and shrubland,501741.0,501746.25
+SSP1_RCP26,2060,Eastern,3,Grassland and pasture,64031.0,64044.5
+SSP1_RCP26,2060,Eastern,4,Barren,0.0,0.0
+SSP1_RCP26,2060,Eastern,5,Cropland,2394173.0,2394183.75
+SSP1_RCP26,2060,Eastern,6,Categorical urban,10877.0,10878.25
+SSP1_RCP26,2060,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP1_RCP26,2060,Northern,1,Water,170066.0,170035.75
+SSP1_RCP26,2060,Northern,2,Forest and shrubland,5841427.0,5841368.75
+SSP1_RCP26,2060,Northern,3,Grassland and pasture,152059.0,152043.75
+SSP1_RCP26,2060,Northern,4,Barren,0.0,0.0
+SSP1_RCP26,2060,Northern,5,Cropland,2385577.0,2385625.5
+SSP1_RCP26,2060,Northern,6,Categorical urban,4105.0,4105.25
+SSP1_RCP26,2060,Northern,7,Permanent snow and ice,0.0,0.0
+SSP1_RCP26,2060,Western,1,Water,444132.0,444181.75
+SSP1_RCP26,2060,Western,2,Forest and shrubland,810351.0,810364.75
+SSP1_RCP26,2060,Western,3,Grassland and pasture,125225.0,125228.0
+SSP1_RCP26,2060,Western,4,Barren,0.0,0.0
+SSP1_RCP26,2060,Western,5,Cropland,4137380.0,4137304.5
+SSP1_RCP26,2060,Western,6,Categorical urban,4100.0,4099.75
+SSP1_RCP26,2060,Western,7,Permanent snow and ice,0.0,0.0
+SSP1_RCP26,2065,Central,1,Water,2305330.0,2305274.5
+SSP1_RCP26,2065,Central,2,Forest and shrubland,542705.0,542681.75
+SSP1_RCP26,2065,Central,3,Grassland and pasture,55030.0,55032.25
+SSP1_RCP26,2065,Central,4,Barren,0.0,0.0
+SSP1_RCP26,2065,Central,5,Cropland,3292858.0,3292865.5
+SSP1_RCP26,2065,Central,6,Categorical urban,69602.0,69597.25
+SSP1_RCP26,2065,Central,7,Permanent snow and ice,0.0,0.0
+SSP1_RCP26,2065,Eastern,1,Water,843088.0,842915.5
+SSP1_RCP26,2065,Eastern,2,Forest and shrubland,499664.0,499664.0
+SSP1_RCP26,2065,Eastern,3,Grassland and pasture,53380.0,53398.0
+SSP1_RCP26,2065,Eastern,4,Barren,0.0,0.0
+SSP1_RCP26,2065,Eastern,5,Cropland,2406501.0,2406512.5
+SSP1_RCP26,2065,Eastern,6,Categorical urban,11277.0,11278.25
+SSP1_RCP26,2065,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP1_RCP26,2065,Northern,1,Water,170066.0,170035.75
+SSP1_RCP26,2065,Northern,2,Forest and shrubland,5867569.0,5867512.5
+SSP1_RCP26,2065,Northern,3,Grassland and pasture,121972.0,121956.5
+SSP1_RCP26,2065,Northern,4,Barren,0.0,0.0
+SSP1_RCP26,2065,Northern,5,Cropland,2389322.0,2389369.0
+SSP1_RCP26,2065,Northern,6,Categorical urban,4305.0,4305.25
+SSP1_RCP26,2065,Northern,7,Permanent snow and ice,0.0,0.0
+SSP1_RCP26,2065,Western,1,Water,444132.0,444181.75
+SSP1_RCP26,2065,Western,2,Forest and shrubland,797652.0,797661.25
+SSP1_RCP26,2065,Western,3,Grassland and pasture,111963.0,111968.25
+SSP1_RCP26,2065,Western,4,Barren,0.0,0.0
+SSP1_RCP26,2065,Western,5,Cropland,4163341.0,4163267.75
+SSP1_RCP26,2065,Western,6,Categorical urban,4100.0,4099.75
+SSP1_RCP26,2065,Western,7,Permanent snow and ice,0.0,0.0
+SSP1_RCP26,2070,Central,1,Water,2305330.0,2305274.5
+SSP1_RCP26,2070,Central,2,Forest and shrubland,520397.0,520376.5
+SSP1_RCP26,2070,Central,3,Grassland and pasture,49943.0,49948.0
+SSP1_RCP26,2070,Central,4,Barren,0.0,0.0
+SSP1_RCP26,2070,Central,5,Cropland,3318853.0,3318855.0
+SSP1_RCP26,2070,Central,6,Categorical urban,71002.0,70997.25
+SSP1_RCP26,2070,Central,7,Permanent snow and ice,0.0,0.0
+SSP1_RCP26,2070,Eastern,1,Water,843088.0,842915.5
+SSP1_RCP26,2070,Eastern,2,Forest and shrubland,496227.0,496254.0
+SSP1_RCP26,2070,Eastern,3,Grassland and pasture,44101.0,44096.0
+SSP1_RCP26,2070,Eastern,4,Barren,0.0,0.0
+SSP1_RCP26,2070,Eastern,5,Cropland,2418817.0,2418824.5
+SSP1_RCP26,2070,Eastern,6,Categorical urban,11677.0,11678.25
+SSP1_RCP26,2070,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP1_RCP26,2070,Northern,1,Water,170066.0,170035.75
+SSP1_RCP26,2070,Northern,2,Forest and shrubland,5870705.0,5870627.5
+SSP1_RCP26,2070,Northern,3,Grassland and pasture,108686.0,108688.0
+SSP1_RCP26,2070,Northern,4,Barren,0.0,0.0
+SSP1_RCP26,2070,Northern,5,Cropland,2399272.0,2399322.5
+SSP1_RCP26,2070,Northern,6,Categorical urban,4505.0,4505.25
+SSP1_RCP26,2070,Northern,7,Permanent snow and ice,0.0,0.0
+SSP1_RCP26,2070,Western,1,Water,444132.0,444181.75
+SSP1_RCP26,2070,Western,2,Forest and shrubland,776350.0,776358.5
+SSP1_RCP26,2070,Western,3,Grassland and pasture,101268.0,101271.5
+SSP1_RCP26,2070,Western,4,Barren,0.0,0.0
+SSP1_RCP26,2070,Western,5,Cropland,4195238.0,4195167.25
+SSP1_RCP26,2070,Western,6,Categorical urban,4200.0,4199.75
+SSP1_RCP26,2070,Western,7,Permanent snow and ice,0.0,0.0
+SSP1_RCP26,2075,Central,1,Water,2305330.0,2305274.5
+SSP1_RCP26,2075,Central,2,Forest and shrubland,485101.0,485082.75
+SSP1_RCP26,2075,Central,3,Grassland and pasture,37198.0,37197.75
+SSP1_RCP26,2075,Central,4,Barren,0.0,0.0
+SSP1_RCP26,2075,Central,5,Cropland,3365394.0,3365399.0
+SSP1_RCP26,2075,Central,6,Categorical urban,72502.0,72497.25
+SSP1_RCP26,2075,Central,7,Permanent snow and ice,0.0,0.0
+SSP1_RCP26,2075,Eastern,1,Water,843088.0,842915.5
+SSP1_RCP26,2075,Eastern,2,Forest and shrubland,484378.0,484406.25
+SSP1_RCP26,2075,Eastern,3,Grassland and pasture,31276.0,31271.25
+SSP1_RCP26,2075,Eastern,4,Barren,0.0,0.0
+SSP1_RCP26,2075,Eastern,5,Cropland,2443291.0,2443297.0
+SSP1_RCP26,2075,Eastern,6,Categorical urban,11877.0,11878.25
+SSP1_RCP26,2075,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP1_RCP26,2075,Northern,1,Water,170066.0,170035.75
+SSP1_RCP26,2075,Northern,2,Forest and shrubland,5867642.0,5867564.5
+SSP1_RCP26,2075,Northern,3,Grassland and pasture,101445.0,101445.0
+SSP1_RCP26,2075,Northern,4,Barren,0.0,0.0
+SSP1_RCP26,2075,Northern,5,Cropland,2409376.0,2409428.5
+SSP1_RCP26,2075,Northern,6,Categorical urban,4705.0,4705.25
+SSP1_RCP26,2075,Northern,7,Permanent snow and ice,0.0,0.0
+SSP1_RCP26,2075,Western,1,Water,444132.0,444181.75
+SSP1_RCP26,2075,Western,2,Forest and shrubland,745032.0,745039.0
+SSP1_RCP26,2075,Western,3,Grassland and pasture,79402.0,79406.75
+SSP1_RCP26,2075,Western,4,Barren,0.0,0.0
+SSP1_RCP26,2075,Western,5,Cropland,4248322.0,4248251.5
+SSP1_RCP26,2075,Western,6,Categorical urban,4300.0,4299.75
+SSP1_RCP26,2075,Western,7,Permanent snow and ice,0.0,0.0
+SSP1_RCP26,2080,Central,1,Water,2305330.0,2305274.5
+SSP1_RCP26,2080,Central,2,Forest and shrubland,426322.0,426307.25
+SSP1_RCP26,2080,Central,3,Grassland and pasture,26552.0,26556.25
+SSP1_RCP26,2080,Central,4,Barren,0.0,0.0
+SSP1_RCP26,2080,Central,5,Cropland,3434119.0,3434116.0
+SSP1_RCP26,2080,Central,6,Categorical urban,73202.0,73197.25
+SSP1_RCP26,2080,Central,7,Permanent snow and ice,0.0,0.0
+SSP1_RCP26,2080,Eastern,1,Water,843088.0,842915.5
+SSP1_RCP26,2080,Eastern,2,Forest and shrubland,462239.0,462271.5
+SSP1_RCP26,2080,Eastern,3,Grassland and pasture,16258.0,16258.0
+SSP1_RCP26,2080,Eastern,4,Barren,0.0,0.0
+SSP1_RCP26,2080,Eastern,5,Cropland,2480048.0,2480045.0
+SSP1_RCP26,2080,Eastern,6,Categorical urban,12277.0,12278.25
+SSP1_RCP26,2080,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP1_RCP26,2080,Northern,1,Water,170066.0,170035.75
+SSP1_RCP26,2080,Northern,2,Forest and shrubland,5859379.0,5859292.75
+SSP1_RCP26,2080,Northern,3,Grassland and pasture,91593.0,91589.5
+SSP1_RCP26,2080,Northern,4,Barren,0.0,0.0
+SSP1_RCP26,2080,Northern,5,Cropland,2427191.0,2427255.75
+SSP1_RCP26,2080,Northern,6,Categorical urban,5005.0,5005.25
+SSP1_RCP26,2080,Northern,7,Permanent snow and ice,0.0,0.0
+SSP1_RCP26,2080,Western,1,Water,444132.0,444181.75
+SSP1_RCP26,2080,Western,2,Forest and shrubland,687778.0,687783.5
+SSP1_RCP26,2080,Western,3,Grassland and pasture,47460.0,47465.5
+SSP1_RCP26,2080,Western,4,Barren,0.0,0.0
+SSP1_RCP26,2080,Western,5,Cropland,4337318.0,4337248.25
+SSP1_RCP26,2080,Western,6,Categorical urban,4500.0,4499.75
+SSP1_RCP26,2080,Western,7,Permanent snow and ice,0.0,0.0
+SSP1_RCP26,2085,Central,1,Water,2305330.0,2305274.5
+SSP1_RCP26,2085,Central,2,Forest and shrubland,380458.0,380446.25
+SSP1_RCP26,2085,Central,3,Grassland and pasture,19802.0,19808.75
+SSP1_RCP26,2085,Central,4,Barren,0.0,0.0
+SSP1_RCP26,2085,Central,5,Cropland,3485133.0,3485124.5
+SSP1_RCP26,2085,Central,6,Categorical urban,74802.0,74797.25
+SSP1_RCP26,2085,Central,7,Permanent snow and ice,0.0,0.0
+SSP1_RCP26,2085,Eastern,1,Water,843088.0,842915.5
+SSP1_RCP26,2085,Eastern,2,Forest and shrubland,441557.0,441590.75
+SSP1_RCP26,2085,Eastern,3,Grassland and pasture,7418.0,7417.75
+SSP1_RCP26,2085,Eastern,4,Barren,0.0,0.0
+SSP1_RCP26,2085,Eastern,5,Cropland,2509070.0,2509066.0
+SSP1_RCP26,2085,Eastern,6,Categorical urban,12777.0,12778.25
+SSP1_RCP26,2085,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP1_RCP26,2085,Northern,1,Water,170066.0,170035.75
+SSP1_RCP26,2085,Northern,2,Forest and shrubland,5849894.0,5849804.5
+SSP1_RCP26,2085,Northern,3,Grassland and pasture,82447.0,82446.0
+SSP1_RCP26,2085,Northern,4,Barren,0.0,0.0
+SSP1_RCP26,2085,Northern,5,Cropland,2445822.0,2445887.5
+SSP1_RCP26,2085,Northern,6,Categorical urban,5005.0,5005.25
+SSP1_RCP26,2085,Northern,7,Permanent snow and ice,0.0,0.0
+SSP1_RCP26,2085,Western,1,Water,444132.0,444181.75
+SSP1_RCP26,2085,Western,2,Forest and shrubland,647528.0,647526.0
+SSP1_RCP26,2085,Western,3,Grassland and pasture,22257.0,22259.75
+SSP1_RCP26,2085,Western,4,Barren,0.0,0.0
+SSP1_RCP26,2085,Western,5,Cropland,4402571.0,4402511.5
+SSP1_RCP26,2085,Western,6,Categorical urban,4700.0,4699.75
+SSP1_RCP26,2085,Western,7,Permanent snow and ice,0.0,0.0
+SSP1_RCP26,2090,Central,1,Water,2305330.0,2305274.5
+SSP1_RCP26,2090,Central,2,Forest and shrubland,366847.0,366838.0
+SSP1_RCP26,2090,Central,3,Grassland and pasture,18302.0,18308.75
+SSP1_RCP26,2090,Central,4,Barren,0.0,0.0
+SSP1_RCP26,2090,Central,5,Cropland,3499044.0,3499032.75
+SSP1_RCP26,2090,Central,6,Categorical urban,76002.0,75997.25
+SSP1_RCP26,2090,Central,7,Permanent snow and ice,0.0,0.0
+SSP1_RCP26,2090,Eastern,1,Water,843088.0,842915.5
+SSP1_RCP26,2090,Eastern,2,Forest and shrubland,435769.0,435801.5
+SSP1_RCP26,2090,Eastern,3,Grassland and pasture,6148.0,6149.5
+SSP1_RCP26,2090,Eastern,4,Barren,0.0,0.0
+SSP1_RCP26,2090,Eastern,5,Cropland,2516028.0,2516023.5
+SSP1_RCP26,2090,Eastern,6,Categorical urban,12877.0,12878.25
+SSP1_RCP26,2090,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP1_RCP26,2090,Northern,1,Water,170066.0,170035.75
+SSP1_RCP26,2090,Northern,2,Forest and shrubland,5844797.0,5844711.5
+SSP1_RCP26,2090,Northern,3,Grassland and pasture,78825.0,78821.75
+SSP1_RCP26,2090,Northern,4,Barren,0.0,0.0
+SSP1_RCP26,2090,Northern,5,Cropland,2454241.0,2454304.75
+SSP1_RCP26,2090,Northern,6,Categorical urban,5305.0,5305.25
+SSP1_RCP26,2090,Northern,7,Permanent snow and ice,0.0,0.0
+SSP1_RCP26,2090,Western,1,Water,444132.0,444181.75
+SSP1_RCP26,2090,Western,2,Forest and shrubland,637850.0,637841.5
+SSP1_RCP26,2090,Western,3,Grassland and pasture,17709.0,17710.25
+SSP1_RCP26,2090,Western,4,Barren,0.0,0.0
+SSP1_RCP26,2090,Western,5,Cropland,4416697.0,4416645.5
+SSP1_RCP26,2090,Western,6,Categorical urban,4800.0,4799.75
+SSP1_RCP26,2090,Western,7,Permanent snow and ice,0.0,0.0
+SSP1_RCP26,2095,Central,1,Water,2305330.0,2305274.5
+SSP1_RCP26,2095,Central,2,Forest and shrubland,365047.0,365038.0
+SSP1_RCP26,2095,Central,3,Grassland and pasture,16982.0,16988.75
+SSP1_RCP26,2095,Central,4,Barren,0.0,0.0
+SSP1_RCP26,2095,Central,5,Cropland,3500252.0,3500240.5
+SSP1_RCP26,2095,Central,6,Categorical urban,77914.0,77909.5
+SSP1_RCP26,2095,Central,7,Permanent snow and ice,0.0,0.0
+SSP1_RCP26,2095,Eastern,1,Water,843088.0,842915.5
+SSP1_RCP26,2095,Eastern,2,Forest and shrubland,435869.0,435901.5
+SSP1_RCP26,2095,Eastern,3,Grassland and pasture,4068.0,4073.75
+SSP1_RCP26,2095,Eastern,4,Barren,0.0,0.0
+SSP1_RCP26,2095,Eastern,5,Cropland,2517420.0,2517411.5
+SSP1_RCP26,2095,Eastern,6,Categorical urban,13465.0,13466.0
+SSP1_RCP26,2095,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP1_RCP26,2095,Northern,1,Water,170066.0,170035.75
+SSP1_RCP26,2095,Northern,2,Forest and shrubland,5846897.0,5846811.5
+SSP1_RCP26,2095,Northern,3,Grassland and pasture,81420.0,81412.25
+SSP1_RCP26,2095,Northern,4,Barren,0.0,0.0
+SSP1_RCP26,2095,Northern,5,Cropland,2449246.0,2449314.25
+SSP1_RCP26,2095,Northern,6,Categorical urban,5605.0,5605.25
+SSP1_RCP26,2095,Northern,7,Permanent snow and ice,0.0,0.0
+SSP1_RCP26,2095,Western,1,Water,444132.0,444181.75
+SSP1_RCP26,2095,Western,2,Forest and shrubland,638150.0,638141.5
+SSP1_RCP26,2095,Western,3,Grassland and pasture,10200.0,10200.0
+SSP1_RCP26,2095,Western,4,Barren,0.0,0.0
+SSP1_RCP26,2095,Western,5,Cropland,4423906.0,4423855.75
+SSP1_RCP26,2095,Western,6,Categorical urban,4800.0,4799.75
+SSP1_RCP26,2095,Western,7,Permanent snow and ice,0.0,0.0
+SSP1_RCP26,2100,Central,1,Water,2305330.0,2305274.5
+SSP1_RCP26,2100,Central,2,Forest and shrubland,368977.0,368972.0
+SSP1_RCP26,2100,Central,3,Grassland and pasture,24402.0,24404.75
+SSP1_RCP26,2100,Central,4,Barren,0.0,0.0
+SSP1_RCP26,2100,Central,5,Cropland,3487402.0,3487390.5
+SSP1_RCP26,2100,Central,6,Categorical urban,79414.0,79409.5
+SSP1_RCP26,2100,Central,7,Permanent snow and ice,0.0,0.0
+SSP1_RCP26,2100,Eastern,1,Water,843088.0,842915.5
+SSP1_RCP26,2100,Eastern,2,Forest and shrubland,439169.0,439201.5
+SSP1_RCP26,2100,Eastern,3,Grassland and pasture,4761.0,4766.5
+SSP1_RCP26,2100,Eastern,4,Barren,0.0,0.0
+SSP1_RCP26,2100,Eastern,5,Cropland,2512948.0,2512939.0
+SSP1_RCP26,2100,Eastern,6,Categorical urban,13944.0,13945.75
+SSP1_RCP26,2100,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP1_RCP26,2100,Northern,1,Water,170066.0,170035.75
+SSP1_RCP26,2100,Northern,2,Forest and shrubland,5896598.0,5896510.75
+SSP1_RCP26,2100,Northern,3,Grassland and pasture,87505.0,87498.75
+SSP1_RCP26,2100,Northern,4,Barren,0.0,0.0
+SSP1_RCP26,2100,Northern,5,Cropland,2393160.0,2393228.5
+SSP1_RCP26,2100,Northern,6,Categorical urban,5905.0,5905.25
+SSP1_RCP26,2100,Northern,7,Permanent snow and ice,0.0,0.0
+SSP1_RCP26,2100,Western,1,Water,444132.0,444181.75
+SSP1_RCP26,2100,Western,2,Forest and shrubland,649219.0,649215.25
+SSP1_RCP26,2100,Western,3,Grassland and pasture,26793.0,26793.25
+SSP1_RCP26,2100,Western,4,Barren,0.0,0.0
+SSP1_RCP26,2100,Western,5,Cropland,4396044.0,4395988.75
+SSP1_RCP26,2100,Western,6,Categorical urban,5000.0,4999.75
+SSP1_RCP26,2100,Western,7,Permanent snow and ice,0.0,0.0
+SSP2_RCP45,2020,Central,1,Water,2305330.0,2305274.5
+SSP2_RCP45,2020,Central,2,Forest and shrubland,857051.0,857029.25
+SSP2_RCP45,2020,Central,3,Grassland and pasture,123391.0,123399.75
+SSP2_RCP45,2020,Central,4,Barren,0.0,0.0
+SSP2_RCP45,2020,Central,5,Cropland,2933851.0,2933850.5
+SSP2_RCP45,2020,Central,6,Categorical urban,45902.0,45897.25
+SSP2_RCP45,2020,Central,7,Permanent snow and ice,0.0,0.0
+SSP2_RCP45,2020,Eastern,1,Water,843088.0,842915.5
+SSP2_RCP45,2020,Eastern,2,Forest and shrubland,609576.0,609590.75
+SSP2_RCP45,2020,Eastern,3,Grassland and pasture,106749.0,106750.5
+SSP2_RCP45,2020,Eastern,4,Barren,0.0,0.0
+SSP2_RCP45,2020,Eastern,5,Cropland,2250018.0,2250031.25
+SSP2_RCP45,2020,Eastern,6,Categorical urban,4479.0,4480.25
+SSP2_RCP45,2020,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP2_RCP45,2020,Northern,1,Water,170066.0,170035.75
+SSP2_RCP45,2020,Northern,2,Forest and shrubland,5589330.0,5589272.25
+SSP2_RCP45,2020,Northern,3,Grassland and pasture,254228.0,254246.5
+SSP2_RCP45,2020,Northern,4,Barren,0.0,0.0
+SSP2_RCP45,2020,Northern,5,Cropland,2536810.0,2536824.5
+SSP2_RCP45,2020,Northern,6,Categorical urban,2800.0,2800.0
+SSP2_RCP45,2020,Northern,7,Permanent snow and ice,0.0,0.0
+SSP2_RCP45,2020,Western,1,Water,444132.0,444181.75
+SSP2_RCP45,2020,Western,2,Forest and shrubland,964270.0,964279.75
+SSP2_RCP45,2020,Western,3,Grassland and pasture,257380.0,257361.5
+SSP2_RCP45,2020,Western,4,Barren,0.0,0.0
+SSP2_RCP45,2020,Western,5,Cropland,3853401.0,3853351.25
+SSP2_RCP45,2020,Western,6,Categorical urban,2005.0,2004.5
+SSP2_RCP45,2020,Western,7,Permanent snow and ice,0.0,0.0
+SSP2_RCP45,2025,Central,1,Water,2305330.0,2305274.5
+SSP2_RCP45,2025,Central,2,Forest and shrubland,809019.0,808997.25
+SSP2_RCP45,2025,Central,3,Grassland and pasture,104626.0,104631.25
+SSP2_RCP45,2025,Central,4,Barren,0.0,0.0
+SSP2_RCP45,2025,Central,5,Cropland,2998148.0,2998151.0
+SSP2_RCP45,2025,Central,6,Categorical urban,48402.0,48397.25
+SSP2_RCP45,2025,Central,7,Permanent snow and ice,0.0,0.0
+SSP2_RCP45,2025,Eastern,1,Water,843088.0,842915.5
+SSP2_RCP45,2025,Eastern,2,Forest and shrubland,590287.0,590300.0
+SSP2_RCP45,2025,Eastern,3,Grassland and pasture,93543.0,93544.25
+SSP2_RCP45,2025,Eastern,4,Barren,0.0,0.0
+SSP2_RCP45,2025,Eastern,5,Cropland,2282413.0,2282428.25
+SSP2_RCP45,2025,Eastern,6,Categorical urban,4579.0,4580.25
+SSP2_RCP45,2025,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP2_RCP45,2025,Northern,1,Water,170066.0,170035.75
+SSP2_RCP45,2025,Northern,2,Forest and shrubland,5615076.0,5615007.25
+SSP2_RCP45,2025,Northern,3,Grassland and pasture,233995.0,234010.5
+SSP2_RCP45,2025,Northern,4,Barren,0.0,0.0
+SSP2_RCP45,2025,Northern,5,Cropland,2531297.0,2531325.5
+SSP2_RCP45,2025,Northern,6,Categorical urban,2800.0,2800.0
+SSP2_RCP45,2025,Northern,7,Permanent snow and ice,0.0,0.0
+SSP2_RCP45,2025,Western,1,Water,444132.0,444181.75
+SSP2_RCP45,2025,Western,2,Forest and shrubland,922207.0,922206.5
+SSP2_RCP45,2025,Western,3,Grassland and pasture,220642.0,220628.5
+SSP2_RCP45,2025,Western,4,Barren,0.0,0.0
+SSP2_RCP45,2025,Western,5,Cropland,3932202.0,3932157.5
+SSP2_RCP45,2025,Western,6,Categorical urban,2005.0,2004.5
+SSP2_RCP45,2025,Western,7,Permanent snow and ice,0.0,0.0
+SSP2_RCP45,2030,Central,1,Water,2305330.0,2305274.5
+SSP2_RCP45,2030,Central,2,Forest and shrubland,773281.0,773256.0
+SSP2_RCP45,2030,Central,3,Grassland and pasture,77433.0,77435.0
+SSP2_RCP45,2030,Central,4,Barren,0.0,0.0
+SSP2_RCP45,2030,Central,5,Cropland,3058879.0,3058888.5
+SSP2_RCP45,2030,Central,6,Categorical urban,50602.0,50597.25
+SSP2_RCP45,2030,Central,7,Permanent snow and ice,0.0,0.0
+SSP2_RCP45,2030,Eastern,1,Water,843088.0,842915.5
+SSP2_RCP45,2030,Eastern,2,Forest and shrubland,574783.0,574795.5
+SSP2_RCP45,2030,Eastern,3,Grassland and pasture,72322.0,72324.0
+SSP2_RCP45,2030,Eastern,4,Barren,0.0,0.0
+SSP2_RCP45,2030,Eastern,5,Cropland,2318638.0,2318653.0
+SSP2_RCP45,2030,Eastern,6,Categorical urban,5079.0,5080.25
+SSP2_RCP45,2030,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP2_RCP45,2030,Northern,1,Water,170066.0,170035.75
+SSP2_RCP45,2030,Northern,2,Forest and shrubland,5628772.0,5628693.5
+SSP2_RCP45,2030,Northern,3,Grassland and pasture,210435.0,210446.25
+SSP2_RCP45,2030,Northern,4,Barren,0.0,0.0
+SSP2_RCP45,2030,Northern,5,Cropland,2541161.0,2541203.5
+SSP2_RCP45,2030,Northern,6,Categorical urban,2800.0,2800.0
+SSP2_RCP45,2030,Northern,7,Permanent snow and ice,0.0,0.0
+SSP2_RCP45,2030,Western,1,Water,444132.0,444181.75
+SSP2_RCP45,2030,Western,2,Forest and shrubland,891632.0,891630.5
+SSP2_RCP45,2030,Western,3,Grassland and pasture,167817.0,167805.75
+SSP2_RCP45,2030,Western,4,Barren,0.0,0.0
+SSP2_RCP45,2030,Western,5,Cropland,4015602.0,4015556.25
+SSP2_RCP45,2030,Western,6,Categorical urban,2005.0,2004.5
+SSP2_RCP45,2030,Western,7,Permanent snow and ice,0.0,0.0
+SSP2_RCP45,2035,Central,1,Water,2305330.0,2305274.5
+SSP2_RCP45,2035,Central,2,Forest and shrubland,733105.0,733080.5
+SSP2_RCP45,2035,Central,3,Grassland and pasture,52079.0,52084.5
+SSP2_RCP45,2035,Central,4,Barren,0.0,0.0
+SSP2_RCP45,2035,Central,5,Cropland,3121809.0,3121814.5
+SSP2_RCP45,2035,Central,6,Categorical urban,53202.0,53197.25
+SSP2_RCP45,2035,Central,7,Permanent snow and ice,0.0,0.0
+SSP2_RCP45,2035,Eastern,1,Water,843088.0,842915.5
+SSP2_RCP45,2035,Eastern,2,Forest and shrubland,556749.0,556764.0
+SSP2_RCP45,2035,Eastern,3,Grassland and pasture,53393.0,53396.0
+SSP2_RCP45,2035,Eastern,4,Barren,0.0,0.0
+SSP2_RCP45,2035,Eastern,5,Cropland,2355301.0,2355312.5
+SSP2_RCP45,2035,Eastern,6,Categorical urban,5379.0,5380.25
+SSP2_RCP45,2035,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP2_RCP45,2035,Northern,1,Water,170066.0,170035.75
+SSP2_RCP45,2035,Northern,2,Forest and shrubland,5631062.0,5630966.5
+SSP2_RCP45,2035,Northern,3,Grassland and pasture,181311.0,181315.75
+SSP2_RCP45,2035,Northern,4,Barren,0.0,0.0
+SSP2_RCP45,2035,Northern,5,Cropland,2567895.0,2567961.0
+SSP2_RCP45,2035,Northern,6,Categorical urban,2900.0,2900.0
+SSP2_RCP45,2035,Northern,7,Permanent snow and ice,0.0,0.0
+SSP2_RCP45,2035,Western,1,Water,444132.0,444181.75
+SSP2_RCP45,2035,Western,2,Forest and shrubland,851476.0,851480.75
+SSP2_RCP45,2035,Western,3,Grassland and pasture,113111.0,113107.5
+SSP2_RCP45,2035,Western,4,Barren,0.0,0.0
+SSP2_RCP45,2035,Western,5,Cropland,4110164.0,4110104.25
+SSP2_RCP45,2035,Western,6,Categorical urban,2305.0,2304.5
+SSP2_RCP45,2035,Western,7,Permanent snow and ice,0.0,0.0
+SSP2_RCP45,2040,Central,1,Water,2305330.0,2305274.5
+SSP2_RCP45,2040,Central,2,Forest and shrubland,690955.0,690928.25
+SSP2_RCP45,2040,Central,3,Grassland and pasture,40164.0,40169.0
+SSP2_RCP45,2040,Central,4,Barren,0.0,0.0
+SSP2_RCP45,2040,Central,5,Cropland,3173974.0,3173982.25
+SSP2_RCP45,2040,Central,6,Categorical urban,55102.0,55097.25
+SSP2_RCP45,2040,Central,7,Permanent snow and ice,0.0,0.0
+SSP2_RCP45,2040,Eastern,1,Water,843088.0,842915.5
+SSP2_RCP45,2040,Eastern,2,Forest and shrubland,536631.0,536651.0
+SSP2_RCP45,2040,Eastern,3,Grassland and pasture,38380.0,38383.5
+SSP2_RCP45,2040,Eastern,4,Barren,0.0,0.0
+SSP2_RCP45,2040,Eastern,5,Cropland,2390232.0,2390238.0
+SSP2_RCP45,2040,Eastern,6,Categorical urban,5579.0,5580.25
+SSP2_RCP45,2040,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP2_RCP45,2040,Northern,1,Water,170066.0,170035.75
+SSP2_RCP45,2040,Northern,2,Forest and shrubland,5630061.0,5629969.0
+SSP2_RCP45,2040,Northern,3,Grassland and pasture,157070.0,157070.25
+SSP2_RCP45,2040,Northern,4,Barren,0.0,0.0
+SSP2_RCP45,2040,Northern,5,Cropland,2593037.0,2593104.0
+SSP2_RCP45,2040,Northern,6,Categorical urban,3000.0,3000.0
+SSP2_RCP45,2040,Northern,7,Permanent snow and ice,0.0,0.0
+SSP2_RCP45,2040,Western,1,Water,444132.0,444181.75
+SSP2_RCP45,2040,Western,2,Forest and shrubland,819322.0,819321.75
+SSP2_RCP45,2040,Western,3,Grassland and pasture,68505.0,68508.5
+SSP2_RCP45,2040,Western,4,Barren,0.0,0.0
+SSP2_RCP45,2040,Western,5,Cropland,4186924.0,4186862.25
+SSP2_RCP45,2040,Western,6,Categorical urban,2305.0,2304.5
+SSP2_RCP45,2040,Western,7,Permanent snow and ice,0.0,0.0
+SSP2_RCP45,2045,Central,1,Water,2305330.0,2305274.5
+SSP2_RCP45,2045,Central,2,Forest and shrubland,629240.0,629220.75
+SSP2_RCP45,2045,Central,3,Grassland and pasture,35322.0,35327.0
+SSP2_RCP45,2045,Central,4,Barren,0.0,0.0
+SSP2_RCP45,2045,Central,5,Cropland,3239031.0,3239031.75
+SSP2_RCP45,2045,Central,6,Categorical urban,56602.0,56597.25
+SSP2_RCP45,2045,Central,7,Permanent snow and ice,0.0,0.0
+SSP2_RCP45,2045,Eastern,1,Water,843088.0,842915.5
+SSP2_RCP45,2045,Eastern,2,Forest and shrubland,514906.0,514933.75
+SSP2_RCP45,2045,Eastern,3,Grassland and pasture,30619.0,30616.25
+SSP2_RCP45,2045,Eastern,4,Barren,0.0,0.0
+SSP2_RCP45,2045,Eastern,5,Cropland,2419618.0,2419622.5
+SSP2_RCP45,2045,Eastern,6,Categorical urban,5679.0,5680.25
+SSP2_RCP45,2045,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP2_RCP45,2045,Northern,1,Water,170066.0,170035.75
+SSP2_RCP45,2045,Northern,2,Forest and shrubland,5616785.0,5616688.5
+SSP2_RCP45,2045,Northern,3,Grassland and pasture,113126.0,113130.0
+SSP2_RCP45,2045,Northern,4,Barren,0.0,0.0
+SSP2_RCP45,2045,Northern,5,Cropland,2650257.0,2650324.75
+SSP2_RCP45,2045,Northern,6,Categorical urban,3000.0,3000.0
+SSP2_RCP45,2045,Northern,7,Permanent snow and ice,0.0,0.0
+SSP2_RCP45,2045,Western,1,Water,444132.0,444181.75
+SSP2_RCP45,2045,Western,2,Forest and shrubland,752011.0,752016.5
+SSP2_RCP45,2045,Western,3,Grassland and pasture,52082.0,52083.75
+SSP2_RCP45,2045,Western,4,Barren,0.0,0.0
+SSP2_RCP45,2045,Western,5,Cropland,4270558.0,4270492.25
+SSP2_RCP45,2045,Western,6,Categorical urban,2405.0,2404.5
+SSP2_RCP45,2045,Western,7,Permanent snow and ice,0.0,0.0
+SSP2_RCP45,2050,Central,1,Water,2305330.0,2305274.5
+SSP2_RCP45,2050,Central,2,Forest and shrubland,572037.0,572027.75
+SSP2_RCP45,2050,Central,3,Grassland and pasture,27422.0,27427.0
+SSP2_RCP45,2050,Central,4,Barren,0.0,0.0
+SSP2_RCP45,2050,Central,5,Cropland,3302434.0,3302424.75
+SSP2_RCP45,2050,Central,6,Categorical urban,58302.0,58297.25
+SSP2_RCP45,2050,Central,7,Permanent snow and ice,0.0,0.0
+SSP2_RCP45,2050,Eastern,1,Water,843088.0,842915.5
+SSP2_RCP45,2050,Eastern,2,Forest and shrubland,493391.0,493418.75
+SSP2_RCP45,2050,Eastern,3,Grassland and pasture,20472.0,20469.0
+SSP2_RCP45,2050,Eastern,4,Barren,0.0,0.0
+SSP2_RCP45,2050,Eastern,5,Cropland,2451080.0,2451084.75
+SSP2_RCP45,2050,Eastern,6,Categorical urban,5879.0,5880.25
+SSP2_RCP45,2050,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP2_RCP45,2050,Northern,1,Water,170066.0,170035.75
+SSP2_RCP45,2050,Northern,2,Forest and shrubland,5599792.0,5599696.25
+SSP2_RCP45,2050,Northern,3,Grassland and pasture,81423.0,81427.75
+SSP2_RCP45,2050,Northern,4,Barren,0.0,0.0
+SSP2_RCP45,2050,Northern,5,Cropland,2698553.0,2698619.25
+SSP2_RCP45,2050,Northern,6,Categorical urban,3400.0,3400.0
+SSP2_RCP45,2050,Northern,7,Permanent snow and ice,0.0,0.0
+SSP2_RCP45,2050,Western,1,Water,444132.0,444181.75
+SSP2_RCP45,2050,Western,2,Forest and shrubland,704657.0,704650.75
+SSP2_RCP45,2050,Western,3,Grassland and pasture,36050.0,36050.5
+SSP2_RCP45,2050,Western,4,Barren,0.0,0.0
+SSP2_RCP45,2050,Western,5,Cropland,4333644.0,4333591.25
+SSP2_RCP45,2050,Western,6,Categorical urban,2705.0,2704.5
+SSP2_RCP45,2050,Western,7,Permanent snow and ice,0.0,0.0
+SSP2_RCP45,2055,Central,1,Water,2305330.0,2305274.5
+SSP2_RCP45,2055,Central,2,Forest and shrubland,518311.0,518306.0
+SSP2_RCP45,2055,Central,3,Grassland and pasture,22492.0,22497.0
+SSP2_RCP45,2055,Central,4,Barren,0.0,0.0
+SSP2_RCP45,2055,Central,5,Cropland,3358190.0,3358176.5
+SSP2_RCP45,2055,Central,6,Categorical urban,61202.0,61197.25
+SSP2_RCP45,2055,Central,7,Permanent snow and ice,0.0,0.0
+SSP2_RCP45,2055,Eastern,1,Water,843088.0,842915.5
+SSP2_RCP45,2055,Eastern,2,Forest and shrubland,473551.0,473589.25
+SSP2_RCP45,2055,Eastern,3,Grassland and pasture,15082.0,15074.75
+SSP2_RCP45,2055,Eastern,4,Barren,0.0,0.0
+SSP2_RCP45,2055,Eastern,5,Cropland,2475910.0,2475908.5
+SSP2_RCP45,2055,Eastern,6,Categorical urban,6279.0,6280.25
+SSP2_RCP45,2055,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP2_RCP45,2055,Northern,1,Water,170066.0,170035.75
+SSP2_RCP45,2055,Northern,2,Forest and shrubland,5582100.0,5581990.0
+SSP2_RCP45,2055,Northern,3,Grassland and pasture,61618.0,61625.0
+SSP2_RCP45,2055,Northern,4,Barren,0.0,0.0
+SSP2_RCP45,2055,Northern,5,Cropland,2736045.0,2736123.0
+SSP2_RCP45,2055,Northern,6,Categorical urban,3405.0,3405.25
+SSP2_RCP45,2055,Northern,7,Permanent snow and ice,0.0,0.0
+SSP2_RCP45,2055,Western,1,Water,444132.0,444181.75
+SSP2_RCP45,2055,Western,2,Forest and shrubland,659842.0,659844.25
+SSP2_RCP45,2055,Western,3,Grassland and pasture,28044.0,28044.0
+SSP2_RCP45,2055,Western,4,Barren,0.0,0.0
+SSP2_RCP45,2055,Western,5,Cropland,4386365.0,4386304.25
+SSP2_RCP45,2055,Western,6,Categorical urban,2805.0,2804.5
+SSP2_RCP45,2055,Western,7,Permanent snow and ice,0.0,0.0
+SSP2_RCP45,2060,Central,1,Water,2305330.0,2305274.5
+SSP2_RCP45,2060,Central,2,Forest and shrubland,466203.0,466194.5
+SSP2_RCP45,2060,Central,3,Grassland and pasture,15492.0,15497.0
+SSP2_RCP45,2060,Central,4,Barren,0.0,0.0
+SSP2_RCP45,2060,Central,5,Cropland,3415498.0,3415488.0
+SSP2_RCP45,2060,Central,6,Categorical urban,63002.0,62997.25
+SSP2_RCP45,2060,Central,7,Permanent snow and ice,0.0,0.0
+SSP2_RCP45,2060,Eastern,1,Water,843088.0,842915.5
+SSP2_RCP45,2060,Eastern,2,Forest and shrubland,453184.0,453218.75
+SSP2_RCP45,2060,Eastern,3,Grassland and pasture,8095.0,8097.0
+SSP2_RCP45,2060,Eastern,4,Barren,0.0,0.0
+SSP2_RCP45,2060,Eastern,5,Cropland,2502764.0,2502756.75
+SSP2_RCP45,2060,Eastern,6,Categorical urban,6779.0,6780.25
+SSP2_RCP45,2060,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP2_RCP45,2060,Northern,1,Water,170066.0,170035.75
+SSP2_RCP45,2060,Northern,2,Forest and shrubland,5569424.0,5569316.5
+SSP2_RCP45,2060,Northern,3,Grassland and pasture,38205.0,38202.75
+SSP2_RCP45,2060,Northern,4,Barren,0.0,0.0
+SSP2_RCP45,2060,Northern,5,Cropland,2771834.0,2771918.75
+SSP2_RCP45,2060,Northern,6,Categorical urban,3705.0,3705.25
+SSP2_RCP45,2060,Northern,7,Permanent snow and ice,0.0,0.0
+SSP2_RCP45,2060,Western,1,Water,444132.0,444181.75
+SSP2_RCP45,2060,Western,2,Forest and shrubland,612544.0,612565.0
+SSP2_RCP45,2060,Western,3,Grassland and pasture,16700.0,16700.0
+SSP2_RCP45,2060,Western,4,Barren,0.0,0.0
+SSP2_RCP45,2060,Western,5,Cropland,4445007.0,4444927.5
+SSP2_RCP45,2060,Western,6,Categorical urban,2805.0,2804.5
+SSP2_RCP45,2060,Western,7,Permanent snow and ice,0.0,0.0
+SSP2_RCP45,2065,Central,1,Water,2305330.0,2305274.5
+SSP2_RCP45,2065,Central,2,Forest and shrubland,424086.0,424085.25
+SSP2_RCP45,2065,Central,3,Grassland and pasture,10962.0,10962.0
+SSP2_RCP45,2065,Central,4,Barren,0.0,0.0
+SSP2_RCP45,2065,Central,5,Cropland,3460842.0,3460829.75
+SSP2_RCP45,2065,Central,6,Categorical urban,64305.0,64299.75
+SSP2_RCP45,2065,Central,7,Permanent snow and ice,0.0,0.0
+SSP2_RCP45,2065,Eastern,1,Water,843088.0,842915.5
+SSP2_RCP45,2065,Eastern,2,Forest and shrubland,435678.0,435716.75
+SSP2_RCP45,2065,Eastern,3,Grassland and pasture,5009.0,5009.75
+SSP2_RCP45,2065,Eastern,4,Barren,0.0,0.0
+SSP2_RCP45,2065,Eastern,5,Cropland,2523159.0,2523148.5
+SSP2_RCP45,2065,Eastern,6,Categorical urban,6976.0,6977.75
+SSP2_RCP45,2065,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP2_RCP45,2065,Northern,1,Water,170066.0,170035.75
+SSP2_RCP45,2065,Northern,2,Forest and shrubland,5541280.0,5541170.0
+SSP2_RCP45,2065,Northern,3,Grassland and pasture,27091.0,27090.25
+SSP2_RCP45,2065,Northern,4,Barren,0.0,0.0
+SSP2_RCP45,2065,Northern,5,Cropland,2810992.0,2811077.75
+SSP2_RCP45,2065,Northern,6,Categorical urban,3805.0,3805.25
+SSP2_RCP45,2065,Northern,7,Permanent snow and ice,0.0,0.0
+SSP2_RCP45,2065,Western,1,Water,444132.0,444181.75
+SSP2_RCP45,2065,Western,2,Forest and shrubland,580418.0,580438.0
+SSP2_RCP45,2065,Western,3,Grassland and pasture,9900.0,9900.0
+SSP2_RCP45,2065,Western,4,Barren,0.0,0.0
+SSP2_RCP45,2065,Western,5,Cropland,4483833.0,4483754.5
+SSP2_RCP45,2065,Western,6,Categorical urban,2905.0,2904.5
+SSP2_RCP45,2065,Western,7,Permanent snow and ice,0.0,0.0
+SSP2_RCP45,2070,Central,1,Water,2305330.0,2305274.5
+SSP2_RCP45,2070,Central,2,Forest and shrubland,385887.0,385882.75
+SSP2_RCP45,2070,Central,3,Grassland and pasture,9090.0,9084.75
+SSP2_RCP45,2070,Central,4,Barren,0.0,0.0
+SSP2_RCP45,2070,Central,5,Cropland,3499213.0,3499209.5
+SSP2_RCP45,2070,Central,6,Categorical urban,66005.0,65999.75
+SSP2_RCP45,2070,Central,7,Permanent snow and ice,0.0,0.0
+SSP2_RCP45,2070,Eastern,1,Water,843088.0,842915.5
+SSP2_RCP45,2070,Eastern,2,Forest and shrubland,419465.0,419508.0
+SSP2_RCP45,2070,Eastern,3,Grassland and pasture,2924.0,2920.0
+SSP2_RCP45,2070,Eastern,4,Barren,0.0,0.0
+SSP2_RCP45,2070,Eastern,5,Cropland,2541257.0,2541247.0
+SSP2_RCP45,2070,Eastern,6,Categorical urban,7176.0,7177.75
+SSP2_RCP45,2070,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP2_RCP45,2070,Northern,1,Water,170066.0,170035.75
+SSP2_RCP45,2070,Northern,2,Forest and shrubland,5521428.0,5521319.0
+SSP2_RCP45,2070,Northern,3,Grassland and pasture,15676.0,15680.0
+SSP2_RCP45,2070,Northern,4,Barren,0.0,0.0
+SSP2_RCP45,2070,Northern,5,Cropland,2842159.0,2842239.0
+SSP2_RCP45,2070,Northern,6,Categorical urban,3905.0,3905.25
+SSP2_RCP45,2070,Northern,7,Permanent snow and ice,0.0,0.0
+SSP2_RCP45,2070,Western,1,Water,444132.0,444181.75
+SSP2_RCP45,2070,Western,2,Forest and shrubland,548143.0,548166.0
+SSP2_RCP45,2070,Western,3,Grassland and pasture,5300.0,5300.0
+SSP2_RCP45,2070,Western,4,Barren,0.0,0.0
+SSP2_RCP45,2070,Western,5,Cropland,4520608.0,4520526.5
+SSP2_RCP45,2070,Western,6,Categorical urban,3005.0,3004.5
+SSP2_RCP45,2070,Western,7,Permanent snow and ice,0.0,0.0
+SSP2_RCP45,2075,Central,1,Water,2305330.0,2305274.5
+SSP2_RCP45,2075,Central,2,Forest and shrubland,349791.0,349787.25
+SSP2_RCP45,2075,Central,3,Grassland and pasture,6540.0,6539.75
+SSP2_RCP45,2075,Central,4,Barren,0.0,0.0
+SSP2_RCP45,2075,Central,5,Cropland,3535959.0,3535950.0
+SSP2_RCP45,2075,Central,6,Categorical urban,67905.0,67899.75
+SSP2_RCP45,2075,Central,7,Permanent snow and ice,0.0,0.0
+SSP2_RCP45,2075,Eastern,1,Water,843088.0,842915.5
+SSP2_RCP45,2075,Eastern,2,Forest and shrubland,402891.0,402927.75
+SSP2_RCP45,2075,Eastern,3,Grassland and pasture,1904.0,1905.0
+SSP2_RCP45,2075,Eastern,4,Barren,0.0,0.0
+SSP2_RCP45,2075,Eastern,5,Cropland,2558551.0,2558542.25
+SSP2_RCP45,2075,Eastern,6,Categorical urban,7476.0,7477.75
+SSP2_RCP45,2075,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP2_RCP45,2075,Northern,1,Water,170066.0,170035.75
+SSP2_RCP45,2075,Northern,2,Forest and shrubland,5504822.0,5504721.5
+SSP2_RCP45,2075,Northern,3,Grassland and pasture,7796.0,7795.0
+SSP2_RCP45,2075,Northern,4,Barren,0.0,0.0
+SSP2_RCP45,2075,Northern,5,Cropland,2866645.0,2866721.5
+SSP2_RCP45,2075,Northern,6,Categorical urban,3905.0,3905.25
+SSP2_RCP45,2075,Northern,7,Permanent snow and ice,0.0,0.0
+SSP2_RCP45,2075,Western,1,Water,444132.0,444181.75
+SSP2_RCP45,2075,Western,2,Forest and shrubland,514103.0,514123.5
+SSP2_RCP45,2075,Western,3,Grassland and pasture,2000.0,2000.0
+SSP2_RCP45,2075,Western,4,Barren,0.0,0.0
+SSP2_RCP45,2075,Western,5,Cropland,4557748.0,4557669.0
+SSP2_RCP45,2075,Western,6,Categorical urban,3205.0,3204.5
+SSP2_RCP45,2075,Western,7,Permanent snow and ice,0.0,0.0
+SSP2_RCP45,2080,Central,1,Water,2305330.0,2305274.5
+SSP2_RCP45,2080,Central,2,Forest and shrubland,317594.0,317590.75
+SSP2_RCP45,2080,Central,3,Grassland and pasture,4540.0,4539.75
+SSP2_RCP45,2080,Central,4,Barren,0.0,0.0
+SSP2_RCP45,2080,Central,5,Cropland,3568956.0,3568946.5
+SSP2_RCP45,2080,Central,6,Categorical urban,69105.0,69099.75
+SSP2_RCP45,2080,Central,7,Permanent snow and ice,0.0,0.0
+SSP2_RCP45,2080,Eastern,1,Water,843088.0,842915.5
+SSP2_RCP45,2080,Eastern,2,Forest and shrubland,389311.0,389338.75
+SSP2_RCP45,2080,Eastern,3,Grassland and pasture,1450.0,1450.0
+SSP2_RCP45,2080,Eastern,4,Barren,0.0,0.0
+SSP2_RCP45,2080,Eastern,5,Cropland,2572085.0,2572086.25
+SSP2_RCP45,2080,Eastern,6,Categorical urban,7976.0,7977.75
+SSP2_RCP45,2080,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP2_RCP45,2080,Northern,1,Water,170066.0,170035.75
+SSP2_RCP45,2080,Northern,2,Forest and shrubland,5482634.0,5482542.25
+SSP2_RCP45,2080,Northern,3,Grassland and pasture,2750.0,2750.0
+SSP2_RCP45,2080,Northern,4,Barren,0.0,0.0
+SSP2_RCP45,2080,Northern,5,Cropland,2893679.0,2893745.75
+SSP2_RCP45,2080,Northern,6,Categorical urban,4105.0,4105.25
+SSP2_RCP45,2080,Northern,7,Permanent snow and ice,0.0,0.0
+SSP2_RCP45,2080,Western,1,Water,444132.0,444181.75
+SSP2_RCP45,2080,Western,2,Forest and shrubland,485737.0,485754.25
+SSP2_RCP45,2080,Western,3,Grassland and pasture,1400.0,1400.0
+SSP2_RCP45,2080,Western,4,Barren,0.0,0.0
+SSP2_RCP45,2080,Western,5,Cropland,4586614.0,4586538.25
+SSP2_RCP45,2080,Western,6,Categorical urban,3305.0,3304.5
+SSP2_RCP45,2080,Western,7,Permanent snow and ice,0.0,0.0
+SSP2_RCP45,2085,Central,1,Water,2305330.0,2305274.5
+SSP2_RCP45,2085,Central,2,Forest and shrubland,287831.0,287828.0
+SSP2_RCP45,2085,Central,3,Grassland and pasture,3420.0,3419.75
+SSP2_RCP45,2085,Central,4,Barren,0.0,0.0
+SSP2_RCP45,2085,Central,5,Cropland,3598739.0,3598729.25
+SSP2_RCP45,2085,Central,6,Categorical urban,70205.0,70199.75
+SSP2_RCP45,2085,Central,7,Permanent snow and ice,0.0,0.0
+SSP2_RCP45,2085,Eastern,1,Water,843088.0,842915.5
+SSP2_RCP45,2085,Eastern,2,Forest and shrubland,379068.0,379082.75
+SSP2_RCP45,2085,Eastern,3,Grassland and pasture,1300.0,1300.0
+SSP2_RCP45,2085,Eastern,4,Barren,0.0,0.0
+SSP2_RCP45,2085,Eastern,5,Cropland,2582178.0,2582192.25
+SSP2_RCP45,2085,Eastern,6,Categorical urban,8276.0,8277.75
+SSP2_RCP45,2085,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP2_RCP45,2085,Northern,1,Water,170066.0,170035.75
+SSP2_RCP45,2085,Northern,2,Forest and shrubland,5454428.0,5454345.75
+SSP2_RCP45,2085,Northern,3,Grassland and pasture,700.0,700.0
+SSP2_RCP45,2085,Northern,4,Barren,0.0,0.0
+SSP2_RCP45,2085,Northern,5,Cropland,2923835.0,2923892.25
+SSP2_RCP45,2085,Northern,6,Categorical urban,4205.0,4205.25
+SSP2_RCP45,2085,Northern,7,Permanent snow and ice,0.0,0.0
+SSP2_RCP45,2085,Western,1,Water,444132.0,444181.75
+SSP2_RCP45,2085,Western,2,Forest and shrubland,462040.0,462054.5
+SSP2_RCP45,2085,Western,3,Grassland and pasture,600.0,600.0
+SSP2_RCP45,2085,Western,4,Barren,0.0,0.0
+SSP2_RCP45,2085,Western,5,Cropland,4610711.0,4610638.0
+SSP2_RCP45,2085,Western,6,Categorical urban,3705.0,3704.5
+SSP2_RCP45,2085,Western,7,Permanent snow and ice,0.0,0.0
+SSP2_RCP45,2090,Central,1,Water,2305330.0,2305274.5
+SSP2_RCP45,2090,Central,2,Forest and shrubland,264241.0,264237.75
+SSP2_RCP45,2090,Central,3,Grassland and pasture,3320.0,3319.75
+SSP2_RCP45,2090,Central,4,Barren,0.0,0.0
+SSP2_RCP45,2090,Central,5,Cropland,3621129.0,3621119.5
+SSP2_RCP45,2090,Central,6,Categorical urban,71505.0,71499.75
+SSP2_RCP45,2090,Central,7,Permanent snow and ice,0.0,0.0
+SSP2_RCP45,2090,Eastern,1,Water,843088.0,842915.5
+SSP2_RCP45,2090,Eastern,2,Forest and shrubland,370031.0,370051.5
+SSP2_RCP45,2090,Eastern,3,Grassland and pasture,1300.0,1300.0
+SSP2_RCP45,2090,Eastern,4,Barren,0.0,0.0
+SSP2_RCP45,2090,Eastern,5,Cropland,2590915.0,2590923.5
+SSP2_RCP45,2090,Eastern,6,Categorical urban,8576.0,8577.75
+SSP2_RCP45,2090,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP2_RCP45,2090,Northern,1,Water,170066.0,170035.75
+SSP2_RCP45,2090,Northern,2,Forest and shrubland,5461662.0,5461570.75
+SSP2_RCP45,2090,Northern,3,Grassland and pasture,400.0,400.0
+SSP2_RCP45,2090,Northern,4,Barren,0.0,0.0
+SSP2_RCP45,2090,Northern,5,Cropland,2916801.0,2916867.25
+SSP2_RCP45,2090,Northern,6,Categorical urban,4305.0,4305.25
+SSP2_RCP45,2090,Northern,7,Permanent snow and ice,0.0,0.0
+SSP2_RCP45,2090,Western,1,Water,444132.0,444181.75
+SSP2_RCP45,2090,Western,2,Forest and shrubland,449308.0,449324.75
+SSP2_RCP45,2090,Western,3,Grassland and pasture,200.0,200.0
+SSP2_RCP45,2090,Western,4,Barren,0.0,0.0
+SSP2_RCP45,2090,Western,5,Cropland,4623843.0,4623767.75
+SSP2_RCP45,2090,Western,6,Categorical urban,3705.0,3704.5
+SSP2_RCP45,2090,Western,7,Permanent snow and ice,0.0,0.0
+SSP2_RCP45,2095,Central,1,Water,2305330.0,2305274.5
+SSP2_RCP45,2095,Central,2,Forest and shrubland,242094.0,242096.75
+SSP2_RCP45,2095,Central,3,Grassland and pasture,3220.0,3219.75
+SSP2_RCP45,2095,Central,4,Barren,0.0,0.0
+SSP2_RCP45,2095,Central,5,Cropland,3641876.0,3641860.5
+SSP2_RCP45,2095,Central,6,Categorical urban,73005.0,72999.75
+SSP2_RCP45,2095,Central,7,Permanent snow and ice,0.0,0.0
+SSP2_RCP45,2095,Eastern,1,Water,843088.0,842915.5
+SSP2_RCP45,2095,Eastern,2,Forest and shrubland,358564.0,358589.75
+SSP2_RCP45,2095,Eastern,3,Grassland and pasture,500.0,500.0
+SSP2_RCP45,2095,Eastern,4,Barren,0.0,0.0
+SSP2_RCP45,2095,Eastern,5,Cropland,2602782.0,2602785.25
+SSP2_RCP45,2095,Eastern,6,Categorical urban,8976.0,8977.75
+SSP2_RCP45,2095,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP2_RCP45,2095,Northern,1,Water,170066.0,170035.75
+SSP2_RCP45,2095,Northern,2,Forest and shrubland,5422783.0,5422693.25
+SSP2_RCP45,2095,Northern,3,Grassland and pasture,0.0,0.0
+SSP2_RCP45,2095,Northern,4,Barren,0.0,0.0
+SSP2_RCP45,2095,Northern,5,Cropland,2955880.0,2955944.75
+SSP2_RCP45,2095,Northern,6,Categorical urban,4505.0,4505.25
+SSP2_RCP45,2095,Northern,7,Permanent snow and ice,0.0,0.0
+SSP2_RCP45,2095,Western,1,Water,444132.0,444181.75
+SSP2_RCP45,2095,Western,2,Forest and shrubland,431079.0,431090.25
+SSP2_RCP45,2095,Western,3,Grassland and pasture,0.0,0.0
+SSP2_RCP45,2095,Western,4,Barren,0.0,0.0
+SSP2_RCP45,2095,Western,5,Cropland,4642272.0,4642202.25
+SSP2_RCP45,2095,Western,6,Categorical urban,3705.0,3704.5
+SSP2_RCP45,2095,Western,7,Permanent snow and ice,0.0,0.0
+SSP2_RCP45,2100,Central,1,Water,2305330.0,2305274.5
+SSP2_RCP45,2100,Central,2,Forest and shrubland,220837.0,220841.5
+SSP2_RCP45,2100,Central,3,Grassland and pasture,3220.0,3219.75
+SSP2_RCP45,2100,Central,4,Barren,0.0,0.0
+SSP2_RCP45,2100,Central,5,Cropland,3662233.0,3662215.75
+SSP2_RCP45,2100,Central,6,Categorical urban,73905.0,73899.75
+SSP2_RCP45,2100,Central,7,Permanent snow and ice,0.0,0.0
+SSP2_RCP45,2100,Eastern,1,Water,843088.0,842915.5
+SSP2_RCP45,2100,Eastern,2,Forest and shrubland,347648.0,347672.0
+SSP2_RCP45,2100,Eastern,3,Grassland and pasture,500.0,500.0
+SSP2_RCP45,2100,Eastern,4,Barren,0.0,0.0
+SSP2_RCP45,2100,Eastern,5,Cropland,2613398.0,2613403.0
+SSP2_RCP45,2100,Eastern,6,Categorical urban,9276.0,9277.75
+SSP2_RCP45,2100,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP2_RCP45,2100,Northern,1,Water,170066.0,170035.75
+SSP2_RCP45,2100,Northern,2,Forest and shrubland,5389515.0,5389425.75
+SSP2_RCP45,2100,Northern,3,Grassland and pasture,0.0,0.0
+SSP2_RCP45,2100,Northern,4,Barren,0.0,0.0
+SSP2_RCP45,2100,Northern,5,Cropland,2988948.0,2989012.25
+SSP2_RCP45,2100,Northern,6,Categorical urban,4705.0,4705.25
+SSP2_RCP45,2100,Northern,7,Permanent snow and ice,0.0,0.0
+SSP2_RCP45,2100,Western,1,Water,444132.0,444181.75
+SSP2_RCP45,2100,Western,2,Forest and shrubland,413888.0,413898.25
+SSP2_RCP45,2100,Western,3,Grassland and pasture,0.0,0.0
+SSP2_RCP45,2100,Western,4,Barren,0.0,0.0
+SSP2_RCP45,2100,Western,5,Cropland,4659263.0,4659194.25
+SSP2_RCP45,2100,Western,6,Categorical urban,3905.0,3904.5
+SSP2_RCP45,2100,Western,7,Permanent snow and ice,0.0,0.0
+SSP3_RCP70,2020,Central,1,Water,2305330.0,2305274.5
+SSP3_RCP70,2020,Central,2,Forest and shrubland,852844.0,852836.0
+SSP3_RCP70,2020,Central,3,Grassland and pasture,160203.0,160203.25
+SSP3_RCP70,2020,Central,4,Barren,0.0,0.0
+SSP3_RCP70,2020,Central,5,Cropland,2902519.0,2902512.5
+SSP3_RCP70,2020,Central,6,Categorical urban,44629.0,44625.0
+SSP3_RCP70,2020,Central,7,Permanent snow and ice,0.0,0.0
+SSP3_RCP70,2020,Eastern,1,Water,843088.0,842915.5
+SSP3_RCP70,2020,Eastern,2,Forest and shrubland,603354.0,603379.75
+SSP3_RCP70,2020,Eastern,3,Grassland and pasture,122024.0,122014.75
+SSP3_RCP70,2020,Eastern,4,Barren,0.0,0.0
+SSP3_RCP70,2020,Eastern,5,Cropland,2240992.0,2241005.75
+SSP3_RCP70,2020,Eastern,6,Categorical urban,4452.0,4452.5
+SSP3_RCP70,2020,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP3_RCP70,2020,Northern,1,Water,170066.0,170035.75
+SSP3_RCP70,2020,Northern,2,Forest and shrubland,5593139.0,5593063.75
+SSP3_RCP70,2020,Northern,3,Grassland and pasture,262255.0,262278.5
+SSP3_RCP70,2020,Northern,4,Barren,0.0,0.0
+SSP3_RCP70,2020,Northern,5,Cropland,2524874.0,2524901.0
+SSP3_RCP70,2020,Northern,6,Categorical urban,2900.0,2900.0
+SSP3_RCP70,2020,Northern,7,Permanent snow and ice,0.0,0.0
+SSP3_RCP70,2020,Western,1,Water,444132.0,444181.75
+SSP3_RCP70,2020,Western,2,Forest and shrubland,946952.0,946949.25
+SSP3_RCP70,2020,Western,3,Grassland and pasture,284958.0,284940.75
+SSP3_RCP70,2020,Western,4,Barren,0.0,0.0
+SSP3_RCP70,2020,Western,5,Cropland,3842846.0,3842807.25
+SSP3_RCP70,2020,Western,6,Categorical urban,2300.0,2299.75
+SSP3_RCP70,2020,Western,7,Permanent snow and ice,0.0,0.0
+SSP3_RCP70,2025,Central,1,Water,2305330.0,2305274.5
+SSP3_RCP70,2025,Central,2,Forest and shrubland,781268.0,781260.75
+SSP3_RCP70,2025,Central,3,Grassland and pasture,117816.0,117816.0
+SSP3_RCP70,2025,Central,4,Barren,0.0,0.0
+SSP3_RCP70,2025,Central,5,Cropland,3013782.0,3013775.0
+SSP3_RCP70,2025,Central,6,Categorical urban,47329.0,47325.0
+SSP3_RCP70,2025,Central,7,Permanent snow and ice,0.0,0.0
+SSP3_RCP70,2025,Eastern,1,Water,843088.0,842915.5
+SSP3_RCP70,2025,Eastern,2,Forest and shrubland,572203.0,572224.75
+SSP3_RCP70,2025,Eastern,3,Grassland and pasture,92739.0,92733.75
+SSP3_RCP70,2025,Eastern,4,Barren,0.0,0.0
+SSP3_RCP70,2025,Eastern,5,Cropland,2301028.0,2301041.75
+SSP3_RCP70,2025,Eastern,6,Categorical urban,4852.0,4852.5
+SSP3_RCP70,2025,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP3_RCP70,2025,Northern,1,Water,170066.0,170035.75
+SSP3_RCP70,2025,Northern,2,Forest and shrubland,5614811.0,5614731.5
+SSP3_RCP70,2025,Northern,3,Grassland and pasture,197209.0,197222.0
+SSP3_RCP70,2025,Northern,4,Barren,0.0,0.0
+SSP3_RCP70,2025,Northern,5,Cropland,2568248.0,2568289.75
+SSP3_RCP70,2025,Northern,6,Categorical urban,2900.0,2900.0
+SSP3_RCP70,2025,Northern,7,Permanent snow and ice,0.0,0.0
+SSP3_RCP70,2025,Western,1,Water,444132.0,444181.75
+SSP3_RCP70,2025,Western,2,Forest and shrubland,872946.0,872942.75
+SSP3_RCP70,2025,Western,3,Grassland and pasture,239504.0,239488.0
+SSP3_RCP70,2025,Western,4,Barren,0.0,0.0
+SSP3_RCP70,2025,Western,5,Cropland,3962006.0,3961966.5
+SSP3_RCP70,2025,Western,6,Categorical urban,2600.0,2599.75
+SSP3_RCP70,2025,Western,7,Permanent snow and ice,0.0,0.0
+SSP3_RCP70,2030,Central,1,Water,2305330.0,2305274.5
+SSP3_RCP70,2030,Central,2,Forest and shrubland,695897.0,695891.25
+SSP3_RCP70,2030,Central,3,Grassland and pasture,61457.0,61453.75
+SSP3_RCP70,2030,Central,4,Barren,0.0,0.0
+SSP3_RCP70,2030,Central,5,Cropland,3153712.0,3153706.75
+SSP3_RCP70,2030,Central,6,Categorical urban,49129.0,49125.0
+SSP3_RCP70,2030,Central,7,Permanent snow and ice,0.0,0.0
+SSP3_RCP70,2030,Eastern,1,Water,843088.0,842915.5
+SSP3_RCP70,2030,Eastern,2,Forest and shrubland,531185.0,531203.75
+SSP3_RCP70,2030,Eastern,3,Grassland and pasture,57518.0,57512.5
+SSP3_RCP70,2030,Eastern,4,Barren,0.0,0.0
+SSP3_RCP70,2030,Eastern,5,Cropland,2376367.0,2376384.0
+SSP3_RCP70,2030,Eastern,6,Categorical urban,5752.0,5752.5
+SSP3_RCP70,2030,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP3_RCP70,2030,Northern,1,Water,170066.0,170035.75
+SSP3_RCP70,2030,Northern,2,Forest and shrubland,5612134.0,5612047.75
+SSP3_RCP70,2030,Northern,3,Grassland and pasture,168931.0,168940.75
+SSP3_RCP70,2030,Northern,4,Barren,0.0,0.0
+SSP3_RCP70,2030,Northern,5,Cropland,2599103.0,2599154.75
+SSP3_RCP70,2030,Northern,6,Categorical urban,3000.0,3000.0
+SSP3_RCP70,2030,Northern,7,Permanent snow and ice,0.0,0.0
+SSP3_RCP70,2030,Western,1,Water,444132.0,444181.75
+SSP3_RCP70,2030,Western,2,Forest and shrubland,788226.0,788218.25
+SSP3_RCP70,2030,Western,3,Grassland and pasture,147746.0,147745.5
+SSP3_RCP70,2030,Western,4,Barren,0.0,0.0
+SSP3_RCP70,2030,Western,5,Cropland,4138284.0,4138233.5
+SSP3_RCP70,2030,Western,6,Categorical urban,2800.0,2799.75
+SSP3_RCP70,2030,Western,7,Permanent snow and ice,0.0,0.0
+SSP3_RCP70,2035,Central,1,Water,2305330.0,2305274.5
+SSP3_RCP70,2035,Central,2,Forest and shrubland,623575.0,623567.75
+SSP3_RCP70,2035,Central,3,Grassland and pasture,24518.0,24517.5
+SSP3_RCP70,2035,Central,4,Barren,0.0,0.0
+SSP3_RCP70,2035,Central,5,Cropland,3260073.0,3260066.5
+SSP3_RCP70,2035,Central,6,Categorical urban,52029.0,52025.0
+SSP3_RCP70,2035,Central,7,Permanent snow and ice,0.0,0.0
+SSP3_RCP70,2035,Eastern,1,Water,843088.0,842915.5
+SSP3_RCP70,2035,Eastern,2,Forest and shrubland,501849.0,501870.0
+SSP3_RCP70,2035,Eastern,3,Grassland and pasture,28874.0,28865.5
+SSP3_RCP70,2035,Eastern,4,Barren,0.0,0.0
+SSP3_RCP70,2035,Eastern,5,Cropland,2433347.0,2433364.75
+SSP3_RCP70,2035,Eastern,6,Categorical urban,6752.0,6752.5
+SSP3_RCP70,2035,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP3_RCP70,2035,Northern,1,Water,170066.0,170035.75
+SSP3_RCP70,2035,Northern,2,Forest and shrubland,5611467.0,5611380.25
+SSP3_RCP70,2035,Northern,3,Grassland and pasture,136900.0,136910.0
+SSP3_RCP70,2035,Northern,4,Barren,0.0,0.0
+SSP3_RCP70,2035,Northern,5,Cropland,2631701.0,2631753.0
+SSP3_RCP70,2035,Northern,6,Categorical urban,3100.0,3100.0
+SSP3_RCP70,2035,Northern,7,Permanent snow and ice,0.0,0.0
+SSP3_RCP70,2035,Western,1,Water,444132.0,444181.75
+SSP3_RCP70,2035,Western,2,Forest and shrubland,744701.0,744697.0
+SSP3_RCP70,2035,Western,3,Grassland and pasture,46264.0,46264.25
+SSP3_RCP70,2035,Western,4,Barren,0.0,0.0
+SSP3_RCP70,2035,Western,5,Cropland,4283191.0,4283136.0
+SSP3_RCP70,2035,Western,6,Categorical urban,2900.0,2899.75
+SSP3_RCP70,2035,Western,7,Permanent snow and ice,0.0,0.0
+SSP3_RCP70,2040,Central,1,Water,2305330.0,2305274.5
+SSP3_RCP70,2040,Central,2,Forest and shrubland,526903.0,526885.25
+SSP3_RCP70,2040,Central,3,Grassland and pasture,12662.0,12661.25
+SSP3_RCP70,2040,Central,4,Barren,0.0,0.0
+SSP3_RCP70,2040,Central,5,Cropland,3365501.0,3365505.25
+SSP3_RCP70,2040,Central,6,Categorical urban,55129.0,55125.0
+SSP3_RCP70,2040,Central,7,Permanent snow and ice,0.0,0.0
+SSP3_RCP70,2040,Eastern,1,Water,843088.0,842915.5
+SSP3_RCP70,2040,Eastern,2,Forest and shrubland,462877.0,462895.0
+SSP3_RCP70,2040,Eastern,3,Grassland and pasture,13988.0,13988.0
+SSP3_RCP70,2040,Eastern,4,Barren,0.0,0.0
+SSP3_RCP70,2040,Eastern,5,Cropland,2486605.0,2486617.25
+SSP3_RCP70,2040,Eastern,6,Categorical urban,7352.0,7352.5
+SSP3_RCP70,2040,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP3_RCP70,2040,Northern,1,Water,170066.0,170035.75
+SSP3_RCP70,2040,Northern,2,Forest and shrubland,5580464.0,5580378.0
+SSP3_RCP70,2040,Northern,3,Grassland and pasture,113231.0,113232.0
+SSP3_RCP70,2040,Northern,4,Barren,0.0,0.0
+SSP3_RCP70,2040,Northern,5,Cropland,2686168.0,2686228.0
+SSP3_RCP70,2040,Northern,6,Categorical urban,3305.0,3305.25
+SSP3_RCP70,2040,Northern,7,Permanent snow and ice,0.0,0.0
+SSP3_RCP70,2040,Western,1,Water,444132.0,444181.75
+SSP3_RCP70,2040,Western,2,Forest and shrubland,674355.0,674364.25
+SSP3_RCP70,2040,Western,3,Grassland and pasture,7800.0,7800.0
+SSP3_RCP70,2040,Western,4,Barren,0.0,0.0
+SSP3_RCP70,2040,Western,5,Cropland,4391801.0,4391733.0
+SSP3_RCP70,2040,Western,6,Categorical urban,3100.0,3099.75
+SSP3_RCP70,2040,Western,7,Permanent snow and ice,0.0,0.0
+SSP3_RCP70,2045,Central,1,Water,2305330.0,2305274.5
+SSP3_RCP70,2045,Central,2,Forest and shrubland,441575.0,441570.5
+SSP3_RCP70,2045,Central,3,Grassland and pasture,5270.0,5269.75
+SSP3_RCP70,2045,Central,4,Barren,0.0,0.0
+SSP3_RCP70,2045,Central,5,Cropland,3456421.0,3456411.5
+SSP3_RCP70,2045,Central,6,Categorical urban,56929.0,56925.0
+SSP3_RCP70,2045,Central,7,Permanent snow and ice,0.0,0.0
+SSP3_RCP70,2045,Eastern,1,Water,843088.0,842915.5
+SSP3_RCP70,2045,Eastern,2,Forest and shrubland,428811.0,428830.75
+SSP3_RCP70,2045,Eastern,3,Grassland and pasture,10278.0,10279.0
+SSP3_RCP70,2045,Eastern,4,Barren,0.0,0.0
+SSP3_RCP70,2045,Eastern,5,Cropland,2523781.0,2523790.5
+SSP3_RCP70,2045,Eastern,6,Categorical urban,7952.0,7952.5
+SSP3_RCP70,2045,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP3_RCP70,2045,Northern,1,Water,170066.0,170035.75
+SSP3_RCP70,2045,Northern,2,Forest and shrubland,5529678.0,5529594.75
+SSP3_RCP70,2045,Northern,3,Grassland and pasture,98699.0,98699.75
+SSP3_RCP70,2045,Northern,4,Barren,0.0,0.0
+SSP3_RCP70,2045,Northern,5,Cropland,2750986.0,2751043.5
+SSP3_RCP70,2045,Northern,6,Categorical urban,3805.0,3805.25
+SSP3_RCP70,2045,Northern,7,Permanent snow and ice,0.0,0.0
+SSP3_RCP70,2045,Western,1,Water,444132.0,444181.75
+SSP3_RCP70,2045,Western,2,Forest and shrubland,607159.0,607171.0
+SSP3_RCP70,2045,Western,3,Grassland and pasture,1500.0,1500.0
+SSP3_RCP70,2045,Western,4,Barren,0.0,0.0
+SSP3_RCP70,2045,Western,5,Cropland,4465297.0,4465226.25
+SSP3_RCP70,2045,Western,6,Categorical urban,3100.0,3099.75
+SSP3_RCP70,2045,Western,7,Permanent snow and ice,0.0,0.0
+SSP3_RCP70,2050,Central,1,Water,2305330.0,2305274.5
+SSP3_RCP70,2050,Central,2,Forest and shrubland,375217.0,375212.0
+SSP3_RCP70,2050,Central,3,Grassland and pasture,3620.0,3619.75
+SSP3_RCP70,2050,Central,4,Barren,0.0,0.0
+SSP3_RCP70,2050,Central,5,Cropland,3521429.0,3521420.0
+SSP3_RCP70,2050,Central,6,Categorical urban,59929.0,59925.0
+SSP3_RCP70,2050,Central,7,Permanent snow and ice,0.0,0.0
+SSP3_RCP70,2050,Eastern,1,Water,843088.0,842915.5
+SSP3_RCP70,2050,Eastern,2,Forest and shrubland,403553.0,403566.5
+SSP3_RCP70,2050,Eastern,3,Grassland and pasture,9262.0,9267.25
+SSP3_RCP70,2050,Eastern,4,Barren,0.0,0.0
+SSP3_RCP70,2050,Eastern,5,Cropland,2549655.0,2549666.5
+SSP3_RCP70,2050,Eastern,6,Categorical urban,8352.0,8352.5
+SSP3_RCP70,2050,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP3_RCP70,2050,Northern,1,Water,170066.0,170035.75
+SSP3_RCP70,2050,Northern,2,Forest and shrubland,5459923.0,5459847.5
+SSP3_RCP70,2050,Northern,3,Grassland and pasture,68554.0,68548.5
+SSP3_RCP70,2050,Northern,4,Barren,0.0,0.0
+SSP3_RCP70,2050,Northern,5,Cropland,2850586.0,2850642.0
+SSP3_RCP70,2050,Northern,6,Categorical urban,4105.0,4105.25
+SSP3_RCP70,2050,Northern,7,Permanent snow and ice,0.0,0.0
+SSP3_RCP70,2050,Western,1,Water,444132.0,444181.75
+SSP3_RCP70,2050,Western,2,Forest and shrubland,567049.0,567062.25
+SSP3_RCP70,2050,Western,3,Grassland and pasture,0.0,0.0
+SSP3_RCP70,2050,Western,4,Barren,0.0,0.0
+SSP3_RCP70,2050,Western,5,Cropland,4506907.0,4506835.0
+SSP3_RCP70,2050,Western,6,Categorical urban,3100.0,3099.75
+SSP3_RCP70,2050,Western,7,Permanent snow and ice,0.0,0.0
+SSP3_RCP70,2055,Central,1,Water,2305330.0,2305274.5
+SSP3_RCP70,2055,Central,2,Forest and shrubland,299762.0,299766.5
+SSP3_RCP70,2055,Central,3,Grassland and pasture,3520.0,3519.75
+SSP3_RCP70,2055,Central,4,Barren,0.0,0.0
+SSP3_RCP70,2055,Central,5,Cropland,3594611.0,3594593.25
+SSP3_RCP70,2055,Central,6,Categorical urban,62302.0,62297.25
+SSP3_RCP70,2055,Central,7,Permanent snow and ice,0.0,0.0
+SSP3_RCP70,2055,Eastern,1,Water,843088.0,842915.5
+SSP3_RCP70,2055,Eastern,2,Forest and shrubland,370170.0,370189.25
+SSP3_RCP70,2055,Eastern,3,Grassland and pasture,6178.0,6177.0
+SSP3_RCP70,2055,Eastern,4,Barren,0.0,0.0
+SSP3_RCP70,2055,Eastern,5,Cropland,2585895.0,2585906.25
+SSP3_RCP70,2055,Eastern,6,Categorical urban,8579.0,8580.25
+SSP3_RCP70,2055,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP3_RCP70,2055,Northern,1,Water,170066.0,170035.75
+SSP3_RCP70,2055,Northern,2,Forest and shrubland,5375439.0,5375361.75
+SSP3_RCP70,2055,Northern,3,Grassland and pasture,56493.0,56492.5
+SSP3_RCP70,2055,Northern,4,Barren,0.0,0.0
+SSP3_RCP70,2055,Northern,5,Cropland,2946931.0,2946983.75
+SSP3_RCP70,2055,Northern,6,Categorical urban,4305.0,4305.25
+SSP3_RCP70,2055,Northern,7,Permanent snow and ice,0.0,0.0
+SSP3_RCP70,2055,Western,1,Water,444132.0,444181.75
+SSP3_RCP70,2055,Western,2,Forest and shrubland,511254.0,511259.5
+SSP3_RCP70,2055,Western,3,Grassland and pasture,0.0,0.0
+SSP3_RCP70,2055,Western,4,Barren,0.0,0.0
+SSP3_RCP70,2055,Western,5,Cropland,4562702.0,4562637.75
+SSP3_RCP70,2055,Western,6,Categorical urban,3100.0,3099.75
+SSP3_RCP70,2055,Western,7,Permanent snow and ice,0.0,0.0
+SSP3_RCP70,2060,Central,1,Water,2305330.0,2305274.5
+SSP3_RCP70,2060,Central,2,Forest and shrubland,231583.0,231585.0
+SSP3_RCP70,2060,Central,3,Grassland and pasture,3420.0,3419.75
+SSP3_RCP70,2060,Central,4,Barren,0.0,0.0
+SSP3_RCP70,2060,Central,5,Cropland,3660990.0,3660974.75
+SSP3_RCP70,2060,Central,6,Categorical urban,64202.0,64197.25
+SSP3_RCP70,2060,Central,7,Permanent snow and ice,0.0,0.0
+SSP3_RCP70,2060,Eastern,1,Water,843088.0,842915.5
+SSP3_RCP70,2060,Eastern,2,Forest and shrubland,334580.0,334598.75
+SSP3_RCP70,2060,Eastern,3,Grassland and pasture,2134.0,2139.25
+SSP3_RCP70,2060,Eastern,4,Barren,0.0,0.0
+SSP3_RCP70,2060,Eastern,5,Cropland,2624829.0,2624834.5
+SSP3_RCP70,2060,Eastern,6,Categorical urban,9279.0,9280.25
+SSP3_RCP70,2060,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP3_RCP70,2060,Northern,1,Water,170066.0,170035.75
+SSP3_RCP70,2060,Northern,2,Forest and shrubland,5259628.0,5259548.75
+SSP3_RCP70,2060,Northern,3,Grassland and pasture,44382.0,44373.75
+SSP3_RCP70,2060,Northern,4,Barren,0.0,0.0
+SSP3_RCP70,2060,Northern,5,Cropland,3074453.0,3074515.5
+SSP3_RCP70,2060,Northern,6,Categorical urban,4705.0,4705.25
+SSP3_RCP70,2060,Northern,7,Permanent snow and ice,0.0,0.0
+SSP3_RCP70,2060,Western,1,Water,444132.0,444181.75
+SSP3_RCP70,2060,Western,2,Forest and shrubland,444812.0,444820.25
+SSP3_RCP70,2060,Western,3,Grassland and pasture,0.0,0.0
+SSP3_RCP70,2060,Western,4,Barren,0.0,0.0
+SSP3_RCP70,2060,Western,5,Cropland,4628644.0,4628577.0
+SSP3_RCP70,2060,Western,6,Categorical urban,3600.0,3599.75
+SSP3_RCP70,2060,Western,7,Permanent snow and ice,0.0,0.0
+SSP3_RCP70,2065,Central,1,Water,2305330.0,2305274.5
+SSP3_RCP70,2065,Central,2,Forest and shrubland,170602.0,170610.75
+SSP3_RCP70,2065,Central,3,Grassland and pasture,3520.0,3519.75
+SSP3_RCP70,2065,Central,4,Barren,0.0,0.0
+SSP3_RCP70,2065,Central,5,Cropland,3718471.0,3718449.0
+SSP3_RCP70,2065,Central,6,Categorical urban,67602.0,67597.25
+SSP3_RCP70,2065,Central,7,Permanent snow and ice,0.0,0.0
+SSP3_RCP70,2065,Eastern,1,Water,843088.0,842915.5
+SSP3_RCP70,2065,Eastern,2,Forest and shrubland,308862.0,308873.75
+SSP3_RCP70,2065,Eastern,3,Grassland and pasture,774.0,775.0
+SSP3_RCP70,2065,Eastern,4,Barren,0.0,0.0
+SSP3_RCP70,2065,Eastern,5,Cropland,2651307.0,2651323.75
+SSP3_RCP70,2065,Eastern,6,Categorical urban,9879.0,9880.25
+SSP3_RCP70,2065,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP3_RCP70,2065,Northern,1,Water,170066.0,170035.75
+SSP3_RCP70,2065,Northern,2,Forest and shrubland,5130031.0,5129963.25
+SSP3_RCP70,2065,Northern,3,Grassland and pasture,38528.0,38524.25
+SSP3_RCP70,2065,Northern,4,Barren,0.0,0.0
+SSP3_RCP70,2065,Northern,5,Cropland,3209604.0,3209650.5
+SSP3_RCP70,2065,Northern,6,Categorical urban,5005.0,5005.25
+SSP3_RCP70,2065,Northern,7,Permanent snow and ice,0.0,0.0
+SSP3_RCP70,2065,Western,1,Water,444132.0,444181.75
+SSP3_RCP70,2065,Western,2,Forest and shrubland,385434.0,385438.5
+SSP3_RCP70,2065,Western,3,Grassland and pasture,0.0,0.0
+SSP3_RCP70,2065,Western,4,Barren,0.0,0.0
+SSP3_RCP70,2065,Western,5,Cropland,4687522.0,4687458.75
+SSP3_RCP70,2065,Western,6,Categorical urban,4100.0,4099.75
+SSP3_RCP70,2065,Western,7,Permanent snow and ice,0.0,0.0
+SSP3_RCP70,2070,Central,1,Water,2305330.0,2305274.5
+SSP3_RCP70,2070,Central,2,Forest and shrubland,123957.0,123962.5
+SSP3_RCP70,2070,Central,3,Grassland and pasture,3520.0,3519.75
+SSP3_RCP70,2070,Central,4,Barren,0.0,0.0
+SSP3_RCP70,2070,Central,5,Cropland,3762004.0,3761985.0
+SSP3_RCP70,2070,Central,6,Categorical urban,70714.0,70709.5
+SSP3_RCP70,2070,Central,7,Permanent snow and ice,0.0,0.0
+SSP3_RCP70,2070,Eastern,1,Water,843088.0,842915.5
+SSP3_RCP70,2070,Eastern,2,Forest and shrubland,290370.0,290375.5
+SSP3_RCP70,2070,Eastern,3,Grassland and pasture,400.0,400.0
+SSP3_RCP70,2070,Eastern,4,Barren,0.0,0.0
+SSP3_RCP70,2070,Eastern,5,Cropland,2669785.0,2669809.25
+SSP3_RCP70,2070,Eastern,6,Categorical urban,10267.0,10268.0
+SSP3_RCP70,2070,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP3_RCP70,2070,Northern,1,Water,170066.0,170035.75
+SSP3_RCP70,2070,Northern,2,Forest and shrubland,4994122.0,4994074.75
+SSP3_RCP70,2070,Northern,3,Grassland and pasture,31379.0,31367.75
+SSP3_RCP70,2070,Northern,4,Barren,0.0,0.0
+SSP3_RCP70,2070,Northern,5,Cropland,3352362.0,3352395.5
+SSP3_RCP70,2070,Northern,6,Categorical urban,5305.0,5305.25
+SSP3_RCP70,2070,Northern,7,Permanent snow and ice,0.0,0.0
+SSP3_RCP70,2070,Western,1,Water,444132.0,444181.75
+SSP3_RCP70,2070,Western,2,Forest and shrubland,346439.0,346447.25
+SSP3_RCP70,2070,Western,3,Grassland and pasture,0.0,0.0
+SSP3_RCP70,2070,Western,4,Barren,0.0,0.0
+SSP3_RCP70,2070,Western,5,Cropland,4726217.0,4726150.0
+SSP3_RCP70,2070,Western,6,Categorical urban,4400.0,4399.75
+SSP3_RCP70,2070,Western,7,Permanent snow and ice,0.0,0.0
+SSP3_RCP70,2075,Central,1,Water,2305330.0,2305274.5
+SSP3_RCP70,2075,Central,2,Forest and shrubland,101887.0,101893.25
+SSP3_RCP70,2075,Central,3,Grassland and pasture,3520.0,3519.75
+SSP3_RCP70,2075,Central,4,Barren,0.0,0.0
+SSP3_RCP70,2075,Central,5,Cropland,3781474.0,3781454.25
+SSP3_RCP70,2075,Central,6,Categorical urban,73314.0,73309.5
+SSP3_RCP70,2075,Central,7,Permanent snow and ice,0.0,0.0
+SSP3_RCP70,2075,Eastern,1,Water,843088.0,842915.5
+SSP3_RCP70,2075,Eastern,2,Forest and shrubland,272704.0,272696.75
+SSP3_RCP70,2075,Eastern,3,Grassland and pasture,400.0,400.0
+SSP3_RCP70,2075,Eastern,4,Barren,0.0,0.0
+SSP3_RCP70,2075,Eastern,5,Cropland,2686851.0,2686888.0
+SSP3_RCP70,2075,Eastern,6,Categorical urban,10867.0,10868.0
+SSP3_RCP70,2075,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP3_RCP70,2075,Northern,1,Water,170066.0,170035.75
+SSP3_RCP70,2075,Northern,2,Forest and shrubland,4853941.0,4853902.75
+SSP3_RCP70,2075,Northern,3,Grassland and pasture,28196.0,28183.5
+SSP3_RCP70,2075,Northern,4,Barren,0.0,0.0
+SSP3_RCP70,2075,Northern,5,Cropland,3495426.0,3495451.75
+SSP3_RCP70,2075,Northern,6,Categorical urban,5605.0,5605.25
+SSP3_RCP70,2075,Northern,7,Permanent snow and ice,0.0,0.0
+SSP3_RCP70,2075,Western,1,Water,444132.0,444181.75
+SSP3_RCP70,2075,Western,2,Forest and shrubland,315781.0,315790.75
+SSP3_RCP70,2075,Western,3,Grassland and pasture,0.0,0.0
+SSP3_RCP70,2075,Western,4,Barren,0.0,0.0
+SSP3_RCP70,2075,Western,5,Cropland,4756875.0,4756806.5
+SSP3_RCP70,2075,Western,6,Categorical urban,4400.0,4399.75
+SSP3_RCP70,2075,Western,7,Permanent snow and ice,0.0,0.0
+SSP3_RCP70,2080,Central,1,Water,2305330.0,2305274.5
+SSP3_RCP70,2080,Central,2,Forest and shrubland,83933.0,83938.5
+SSP3_RCP70,2080,Central,3,Grassland and pasture,3620.0,3619.75
+SSP3_RCP70,2080,Central,4,Barren,0.0,0.0
+SSP3_RCP70,2080,Central,5,Cropland,3795828.0,3795809.0
+SSP3_RCP70,2080,Central,6,Categorical urban,76814.0,76809.5
+SSP3_RCP70,2080,Central,7,Permanent snow and ice,0.0,0.0
+SSP3_RCP70,2080,Eastern,1,Water,843088.0,842915.5
+SSP3_RCP70,2080,Eastern,2,Forest and shrubland,258689.0,258681.5
+SSP3_RCP70,2080,Eastern,3,Grassland and pasture,400.0,400.0
+SSP3_RCP70,2080,Eastern,4,Barren,0.0,0.0
+SSP3_RCP70,2080,Eastern,5,Cropland,2700366.0,2700403.25
+SSP3_RCP70,2080,Eastern,6,Categorical urban,11367.0,11368.0
+SSP3_RCP70,2080,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP3_RCP70,2080,Northern,1,Water,170066.0,170035.75
+SSP3_RCP70,2080,Northern,2,Forest and shrubland,4737685.0,4737644.75
+SSP3_RCP70,2080,Northern,3,Grassland and pasture,31279.0,31264.25
+SSP3_RCP70,2080,Northern,4,Barren,0.0,0.0
+SSP3_RCP70,2080,Northern,5,Cropland,3607899.0,3607929.0
+SSP3_RCP70,2080,Northern,6,Categorical urban,6305.0,6305.25
+SSP3_RCP70,2080,Northern,7,Permanent snow and ice,0.0,0.0
+SSP3_RCP70,2080,Western,1,Water,444132.0,444181.75
+SSP3_RCP70,2080,Western,2,Forest and shrubland,293324.0,293331.75
+SSP3_RCP70,2080,Western,3,Grassland and pasture,0.0,0.0
+SSP3_RCP70,2080,Western,4,Barren,0.0,0.0
+SSP3_RCP70,2080,Western,5,Cropland,4779132.0,4779065.5
+SSP3_RCP70,2080,Western,6,Categorical urban,4600.0,4599.75
+SSP3_RCP70,2080,Western,7,Permanent snow and ice,0.0,0.0
+SSP3_RCP70,2085,Central,1,Water,2305330.0,2305274.5
+SSP3_RCP70,2085,Central,2,Forest and shrubland,78753.0,78753.75
+SSP3_RCP70,2085,Central,3,Grassland and pasture,2720.0,2719.75
+SSP3_RCP70,2085,Central,4,Barren,0.0,0.0
+SSP3_RCP70,2085,Central,5,Cropland,3797808.0,3797793.75
+SSP3_RCP70,2085,Central,6,Categorical urban,80914.0,80909.5
+SSP3_RCP70,2085,Central,7,Permanent snow and ice,0.0,0.0
+SSP3_RCP70,2085,Eastern,1,Water,843088.0,842915.5
+SSP3_RCP70,2085,Eastern,2,Forest and shrubland,243198.0,243187.0
+SSP3_RCP70,2085,Eastern,3,Grassland and pasture,400.0,400.0
+SSP3_RCP70,2085,Eastern,4,Barren,0.0,0.0
+SSP3_RCP70,2085,Eastern,5,Cropland,2714957.0,2714997.75
+SSP3_RCP70,2085,Eastern,6,Categorical urban,12267.0,12268.0
+SSP3_RCP70,2085,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP3_RCP70,2085,Northern,1,Water,170066.0,170035.75
+SSP3_RCP70,2085,Northern,2,Forest and shrubland,4626131.0,4626095.5
+SSP3_RCP70,2085,Northern,3,Grassland and pasture,35786.0,35770.5
+SSP3_RCP70,2085,Northern,4,Barren,0.0,0.0
+SSP3_RCP70,2085,Northern,5,Cropland,3714346.0,3714372.0
+SSP3_RCP70,2085,Northern,6,Categorical urban,6905.0,6905.25
+SSP3_RCP70,2085,Northern,7,Permanent snow and ice,0.0,0.0
+SSP3_RCP70,2085,Western,1,Water,444132.0,444181.75
+SSP3_RCP70,2085,Western,2,Forest and shrubland,272817.0,272823.75
+SSP3_RCP70,2085,Western,3,Grassland and pasture,0.0,0.0
+SSP3_RCP70,2085,Western,4,Barren,0.0,0.0
+SSP3_RCP70,2085,Western,5,Cropland,4799339.0,4799273.5
+SSP3_RCP70,2085,Western,6,Categorical urban,4900.0,4899.75
+SSP3_RCP70,2085,Western,7,Permanent snow and ice,0.0,0.0
+SSP3_RCP70,2090,Central,1,Water,2305330.0,2305274.5
+SSP3_RCP70,2090,Central,2,Forest and shrubland,68586.0,68587.25
+SSP3_RCP70,2090,Central,3,Grassland and pasture,2520.0,2519.75
+SSP3_RCP70,2090,Central,4,Barren,0.0,0.0
+SSP3_RCP70,2090,Central,5,Cropland,3805372.0,3805357.75
+SSP3_RCP70,2090,Central,6,Categorical urban,83717.0,83712.0
+SSP3_RCP70,2090,Central,7,Permanent snow and ice,0.0,0.0
+SSP3_RCP70,2090,Eastern,1,Water,843088.0,842915.5
+SSP3_RCP70,2090,Eastern,2,Forest and shrubland,222992.0,222984.0
+SSP3_RCP70,2090,Eastern,3,Grassland and pasture,400.0,400.0
+SSP3_RCP70,2090,Eastern,4,Barren,0.0,0.0
+SSP3_RCP70,2090,Eastern,5,Cropland,2734066.0,2734103.25
+SSP3_RCP70,2090,Eastern,6,Categorical urban,13364.0,13365.5
+SSP3_RCP70,2090,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP3_RCP70,2090,Northern,1,Water,170066.0,170035.75
+SSP3_RCP70,2090,Northern,2,Forest and shrubland,4468208.0,4468153.75
+SSP3_RCP70,2090,Northern,3,Grassland and pasture,30445.0,30443.75
+SSP3_RCP70,2090,Northern,4,Barren,0.0,0.0
+SSP3_RCP70,2090,Northern,5,Cropland,3877110.0,3877140.5
+SSP3_RCP70,2090,Northern,6,Categorical urban,7405.0,7405.25
+SSP3_RCP70,2090,Northern,7,Permanent snow and ice,0.0,0.0
+SSP3_RCP70,2090,Western,1,Water,444132.0,444181.75
+SSP3_RCP70,2090,Western,2,Forest and shrubland,239261.0,239268.25
+SSP3_RCP70,2090,Western,3,Grassland and pasture,0.0,0.0
+SSP3_RCP70,2090,Western,4,Barren,0.0,0.0
+SSP3_RCP70,2090,Western,5,Cropland,4832595.0,4832529.0
+SSP3_RCP70,2090,Western,6,Categorical urban,5200.0,5199.75
+SSP3_RCP70,2090,Western,7,Permanent snow and ice,0.0,0.0
+SSP3_RCP70,2095,Central,1,Water,2305330.0,2305274.5
+SSP3_RCP70,2095,Central,2,Forest and shrubland,64538.0,64539.75
+SSP3_RCP70,2095,Central,3,Grassland and pasture,2320.0,2319.75
+SSP3_RCP70,2095,Central,4,Barren,0.0,0.0
+SSP3_RCP70,2095,Central,5,Cropland,3806220.0,3806205.25
+SSP3_RCP70,2095,Central,6,Categorical urban,87117.0,87112.0
+SSP3_RCP70,2095,Central,7,Permanent snow and ice,0.0,0.0
+SSP3_RCP70,2095,Eastern,1,Water,843088.0,842915.5
+SSP3_RCP70,2095,Eastern,2,Forest and shrubland,213719.0,213712.25
+SSP3_RCP70,2095,Eastern,3,Grassland and pasture,400.0,400.0
+SSP3_RCP70,2095,Eastern,4,Barren,0.0,0.0
+SSP3_RCP70,2095,Eastern,5,Cropland,2742413.0,2742449.25
+SSP3_RCP70,2095,Eastern,6,Categorical urban,14290.0,14291.25
+SSP3_RCP70,2095,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP3_RCP70,2095,Northern,1,Water,170066.0,170035.75
+SSP3_RCP70,2095,Northern,2,Forest and shrubland,4354489.0,4354437.25
+SSP3_RCP70,2095,Northern,3,Grassland and pasture,27993.0,27992.0
+SSP3_RCP70,2095,Northern,4,Barren,0.0,0.0
+SSP3_RCP70,2095,Northern,5,Cropland,3992681.0,3992708.75
+SSP3_RCP70,2095,Northern,6,Categorical urban,8005.0,8005.25
+SSP3_RCP70,2095,Northern,7,Permanent snow and ice,0.0,0.0
+SSP3_RCP70,2095,Western,1,Water,444132.0,444181.75
+SSP3_RCP70,2095,Western,2,Forest and shrubland,225921.0,225927.5
+SSP3_RCP70,2095,Western,3,Grassland and pasture,0.0,0.0
+SSP3_RCP70,2095,Western,4,Barren,0.0,0.0
+SSP3_RCP70,2095,Western,5,Cropland,4845935.0,4845869.75
+SSP3_RCP70,2095,Western,6,Categorical urban,5200.0,5199.75
+SSP3_RCP70,2095,Western,7,Permanent snow and ice,0.0,0.0
+SSP3_RCP70,2100,Central,1,Water,2305330.0,2305274.5
+SSP3_RCP70,2100,Central,2,Forest and shrubland,61686.0,61687.25
+SSP3_RCP70,2100,Central,3,Grassland and pasture,2120.0,2119.75
+SSP3_RCP70,2100,Central,4,Barren,0.0,0.0
+SSP3_RCP70,2100,Central,5,Cropland,3806372.0,3806357.75
+SSP3_RCP70,2100,Central,6,Categorical urban,90017.0,90012.0
+SSP3_RCP70,2100,Central,7,Permanent snow and ice,0.0,0.0
+SSP3_RCP70,2100,Eastern,1,Water,843088.0,842915.5
+SSP3_RCP70,2100,Eastern,2,Forest and shrubland,206118.0,206115.0
+SSP3_RCP70,2100,Eastern,3,Grassland and pasture,300.0,300.0
+SSP3_RCP70,2100,Eastern,4,Barren,0.0,0.0
+SSP3_RCP70,2100,Eastern,5,Cropland,2749114.0,2749146.5
+SSP3_RCP70,2100,Eastern,6,Categorical urban,15290.0,15291.25
+SSP3_RCP70,2100,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP3_RCP70,2100,Northern,1,Water,170066.0,170035.75
+SSP3_RCP70,2100,Northern,2,Forest and shrubland,4286161.0,4286112.25
+SSP3_RCP70,2100,Northern,3,Grassland and pasture,20007.0,20003.5
+SSP3_RCP70,2100,Northern,4,Barren,0.0,0.0
+SSP3_RCP70,2100,Northern,5,Cropland,4068595.0,4068622.25
+SSP3_RCP70,2100,Northern,6,Categorical urban,8405.0,8405.25
+SSP3_RCP70,2100,Northern,7,Permanent snow and ice,0.0,0.0
+SSP3_RCP70,2100,Western,1,Water,444132.0,444181.75
+SSP3_RCP70,2100,Western,2,Forest and shrubland,214971.0,214979.75
+SSP3_RCP70,2100,Western,3,Grassland and pasture,0.0,0.0
+SSP3_RCP70,2100,Western,4,Barren,0.0,0.0
+SSP3_RCP70,2100,Western,5,Cropland,4856285.0,4856217.5
+SSP3_RCP70,2100,Western,6,Categorical urban,5800.0,5799.75
+SSP3_RCP70,2100,Western,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP34,2020,Central,1,Water,2305330.0,2305274.5
+SSP4_RCP34,2020,Central,2,Forest and shrubland,830312.0,830293.0
+SSP4_RCP34,2020,Central,3,Grassland and pasture,85711.0,85714.0
+SSP4_RCP34,2020,Central,4,Barren,0.0,0.0
+SSP4_RCP34,2020,Central,5,Cropland,2997470.0,2997472.5
+SSP4_RCP34,2020,Central,6,Categorical urban,46702.0,46697.25
+SSP4_RCP34,2020,Central,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP34,2020,Eastern,1,Water,843088.0,842915.5
+SSP4_RCP34,2020,Eastern,2,Forest and shrubland,589347.0,589362.5
+SSP4_RCP34,2020,Eastern,3,Grassland and pasture,77018.0,77020.25
+SSP4_RCP34,2020,Eastern,4,Barren,0.0,0.0
+SSP4_RCP34,2020,Eastern,5,Cropland,2299978.0,2299989.75
+SSP4_RCP34,2020,Eastern,6,Categorical urban,4479.0,4480.25
+SSP4_RCP34,2020,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP34,2020,Northern,1,Water,170066.0,170035.75
+SSP4_RCP34,2020,Northern,2,Forest and shrubland,5584841.0,5584791.25
+SSP4_RCP34,2020,Northern,3,Grassland and pasture,223963.0,223973.5
+SSP4_RCP34,2020,Northern,4,Barren,0.0,0.0
+SSP4_RCP34,2020,Northern,5,Cropland,2571564.0,2571578.5
+SSP4_RCP34,2020,Northern,6,Categorical urban,2800.0,2800.0
+SSP4_RCP34,2020,Northern,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP34,2020,Western,1,Water,444132.0,444181.75
+SSP4_RCP34,2020,Western,2,Forest and shrubland,917996.0,918000.25
+SSP4_RCP34,2020,Western,3,Grassland and pasture,195970.0,195968.75
+SSP4_RCP34,2020,Western,4,Barren,0.0,0.0
+SSP4_RCP34,2020,Western,5,Cropland,3960885.0,3960823.5
+SSP4_RCP34,2020,Western,6,Categorical urban,2205.0,2204.5
+SSP4_RCP34,2020,Western,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP34,2025,Central,1,Water,2305330.0,2305274.5
+SSP4_RCP34,2025,Central,2,Forest and shrubland,714059.0,714046.5
+SSP4_RCP34,2025,Central,3,Grassland and pasture,36622.0,36627.0
+SSP4_RCP34,2025,Central,4,Barren,0.0,0.0
+SSP4_RCP34,2025,Central,5,Cropland,3159212.0,3159206.0
+SSP4_RCP34,2025,Central,6,Categorical urban,50302.0,50297.25
+SSP4_RCP34,2025,Central,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP34,2025,Eastern,1,Water,843088.0,842915.5
+SSP4_RCP34,2025,Eastern,2,Forest and shrubland,541215.0,541236.0
+SSP4_RCP34,2025,Eastern,3,Grassland and pasture,33299.0,33303.25
+SSP4_RCP34,2025,Eastern,4,Barren,0.0,0.0
+SSP4_RCP34,2025,Eastern,5,Cropland,2391329.0,2391333.25
+SSP4_RCP34,2025,Eastern,6,Categorical urban,4979.0,4980.25
+SSP4_RCP34,2025,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP34,2025,Northern,1,Water,170066.0,170035.75
+SSP4_RCP34,2025,Northern,2,Forest and shrubland,5595438.0,5595361.25
+SSP4_RCP34,2025,Northern,3,Grassland and pasture,163815.0,163818.75
+SSP4_RCP34,2025,Northern,4,Barren,0.0,0.0
+SSP4_RCP34,2025,Northern,5,Cropland,2620915.0,2620963.25
+SSP4_RCP34,2025,Northern,6,Categorical urban,3000.0,3000.0
+SSP4_RCP34,2025,Northern,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP34,2025,Western,1,Water,444132.0,444181.75
+SSP4_RCP34,2025,Western,2,Forest and shrubland,811212.0,811190.75
+SSP4_RCP34,2025,Western,3,Grassland and pasture,68651.0,68650.0
+SSP4_RCP34,2025,Western,4,Barren,0.0,0.0
+SSP4_RCP34,2025,Western,5,Cropland,4194788.0,4194751.75
+SSP4_RCP34,2025,Western,6,Categorical urban,2405.0,2404.5
+SSP4_RCP34,2025,Western,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP34,2030,Central,1,Water,2305330.0,2305274.5
+SSP4_RCP34,2030,Central,2,Forest and shrubland,643411.0,643397.75
+SSP4_RCP34,2030,Central,3,Grassland and pasture,16622.0,16627.0
+SSP4_RCP34,2030,Central,4,Barren,0.0,0.0
+SSP4_RCP34,2030,Central,5,Cropland,3246948.0,3246942.5
+SSP4_RCP34,2030,Central,6,Categorical urban,53214.0,53209.5
+SSP4_RCP34,2030,Central,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP34,2030,Eastern,1,Water,843088.0,842915.5
+SSP4_RCP34,2030,Eastern,2,Forest and shrubland,512541.0,512551.25
+SSP4_RCP34,2030,Eastern,3,Grassland and pasture,12617.0,12627.75
+SSP4_RCP34,2030,Eastern,4,Barren,0.0,0.0
+SSP4_RCP34,2030,Eastern,5,Cropland,2439997.0,2440005.75
+SSP4_RCP34,2030,Eastern,6,Categorical urban,5667.0,5668.0
+SSP4_RCP34,2030,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP34,2030,Northern,1,Water,170066.0,170035.75
+SSP4_RCP34,2030,Northern,2,Forest and shrubland,5600489.0,5600412.25
+SSP4_RCP34,2030,Northern,3,Grassland and pasture,134449.0,134441.75
+SSP4_RCP34,2030,Northern,4,Barren,0.0,0.0
+SSP4_RCP34,2030,Northern,5,Cropland,2644925.0,2644984.0
+SSP4_RCP34,2030,Northern,6,Categorical urban,3305.0,3305.25
+SSP4_RCP34,2030,Northern,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP34,2030,Western,1,Water,444132.0,444181.75
+SSP4_RCP34,2030,Western,2,Forest and shrubland,775099.0,775093.25
+SSP4_RCP34,2030,Western,3,Grassland and pasture,20000.0,20000.0
+SSP4_RCP34,2030,Western,4,Barren,0.0,0.0
+SSP4_RCP34,2030,Western,5,Cropland,4279252.0,4279199.25
+SSP4_RCP34,2030,Western,6,Categorical urban,2705.0,2704.5
+SSP4_RCP34,2030,Western,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP34,2035,Central,1,Water,2305330.0,2305274.5
+SSP4_RCP34,2035,Central,2,Forest and shrubland,581908.0,581891.75
+SSP4_RCP34,2035,Central,3,Grassland and pasture,6310.0,6310.5
+SSP4_RCP34,2035,Central,4,Barren,0.0,0.0
+SSP4_RCP34,2035,Central,5,Cropland,3315863.0,3315865.0
+SSP4_RCP34,2035,Central,6,Categorical urban,56114.0,56109.5
+SSP4_RCP34,2035,Central,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP34,2035,Eastern,1,Water,843088.0,842915.5
+SSP4_RCP34,2035,Eastern,2,Forest and shrubland,494614.0,494625.0
+SSP4_RCP34,2035,Eastern,3,Grassland and pasture,10082.0,10087.0
+SSP4_RCP34,2035,Eastern,4,Barren,0.0,0.0
+SSP4_RCP34,2035,Eastern,5,Cropland,2460259.0,2460272.75
+SSP4_RCP34,2035,Eastern,6,Categorical urban,5867.0,5868.0
+SSP4_RCP34,2035,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP34,2035,Northern,1,Water,170066.0,170035.75
+SSP4_RCP34,2035,Northern,2,Forest and shrubland,5586599.0,5586518.0
+SSP4_RCP34,2035,Northern,3,Grassland and pasture,116022.0,116017.0
+SSP4_RCP34,2035,Northern,4,Barren,0.0,0.0
+SSP4_RCP34,2035,Northern,5,Cropland,2676942.0,2677003.0
+SSP4_RCP34,2035,Northern,6,Categorical urban,3605.0,3605.25
+SSP4_RCP34,2035,Northern,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP34,2035,Western,1,Water,444132.0,444181.75
+SSP4_RCP34,2035,Western,2,Forest and shrubland,741854.0,741843.0
+SSP4_RCP34,2035,Western,3,Grassland and pasture,4500.0,4500.0
+SSP4_RCP34,2035,Western,4,Barren,0.0,0.0
+SSP4_RCP34,2035,Western,5,Cropland,4327897.0,4327849.5
+SSP4_RCP34,2035,Western,6,Categorical urban,2805.0,2804.5
+SSP4_RCP34,2035,Western,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP34,2040,Central,1,Water,2305330.0,2305274.5
+SSP4_RCP34,2040,Central,2,Forest and shrubland,519360.0,519354.5
+SSP4_RCP34,2040,Central,3,Grassland and pasture,4220.0,4219.75
+SSP4_RCP34,2040,Central,4,Barren,0.0,0.0
+SSP4_RCP34,2040,Central,5,Cropland,3377201.0,3377193.0
+SSP4_RCP34,2040,Central,6,Categorical urban,59414.0,59409.5
+SSP4_RCP34,2040,Central,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP34,2040,Eastern,1,Water,843088.0,842915.5
+SSP4_RCP34,2040,Eastern,2,Forest and shrubland,466787.0,466796.5
+SSP4_RCP34,2040,Eastern,3,Grassland and pasture,8154.0,8154.25
+SSP4_RCP34,2040,Eastern,4,Barren,0.0,0.0
+SSP4_RCP34,2040,Eastern,5,Cropland,2489565.0,2489585.0
+SSP4_RCP34,2040,Eastern,6,Categorical urban,6316.0,6317.0
+SSP4_RCP34,2040,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP34,2040,Northern,1,Water,170066.0,170035.75
+SSP4_RCP34,2040,Northern,2,Forest and shrubland,5551823.0,5551744.0
+SSP4_RCP34,2040,Northern,3,Grassland and pasture,80550.0,80550.0
+SSP4_RCP34,2040,Northern,4,Barren,0.0,0.0
+SSP4_RCP34,2040,Northern,5,Cropland,2746790.0,2746844.0
+SSP4_RCP34,2040,Northern,6,Categorical urban,4005.0,4005.25
+SSP4_RCP34,2040,Northern,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP34,2040,Western,1,Water,444132.0,444181.75
+SSP4_RCP34,2040,Western,2,Forest and shrubland,693054.0,693033.0
+SSP4_RCP34,2040,Western,3,Grassland and pasture,1200.0,1200.0
+SSP4_RCP34,2040,Western,4,Barren,0.0,0.0
+SSP4_RCP34,2040,Western,5,Cropland,4379597.0,4379559.5
+SSP4_RCP34,2040,Western,6,Categorical urban,3205.0,3204.5
+SSP4_RCP34,2040,Western,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP34,2045,Central,1,Water,2305330.0,2305274.5
+SSP4_RCP34,2045,Central,2,Forest and shrubland,411428.0,411413.75
+SSP4_RCP34,2045,Central,3,Grassland and pasture,3520.0,3519.75
+SSP4_RCP34,2045,Central,4,Barren,0.0,0.0
+SSP4_RCP34,2045,Central,5,Cropland,3482733.0,3482733.75
+SSP4_RCP34,2045,Central,6,Categorical urban,62514.0,62509.5
+SSP4_RCP34,2045,Central,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP34,2045,Eastern,1,Water,843088.0,842915.5
+SSP4_RCP34,2045,Eastern,2,Forest and shrubland,415625.0,415648.25
+SSP4_RCP34,2045,Eastern,3,Grassland and pasture,6614.0,6609.25
+SSP4_RCP34,2045,Eastern,4,Barren,0.0,0.0
+SSP4_RCP34,2045,Eastern,5,Cropland,2541667.0,2541678.25
+SSP4_RCP34,2045,Eastern,6,Categorical urban,6916.0,6917.0
+SSP4_RCP34,2045,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP34,2045,Northern,1,Water,170066.0,170035.75
+SSP4_RCP34,2045,Northern,2,Forest and shrubland,5456373.0,5456285.25
+SSP4_RCP34,2045,Northern,3,Grassland and pasture,45689.0,45693.5
+SSP4_RCP34,2045,Northern,4,Barren,0.0,0.0
+SSP4_RCP34,2045,Northern,5,Cropland,2876401.0,2876459.25
+SSP4_RCP34,2045,Northern,6,Categorical urban,4705.0,4705.25
+SSP4_RCP34,2045,Northern,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP34,2045,Western,1,Water,444132.0,444181.75
+SSP4_RCP34,2045,Western,2,Forest and shrubland,582760.0,582757.25
+SSP4_RCP34,2045,Western,3,Grassland and pasture,100.0,100.0
+SSP4_RCP34,2045,Western,4,Barren,0.0,0.0
+SSP4_RCP34,2045,Western,5,Cropland,4490691.0,4490635.25
+SSP4_RCP34,2045,Western,6,Categorical urban,3505.0,3504.5
+SSP4_RCP34,2045,Western,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP34,2050,Central,1,Water,2305330.0,2305274.5
+SSP4_RCP34,2050,Central,2,Forest and shrubland,355055.0,355043.25
+SSP4_RCP34,2050,Central,3,Grassland and pasture,3720.0,3719.75
+SSP4_RCP34,2050,Central,4,Barren,0.0,0.0
+SSP4_RCP34,2050,Central,5,Cropland,3536006.0,3536004.25
+SSP4_RCP34,2050,Central,6,Categorical urban,65414.0,65409.5
+SSP4_RCP34,2050,Central,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP34,2050,Eastern,1,Water,843088.0,842915.5
+SSP4_RCP34,2050,Eastern,2,Forest and shrubland,398073.0,398086.75
+SSP4_RCP34,2050,Eastern,3,Grassland and pasture,4220.0,4213.75
+SSP4_RCP34,2050,Eastern,4,Barren,0.0,0.0
+SSP4_RCP34,2050,Eastern,5,Cropland,2560569.0,2560591.25
+SSP4_RCP34,2050,Eastern,6,Categorical urban,7960.0,7961.0
+SSP4_RCP34,2050,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP34,2050,Northern,1,Water,170066.0,170035.75
+SSP4_RCP34,2050,Northern,2,Forest and shrubland,5405981.0,5405906.5
+SSP4_RCP34,2050,Northern,3,Grassland and pasture,39753.0,39758.75
+SSP4_RCP34,2050,Northern,4,Barren,0.0,0.0
+SSP4_RCP34,2050,Northern,5,Cropland,2932329.0,2932372.75
+SSP4_RCP34,2050,Northern,6,Categorical urban,5105.0,5105.25
+SSP4_RCP34,2050,Northern,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP34,2050,Western,1,Water,444132.0,444181.75
+SSP4_RCP34,2050,Western,2,Forest and shrubland,541757.0,541781.25
+SSP4_RCP34,2050,Western,3,Grassland and pasture,0.0,0.0
+SSP4_RCP34,2050,Western,4,Barren,0.0,0.0
+SSP4_RCP34,2050,Western,5,Cropland,4531594.0,4531511.25
+SSP4_RCP34,2050,Western,6,Categorical urban,3705.0,3704.5
+SSP4_RCP34,2050,Western,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP34,2055,Central,1,Water,2305330.0,2305274.5
+SSP4_RCP34,2055,Central,2,Forest and shrubland,291059.0,291047.0
+SSP4_RCP34,2055,Central,3,Grassland and pasture,3720.0,3719.75
+SSP4_RCP34,2055,Central,4,Barren,0.0,0.0
+SSP4_RCP34,2055,Central,5,Cropland,3596802.0,3596800.5
+SSP4_RCP34,2055,Central,6,Categorical urban,68614.0,68609.5
+SSP4_RCP34,2055,Central,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP34,2055,Eastern,1,Water,843088.0,842915.5
+SSP4_RCP34,2055,Eastern,2,Forest and shrubland,372212.0,372223.5
+SSP4_RCP34,2055,Eastern,3,Grassland and pasture,3760.0,3758.0
+SSP4_RCP34,2055,Eastern,4,Barren,0.0,0.0
+SSP4_RCP34,2055,Eastern,5,Cropland,2586490.0,2586510.25
+SSP4_RCP34,2055,Eastern,6,Categorical urban,8360.0,8361.0
+SSP4_RCP34,2055,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP34,2055,Northern,1,Water,170066.0,170035.75
+SSP4_RCP34,2055,Northern,2,Forest and shrubland,5330077.0,5330005.25
+SSP4_RCP34,2055,Northern,3,Grassland and pasture,26801.0,26802.75
+SSP4_RCP34,2055,Northern,4,Barren,0.0,0.0
+SSP4_RCP34,2055,Northern,5,Cropland,3021185.0,3021230.0
+SSP4_RCP34,2055,Northern,6,Categorical urban,5105.0,5105.25
+SSP4_RCP34,2055,Northern,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP34,2055,Western,1,Water,444132.0,444181.75
+SSP4_RCP34,2055,Western,2,Forest and shrubland,490719.0,490744.25
+SSP4_RCP34,2055,Western,3,Grassland and pasture,0.0,0.0
+SSP4_RCP34,2055,Western,4,Barren,0.0,0.0
+SSP4_RCP34,2055,Western,5,Cropland,4582532.0,4582448.25
+SSP4_RCP34,2055,Western,6,Categorical urban,3805.0,3804.5
+SSP4_RCP34,2055,Western,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP34,2060,Central,1,Water,2305330.0,2305274.5
+SSP4_RCP34,2060,Central,2,Forest and shrubland,206724.0,206715.75
+SSP4_RCP34,2060,Central,3,Grassland and pasture,3720.0,3719.75
+SSP4_RCP34,2060,Central,4,Barren,0.0,0.0
+SSP4_RCP34,2060,Central,5,Cropland,3678237.0,3678231.75
+SSP4_RCP34,2060,Central,6,Categorical urban,71514.0,71509.5
+SSP4_RCP34,2060,Central,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP34,2060,Eastern,1,Water,843088.0,842915.5
+SSP4_RCP34,2060,Eastern,2,Forest and shrubland,329879.0,329880.5
+SSP4_RCP34,2060,Eastern,3,Grassland and pasture,3470.0,3463.0
+SSP4_RCP34,2060,Eastern,4,Barren,0.0,0.0
+SSP4_RCP34,2060,Eastern,5,Cropland,2628415.0,2628450.25
+SSP4_RCP34,2060,Eastern,6,Categorical urban,9058.0,9059.0
+SSP4_RCP34,2060,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP34,2060,Northern,1,Water,170066.0,170035.75
+SSP4_RCP34,2060,Northern,2,Forest and shrubland,5174323.0,5174263.25
+SSP4_RCP34,2060,Northern,3,Grassland and pasture,23397.0,23402.0
+SSP4_RCP34,2060,Northern,4,Barren,0.0,0.0
+SSP4_RCP34,2060,Northern,5,Cropland,3180243.0,3180272.75
+SSP4_RCP34,2060,Northern,6,Categorical urban,5205.0,5205.25
+SSP4_RCP34,2060,Northern,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP34,2060,Western,1,Water,444132.0,444181.75
+SSP4_RCP34,2060,Western,2,Forest and shrubland,393906.0,393919.5
+SSP4_RCP34,2060,Western,3,Grassland and pasture,0.0,0.0
+SSP4_RCP34,2060,Western,4,Barren,0.0,0.0
+SSP4_RCP34,2060,Western,5,Cropland,4679145.0,4679073.0
+SSP4_RCP34,2060,Western,6,Categorical urban,4005.0,4004.5
+SSP4_RCP34,2060,Western,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP34,2065,Central,1,Water,2305330.0,2305274.5
+SSP4_RCP34,2065,Central,2,Forest and shrubland,136190.0,136186.0
+SSP4_RCP34,2065,Central,3,Grassland and pasture,3420.0,3419.75
+SSP4_RCP34,2065,Central,4,Barren,0.0,0.0
+SSP4_RCP34,2065,Central,5,Cropland,3745771.0,3745761.5
+SSP4_RCP34,2065,Central,6,Categorical urban,74814.0,74809.5
+SSP4_RCP34,2065,Central,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP34,2065,Eastern,1,Water,843088.0,842915.5
+SSP4_RCP34,2065,Eastern,2,Forest and shrubland,298918.0,298915.25
+SSP4_RCP34,2065,Eastern,3,Grassland and pasture,3200.0,3198.25
+SSP4_RCP34,2065,Eastern,4,Barren,0.0,0.0
+SSP4_RCP34,2065,Eastern,5,Cropland,2658446.0,2658480.25
+SSP4_RCP34,2065,Eastern,6,Categorical urban,10258.0,10259.0
+SSP4_RCP34,2065,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP34,2065,Northern,1,Water,170066.0,170035.75
+SSP4_RCP34,2065,Northern,2,Forest and shrubland,5005833.0,5005773.25
+SSP4_RCP34,2065,Northern,3,Grassland and pasture,14023.0,14024.75
+SSP4_RCP34,2065,Northern,4,Barren,0.0,0.0
+SSP4_RCP34,2065,Northern,5,Cropland,3358007.0,3358040.0
+SSP4_RCP34,2065,Northern,6,Categorical urban,5305.0,5305.25
+SSP4_RCP34,2065,Northern,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP34,2065,Western,1,Water,444132.0,444181.75
+SSP4_RCP34,2065,Western,2,Forest and shrubland,327024.0,327034.0
+SSP4_RCP34,2065,Western,3,Grassland and pasture,0.0,0.0
+SSP4_RCP34,2065,Western,4,Barren,0.0,0.0
+SSP4_RCP34,2065,Western,5,Cropland,4746027.0,4745958.5
+SSP4_RCP34,2065,Western,6,Categorical urban,4005.0,4004.5
+SSP4_RCP34,2065,Western,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP34,2070,Central,1,Water,2305330.0,2305274.5
+SSP4_RCP34,2070,Central,2,Forest and shrubland,86921.0,86922.25
+SSP4_RCP34,2070,Central,3,Grassland and pasture,3120.0,3119.75
+SSP4_RCP34,2070,Central,4,Barren,0.0,0.0
+SSP4_RCP34,2070,Central,5,Cropland,3792137.0,3792122.75
+SSP4_RCP34,2070,Central,6,Categorical urban,78017.0,78012.0
+SSP4_RCP34,2070,Central,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP34,2070,Eastern,1,Water,843088.0,842915.5
+SSP4_RCP34,2070,Eastern,2,Forest and shrubland,266440.0,266428.5
+SSP4_RCP34,2070,Eastern,3,Grassland and pasture,2190.0,2192.5
+SSP4_RCP34,2070,Eastern,4,Barren,0.0,0.0
+SSP4_RCP34,2070,Eastern,5,Cropland,2690837.0,2690875.25
+SSP4_RCP34,2070,Eastern,6,Categorical urban,11355.0,11356.5
+SSP4_RCP34,2070,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP34,2070,Northern,1,Water,170066.0,170035.75
+SSP4_RCP34,2070,Northern,2,Forest and shrubland,4803280.0,4803236.75
+SSP4_RCP34,2070,Northern,3,Grassland and pasture,8266.0,8261.5
+SSP4_RCP34,2070,Northern,4,Barren,0.0,0.0
+SSP4_RCP34,2070,Northern,5,Cropland,3565917.0,3565939.75
+SSP4_RCP34,2070,Northern,6,Categorical urban,5705.0,5705.25
+SSP4_RCP34,2070,Northern,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP34,2070,Western,1,Water,444132.0,444181.75
+SSP4_RCP34,2070,Western,2,Forest and shrubland,275469.0,275476.75
+SSP4_RCP34,2070,Western,3,Grassland and pasture,0.0,0.0
+SSP4_RCP34,2070,Western,4,Barren,0.0,0.0
+SSP4_RCP34,2070,Western,5,Cropland,4797382.0,4797315.75
+SSP4_RCP34,2070,Western,6,Categorical urban,4205.0,4204.5
+SSP4_RCP34,2070,Western,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP34,2075,Central,1,Water,2305330.0,2305274.5
+SSP4_RCP34,2075,Central,2,Forest and shrubland,65136.0,65131.5
+SSP4_RCP34,2075,Central,3,Grassland and pasture,3020.0,3019.75
+SSP4_RCP34,2075,Central,4,Barren,0.0,0.0
+SSP4_RCP34,2075,Central,5,Cropland,3811222.0,3811213.5
+SSP4_RCP34,2075,Central,6,Categorical urban,80817.0,80812.0
+SSP4_RCP34,2075,Central,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP34,2075,Eastern,1,Water,843088.0,842915.5
+SSP4_RCP34,2075,Eastern,2,Forest and shrubland,240838.0,240835.5
+SSP4_RCP34,2075,Eastern,3,Grassland and pasture,830.0,830.0
+SSP4_RCP34,2075,Eastern,4,Barren,0.0,0.0
+SSP4_RCP34,2075,Eastern,5,Cropland,2716799.0,2716830.75
+SSP4_RCP34,2075,Eastern,6,Categorical urban,12355.0,12356.5
+SSP4_RCP34,2075,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP34,2075,Northern,1,Water,170066.0,170035.75
+SSP4_RCP34,2075,Northern,2,Forest and shrubland,4588706.0,4588648.0
+SSP4_RCP34,2075,Northern,3,Grassland and pasture,6062.0,6059.5
+SSP4_RCP34,2075,Northern,4,Barren,0.0,0.0
+SSP4_RCP34,2075,Northern,5,Cropland,3782095.0,3782130.5
+SSP4_RCP34,2075,Northern,6,Categorical urban,6305.0,6305.25
+SSP4_RCP34,2075,Northern,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP34,2075,Western,1,Water,444132.0,444181.75
+SSP4_RCP34,2075,Western,2,Forest and shrubland,243126.0,243134.0
+SSP4_RCP34,2075,Western,3,Grassland and pasture,0.0,0.0
+SSP4_RCP34,2075,Western,4,Barren,0.0,0.0
+SSP4_RCP34,2075,Western,5,Cropland,4829625.0,4829558.5
+SSP4_RCP34,2075,Western,6,Categorical urban,4305.0,4304.5
+SSP4_RCP34,2075,Western,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP34,2080,Central,1,Water,2305330.0,2305274.5
+SSP4_RCP34,2080,Central,2,Forest and shrubland,61968.0,61967.75
+SSP4_RCP34,2080,Central,3,Grassland and pasture,2020.0,2019.75
+SSP4_RCP34,2080,Central,4,Barren,0.0,0.0
+SSP4_RCP34,2080,Central,5,Cropland,3813090.0,3813077.25
+SSP4_RCP34,2080,Central,6,Categorical urban,83117.0,83112.0
+SSP4_RCP34,2080,Central,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP34,2080,Eastern,1,Water,843088.0,842915.5
+SSP4_RCP34,2080,Eastern,2,Forest and shrubland,232783.0,232781.0
+SSP4_RCP34,2080,Eastern,3,Grassland and pasture,400.0,400.0
+SSP4_RCP34,2080,Eastern,4,Barren,0.0,0.0
+SSP4_RCP34,2080,Eastern,5,Cropland,2723805.0,2723835.5
+SSP4_RCP34,2080,Eastern,6,Categorical urban,13834.0,13836.25
+SSP4_RCP34,2080,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP34,2080,Northern,1,Water,170066.0,170035.75
+SSP4_RCP34,2080,Northern,2,Forest and shrubland,4495692.0,4495632.5
+SSP4_RCP34,2080,Northern,3,Grassland and pasture,6827.0,6822.25
+SSP4_RCP34,2080,Northern,4,Barren,0.0,0.0
+SSP4_RCP34,2080,Northern,5,Cropland,3874244.0,3874283.25
+SSP4_RCP34,2080,Northern,6,Categorical urban,6405.0,6405.25
+SSP4_RCP34,2080,Northern,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP34,2080,Western,1,Water,444132.0,444181.75
+SSP4_RCP34,2080,Western,2,Forest and shrubland,241837.0,241845.75
+SSP4_RCP34,2080,Western,3,Grassland and pasture,0.0,0.0
+SSP4_RCP34,2080,Western,4,Barren,0.0,0.0
+SSP4_RCP34,2080,Western,5,Cropland,4830814.0,4830746.75
+SSP4_RCP34,2080,Western,6,Categorical urban,4405.0,4404.5
+SSP4_RCP34,2080,Western,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP34,2085,Central,1,Water,2305330.0,2305274.5
+SSP4_RCP34,2085,Central,2,Forest and shrubland,53371.0,53370.5
+SSP4_RCP34,2085,Central,3,Grassland and pasture,1620.0,1619.75
+SSP4_RCP34,2085,Central,4,Barren,0.0,0.0
+SSP4_RCP34,2085,Central,5,Cropland,3819087.0,3819074.5
+SSP4_RCP34,2085,Central,6,Categorical urban,86117.0,86112.0
+SSP4_RCP34,2085,Central,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP34,2085,Eastern,1,Water,843088.0,842915.5
+SSP4_RCP34,2085,Eastern,2,Forest and shrubland,213330.0,213318.5
+SSP4_RCP34,2085,Eastern,3,Grassland and pasture,300.0,300.0
+SSP4_RCP34,2085,Eastern,4,Barren,0.0,0.0
+SSP4_RCP34,2085,Eastern,5,Cropland,2742458.0,2742498.0
+SSP4_RCP34,2085,Eastern,6,Categorical urban,14734.0,14736.25
+SSP4_RCP34,2085,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP34,2085,Northern,1,Water,170066.0,170035.75
+SSP4_RCP34,2085,Northern,2,Forest and shrubland,4316246.0,4316188.5
+SSP4_RCP34,2085,Northern,3,Grassland and pasture,5125.0,5127.25
+SSP4_RCP34,2085,Northern,4,Barren,0.0,0.0
+SSP4_RCP34,2085,Northern,5,Cropland,4055092.0,4055122.25
+SSP4_RCP34,2085,Northern,6,Categorical urban,6705.0,6705.25
+SSP4_RCP34,2085,Northern,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP34,2085,Western,1,Water,444132.0,444181.75
+SSP4_RCP34,2085,Western,2,Forest and shrubland,215139.0,215148.0
+SSP4_RCP34,2085,Western,3,Grassland and pasture,0.0,0.0
+SSP4_RCP34,2085,Western,4,Barren,0.0,0.0
+SSP4_RCP34,2085,Western,5,Cropland,4857012.0,4856944.5
+SSP4_RCP34,2085,Western,6,Categorical urban,4905.0,4904.5
+SSP4_RCP34,2085,Western,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP34,2090,Central,1,Water,2305330.0,2305274.5
+SSP4_RCP34,2090,Central,2,Forest and shrubland,53441.0,53445.5
+SSP4_RCP34,2090,Central,3,Grassland and pasture,1420.0,1419.75
+SSP4_RCP34,2090,Central,4,Barren,0.0,0.0
+SSP4_RCP34,2090,Central,5,Cropland,3816417.0,3816399.5
+SSP4_RCP34,2090,Central,6,Categorical urban,88917.0,88912.0
+SSP4_RCP34,2090,Central,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP34,2090,Eastern,1,Water,843088.0,842915.5
+SSP4_RCP34,2090,Eastern,2,Forest and shrubland,200762.0,200744.5
+SSP4_RCP34,2090,Eastern,3,Grassland and pasture,300.0,300.0
+SSP4_RCP34,2090,Eastern,4,Barren,0.0,0.0
+SSP4_RCP34,2090,Eastern,5,Cropland,2753926.0,2753972.0
+SSP4_RCP34,2090,Eastern,6,Categorical urban,15834.0,15836.25
+SSP4_RCP34,2090,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP34,2090,Northern,1,Water,170066.0,170035.75
+SSP4_RCP34,2090,Northern,2,Forest and shrubland,4161835.0,4161776.25
+SSP4_RCP34,2090,Northern,3,Grassland and pasture,4782.0,4784.5
+SSP4_RCP34,2090,Northern,4,Barren,0.0,0.0
+SSP4_RCP34,2090,Northern,5,Cropland,4209346.0,4209377.25
+SSP4_RCP34,2090,Northern,6,Categorical urban,7205.0,7205.25
+SSP4_RCP34,2090,Northern,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP34,2090,Western,1,Water,444132.0,444181.75
+SSP4_RCP34,2090,Western,2,Forest and shrubland,203658.0,203668.0
+SSP4_RCP34,2090,Western,3,Grassland and pasture,0.0,0.0
+SSP4_RCP34,2090,Western,4,Barren,0.0,0.0
+SSP4_RCP34,2090,Western,5,Cropland,4868093.0,4868024.5
+SSP4_RCP34,2090,Western,6,Categorical urban,5305.0,5304.5
+SSP4_RCP34,2090,Western,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP34,2095,Central,1,Water,2305330.0,2305274.5
+SSP4_RCP34,2095,Central,2,Forest and shrubland,55025.0,55025.0
+SSP4_RCP34,2095,Central,3,Grassland and pasture,1420.0,1419.75
+SSP4_RCP34,2095,Central,4,Barren,0.0,0.0
+SSP4_RCP34,2095,Central,5,Cropland,3810843.0,3810830.0
+SSP4_RCP34,2095,Central,6,Categorical urban,92907.0,92902.0
+SSP4_RCP34,2095,Central,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP34,2095,Eastern,1,Water,843088.0,842915.5
+SSP4_RCP34,2095,Eastern,2,Forest and shrubland,196935.0,196926.75
+SSP4_RCP34,2095,Eastern,3,Grassland and pasture,300.0,300.0
+SSP4_RCP34,2095,Eastern,4,Barren,0.0,0.0
+SSP4_RCP34,2095,Eastern,5,Cropland,2756851.0,2756887.5
+SSP4_RCP34,2095,Eastern,6,Categorical urban,16736.0,16738.5
+SSP4_RCP34,2095,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP34,2095,Northern,1,Water,170066.0,170035.75
+SSP4_RCP34,2095,Northern,2,Forest and shrubland,4077858.0,4077807.75
+SSP4_RCP34,2095,Northern,3,Grassland and pasture,9016.0,9014.25
+SSP4_RCP34,2095,Northern,4,Barren,0.0,0.0
+SSP4_RCP34,2095,Northern,5,Cropland,4288789.0,4288816.0
+SSP4_RCP34,2095,Northern,6,Categorical urban,7505.0,7505.25
+SSP4_RCP34,2095,Northern,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP34,2095,Western,1,Water,444132.0,444181.75
+SSP4_RCP34,2095,Western,2,Forest and shrubland,202090.0,202101.25
+SSP4_RCP34,2095,Western,3,Grassland and pasture,0.0,0.0
+SSP4_RCP34,2095,Western,4,Barren,0.0,0.0
+SSP4_RCP34,2095,Western,5,Cropland,4869453.0,4869383.5
+SSP4_RCP34,2095,Western,6,Categorical urban,5513.0,5512.25
+SSP4_RCP34,2095,Western,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP34,2100,Central,1,Water,2305330.0,2305274.5
+SSP4_RCP34,2100,Central,2,Forest and shrubland,54195.0,54200.0
+SSP4_RCP34,2100,Central,3,Grassland and pasture,1420.0,1419.75
+SSP4_RCP34,2100,Central,4,Barren,0.0,0.0
+SSP4_RCP34,2100,Central,5,Cropland,3807973.0,3807955.0
+SSP4_RCP34,2100,Central,6,Categorical urban,96607.0,96602.0
+SSP4_RCP34,2100,Central,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP34,2100,Eastern,1,Water,843088.0,842915.5
+SSP4_RCP34,2100,Eastern,2,Forest and shrubland,186801.0,186790.5
+SSP4_RCP34,2100,Eastern,3,Grassland and pasture,300.0,300.0
+SSP4_RCP34,2100,Eastern,4,Barren,0.0,0.0
+SSP4_RCP34,2100,Eastern,5,Cropland,2766385.0,2766423.75
+SSP4_RCP34,2100,Eastern,6,Categorical urban,17336.0,17338.5
+SSP4_RCP34,2100,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP34,2100,Northern,1,Water,170066.0,170035.75
+SSP4_RCP34,2100,Northern,2,Forest and shrubland,3959591.0,3959542.0
+SSP4_RCP34,2100,Northern,3,Grassland and pasture,8173.0,8168.5
+SSP4_RCP34,2100,Northern,4,Barren,0.0,0.0
+SSP4_RCP34,2100,Northern,5,Cropland,4407599.0,4407627.5
+SSP4_RCP34,2100,Northern,6,Categorical urban,7805.0,7805.25
+SSP4_RCP34,2100,Northern,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP34,2100,Western,1,Water,444132.0,444181.75
+SSP4_RCP34,2100,Western,2,Forest and shrubland,188886.0,188896.25
+SSP4_RCP34,2100,Western,3,Grassland and pasture,0.0,0.0
+SSP4_RCP34,2100,Western,4,Barren,0.0,0.0
+SSP4_RCP34,2100,Western,5,Cropland,4882157.0,4882088.5
+SSP4_RCP34,2100,Western,6,Categorical urban,6013.0,6012.25
+SSP4_RCP34,2100,Western,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP60,2020,Central,1,Water,2305330.0,2305274.5
+SSP4_RCP60,2020,Central,2,Forest and shrubland,828642.0,828621.75
+SSP4_RCP60,2020,Central,3,Grassland and pasture,85894.0,85893.25
+SSP4_RCP60,2020,Central,4,Barren,0.0,0.0
+SSP4_RCP60,2020,Central,5,Cropland,2998630.0,2998636.75
+SSP4_RCP60,2020,Central,6,Categorical urban,47029.0,47025.0
+SSP4_RCP60,2020,Central,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP60,2020,Eastern,1,Water,843088.0,842915.5
+SSP4_RCP60,2020,Eastern,2,Forest and shrubland,592468.0,592486.25
+SSP4_RCP60,2020,Eastern,3,Grassland and pasture,78498.0,78496.75
+SSP4_RCP60,2020,Eastern,4,Barren,0.0,0.0
+SSP4_RCP60,2020,Eastern,5,Cropland,2295004.0,2295017.25
+SSP4_RCP60,2020,Eastern,6,Categorical urban,4852.0,4852.5
+SSP4_RCP60,2020,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP60,2020,Northern,1,Water,170066.0,170035.75
+SSP4_RCP60,2020,Northern,2,Forest and shrubland,5589461.0,5589392.0
+SSP4_RCP60,2020,Northern,3,Grassland and pasture,225421.0,225439.75
+SSP4_RCP60,2020,Northern,4,Barren,0.0,0.0
+SSP4_RCP60,2020,Northern,5,Cropland,2565286.0,2565311.5
+SSP4_RCP60,2020,Northern,6,Categorical urban,3000.0,3000.0
+SSP4_RCP60,2020,Northern,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP60,2020,Western,1,Water,444132.0,444181.75
+SSP4_RCP60,2020,Western,2,Forest and shrubland,926436.0,926443.75
+SSP4_RCP60,2020,Western,3,Grassland and pasture,196862.0,196860.0
+SSP4_RCP60,2020,Western,4,Barren,0.0,0.0
+SSP4_RCP60,2020,Western,5,Cropland,3951453.0,3951388.75
+SSP4_RCP60,2020,Western,6,Categorical urban,2305.0,2304.5
+SSP4_RCP60,2020,Western,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP60,2025,Central,1,Water,2305330.0,2305274.5
+SSP4_RCP60,2025,Central,2,Forest and shrubland,719958.0,719943.0
+SSP4_RCP60,2025,Central,3,Grassland and pasture,37519.0,37525.0
+SSP4_RCP60,2025,Central,4,Barren,0.0,0.0
+SSP4_RCP60,2025,Central,5,Cropland,3151889.0,3151883.75
+SSP4_RCP60,2025,Central,6,Categorical urban,50829.0,50825.0
+SSP4_RCP60,2025,Central,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP60,2025,Eastern,1,Water,843088.0,842915.5
+SSP4_RCP60,2025,Eastern,2,Forest and shrubland,541946.0,541959.75
+SSP4_RCP60,2025,Eastern,3,Grassland and pasture,37995.0,38001.5
+SSP4_RCP60,2025,Eastern,4,Barren,0.0,0.0
+SSP4_RCP60,2025,Eastern,5,Cropland,2385529.0,2385539.0
+SSP4_RCP60,2025,Eastern,6,Categorical urban,5352.0,5352.5
+SSP4_RCP60,2025,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP60,2025,Northern,1,Water,170066.0,170035.75
+SSP4_RCP60,2025,Northern,2,Forest and shrubland,5609216.0,5609145.0
+SSP4_RCP60,2025,Northern,3,Grassland and pasture,162430.0,162431.75
+SSP4_RCP60,2025,Northern,4,Barren,0.0,0.0
+SSP4_RCP60,2025,Northern,5,Cropland,2608422.0,2608466.5
+SSP4_RCP60,2025,Northern,6,Categorical urban,3100.0,3100.0
+SSP4_RCP60,2025,Northern,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP60,2025,Western,1,Water,444132.0,444181.75
+SSP4_RCP60,2025,Western,2,Forest and shrubland,805746.0,805743.5
+SSP4_RCP60,2025,Western,3,Grassland and pasture,79829.0,79834.5
+SSP4_RCP60,2025,Western,4,Barren,0.0,0.0
+SSP4_RCP60,2025,Western,5,Cropland,4189076.0,4189014.5
+SSP4_RCP60,2025,Western,6,Categorical urban,2405.0,2404.5
+SSP4_RCP60,2025,Western,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP60,2030,Central,1,Water,2305330.0,2305274.5
+SSP4_RCP60,2030,Central,2,Forest and shrubland,663245.0,663231.25
+SSP4_RCP60,2030,Central,3,Grassland and pasture,17622.0,17627.0
+SSP4_RCP60,2030,Central,4,Barren,0.0,0.0
+SSP4_RCP60,2030,Central,5,Cropland,3225899.0,3225893.5
+SSP4_RCP60,2030,Central,6,Categorical urban,53429.0,53425.0
+SSP4_RCP60,2030,Central,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP60,2030,Eastern,1,Water,843088.0,842915.5
+SSP4_RCP60,2030,Eastern,2,Forest and shrubland,519826.0,519845.25
+SSP4_RCP60,2030,Eastern,3,Grassland and pasture,14719.0,14731.0
+SSP4_RCP60,2030,Eastern,4,Barren,0.0,0.0
+SSP4_RCP60,2030,Eastern,5,Cropland,2430543.0,2430542.25
+SSP4_RCP60,2030,Eastern,6,Categorical urban,5734.0,5734.25
+SSP4_RCP60,2030,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP60,2030,Northern,1,Water,170066.0,170035.75
+SSP4_RCP60,2030,Northern,2,Forest and shrubland,5608875.0,5608795.25
+SSP4_RCP60,2030,Northern,3,Grassland and pasture,131258.0,131249.25
+SSP4_RCP60,2030,Northern,4,Barren,0.0,0.0
+SSP4_RCP60,2030,Northern,5,Cropland,2639735.0,2639798.75
+SSP4_RCP60,2030,Northern,6,Categorical urban,3300.0,3300.0
+SSP4_RCP60,2030,Northern,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP60,2030,Western,1,Water,444132.0,444181.75
+SSP4_RCP60,2030,Western,2,Forest and shrubland,774178.0,774174.25
+SSP4_RCP60,2030,Western,3,Grassland and pasture,23800.0,23800.0
+SSP4_RCP60,2030,Western,4,Barren,0.0,0.0
+SSP4_RCP60,2030,Western,5,Cropland,4276373.0,4276318.25
+SSP4_RCP60,2030,Western,6,Categorical urban,2705.0,2704.5
+SSP4_RCP60,2030,Western,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP60,2035,Central,1,Water,2305330.0,2305274.5
+SSP4_RCP60,2035,Central,2,Forest and shrubland,601906.0,601887.0
+SSP4_RCP60,2035,Central,3,Grassland and pasture,8252.0,8252.25
+SSP4_RCP60,2035,Central,4,Barren,0.0,0.0
+SSP4_RCP60,2035,Central,5,Cropland,3293135.0,3293140.25
+SSP4_RCP60,2035,Central,6,Categorical urban,56902.0,56897.25
+SSP4_RCP60,2035,Central,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP60,2035,Eastern,1,Water,843088.0,842915.5
+SSP4_RCP60,2035,Eastern,2,Forest and shrubland,498851.0,498874.75
+SSP4_RCP60,2035,Eastern,3,Grassland and pasture,10054.0,10054.0
+SSP4_RCP60,2035,Eastern,4,Barren,0.0,0.0
+SSP4_RCP60,2035,Eastern,5,Cropland,2455621.0,2455625.5
+SSP4_RCP60,2035,Eastern,6,Categorical urban,6296.0,6298.5
+SSP4_RCP60,2035,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP60,2035,Northern,1,Water,170066.0,170035.75
+SSP4_RCP60,2035,Northern,2,Forest and shrubland,5604622.0,5604534.0
+SSP4_RCP60,2035,Northern,3,Grassland and pasture,119973.0,119974.75
+SSP4_RCP60,2035,Northern,4,Barren,0.0,0.0
+SSP4_RCP60,2035,Northern,5,Cropland,2655173.0,2655234.5
+SSP4_RCP60,2035,Northern,6,Categorical urban,3400.0,3400.0
+SSP4_RCP60,2035,Northern,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP60,2035,Western,1,Water,444132.0,444181.75
+SSP4_RCP60,2035,Western,2,Forest and shrubland,732653.0,732670.75
+SSP4_RCP60,2035,Western,3,Grassland and pasture,5000.0,5000.0
+SSP4_RCP60,2035,Western,4,Barren,0.0,0.0
+SSP4_RCP60,2035,Western,5,Cropland,4336498.0,4336421.75
+SSP4_RCP60,2035,Western,6,Categorical urban,2905.0,2904.5
+SSP4_RCP60,2035,Western,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP60,2040,Central,1,Water,2305330.0,2305274.5
+SSP4_RCP60,2040,Central,2,Forest and shrubland,540329.0,540313.5
+SSP4_RCP60,2040,Central,3,Grassland and pasture,4920.0,4919.75
+SSP4_RCP60,2040,Central,4,Barren,0.0,0.0
+SSP4_RCP60,2040,Central,5,Cropland,3354844.0,3354846.25
+SSP4_RCP60,2040,Central,6,Categorical urban,60102.0,60097.25
+SSP4_RCP60,2040,Central,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP60,2040,Eastern,1,Water,843088.0,842915.5
+SSP4_RCP60,2040,Eastern,2,Forest and shrubland,474082.0,474108.25
+SSP4_RCP60,2040,Eastern,3,Grassland and pasture,9154.0,9154.0
+SSP4_RCP60,2040,Eastern,4,Barren,0.0,0.0
+SSP4_RCP60,2040,Eastern,5,Cropland,2481146.0,2481148.0
+SSP4_RCP60,2040,Eastern,6,Categorical urban,6440.0,6442.5
+SSP4_RCP60,2040,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP60,2040,Northern,1,Water,170066.0,170035.75
+SSP4_RCP60,2040,Northern,2,Forest and shrubland,5583943.0,5583855.75
+SSP4_RCP60,2040,Northern,3,Grassland and pasture,104132.0,104131.25
+SSP4_RCP60,2040,Northern,4,Barren,0.0,0.0
+SSP4_RCP60,2040,Northern,5,Cropland,2691493.0,2691556.25
+SSP4_RCP60,2040,Northern,6,Categorical urban,3600.0,3600.0
+SSP4_RCP60,2040,Northern,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP60,2040,Western,1,Water,444132.0,444181.75
+SSP4_RCP60,2040,Western,2,Forest and shrubland,680750.0,680759.25
+SSP4_RCP60,2040,Western,3,Grassland and pasture,1400.0,1400.0
+SSP4_RCP60,2040,Western,4,Barren,0.0,0.0
+SSP4_RCP60,2040,Western,5,Cropland,4391801.0,4391733.25
+SSP4_RCP60,2040,Western,6,Categorical urban,3105.0,3104.5
+SSP4_RCP60,2040,Western,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP60,2045,Central,1,Water,2305330.0,2305274.5
+SSP4_RCP60,2045,Central,2,Forest and shrubland,444993.0,444973.5
+SSP4_RCP60,2045,Central,3,Grassland and pasture,3720.0,3719.75
+SSP4_RCP60,2045,Central,4,Barren,0.0,0.0
+SSP4_RCP60,2045,Central,5,Cropland,3449077.0,3449083.75
+SSP4_RCP60,2045,Central,6,Categorical urban,62405.0,62399.75
+SSP4_RCP60,2045,Central,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP60,2045,Eastern,1,Water,843088.0,842915.5
+SSP4_RCP60,2045,Eastern,2,Forest and shrubland,429597.0,429616.75
+SSP4_RCP60,2045,Eastern,3,Grassland and pasture,7544.0,7549.0
+SSP4_RCP60,2045,Eastern,4,Barren,0.0,0.0
+SSP4_RCP60,2045,Eastern,5,Cropland,2527043.0,2527046.25
+SSP4_RCP60,2045,Eastern,6,Categorical urban,6638.0,6640.75
+SSP4_RCP60,2045,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP60,2045,Northern,1,Water,170066.0,170035.75
+SSP4_RCP60,2045,Northern,2,Forest and shrubland,5503996.0,5503912.0
+SSP4_RCP60,2045,Northern,3,Grassland and pasture,76217.0,76212.25
+SSP4_RCP60,2045,Northern,4,Barren,0.0,0.0
+SSP4_RCP60,2045,Northern,5,Cropland,2799155.0,2799219.0
+SSP4_RCP60,2045,Northern,6,Categorical urban,3800.0,3800.0
+SSP4_RCP60,2045,Northern,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP60,2045,Western,1,Water,444132.0,444181.75
+SSP4_RCP60,2045,Western,2,Forest and shrubland,583899.0,583918.5
+SSP4_RCP60,2045,Western,3,Grassland and pasture,300.0,300.0
+SSP4_RCP60,2045,Western,4,Barren,0.0,0.0
+SSP4_RCP60,2045,Western,5,Cropland,4489652.0,4489574.0
+SSP4_RCP60,2045,Western,6,Categorical urban,3205.0,3204.5
+SSP4_RCP60,2045,Western,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP60,2050,Central,1,Water,2305330.0,2305274.5
+SSP4_RCP60,2050,Central,2,Forest and shrubland,360677.0,360661.25
+SSP4_RCP60,2050,Central,3,Grassland and pasture,3920.0,3919.75
+SSP4_RCP60,2050,Central,4,Barren,0.0,0.0
+SSP4_RCP60,2050,Central,5,Cropland,3530093.0,3530096.0
+SSP4_RCP60,2050,Central,6,Categorical urban,65505.0,65499.75
+SSP4_RCP60,2050,Central,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP60,2050,Eastern,1,Water,843088.0,842915.5
+SSP4_RCP60,2050,Eastern,2,Forest and shrubland,393964.0,393986.25
+SSP4_RCP60,2050,Eastern,3,Grassland and pasture,6334.0,6333.5
+SSP4_RCP60,2050,Eastern,4,Barren,0.0,0.0
+SSP4_RCP60,2050,Eastern,5,Cropland,2563107.0,2563112.5
+SSP4_RCP60,2050,Eastern,6,Categorical urban,7417.0,7420.5
+SSP4_RCP60,2050,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP60,2050,Northern,1,Water,170066.0,170035.75
+SSP4_RCP60,2050,Northern,2,Forest and shrubland,5421312.0,5421226.0
+SSP4_RCP60,2050,Northern,3,Grassland and pasture,52676.0,52676.5
+SSP4_RCP60,2050,Northern,4,Barren,0.0,0.0
+SSP4_RCP60,2050,Northern,5,Cropland,2904680.0,2904740.75
+SSP4_RCP60,2050,Northern,6,Categorical urban,4500.0,4500.0
+SSP4_RCP60,2050,Northern,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP60,2050,Western,1,Water,444132.0,444181.75
+SSP4_RCP60,2050,Western,2,Forest and shrubland,508223.0,508240.0
+SSP4_RCP60,2050,Western,3,Grassland and pasture,0.0,0.0
+SSP4_RCP60,2050,Western,4,Barren,0.0,0.0
+SSP4_RCP60,2050,Western,5,Cropland,4565328.0,4565252.5
+SSP4_RCP60,2050,Western,6,Categorical urban,3505.0,3504.5
+SSP4_RCP60,2050,Western,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP60,2055,Central,1,Water,2305330.0,2305274.5
+SSP4_RCP60,2055,Central,2,Forest and shrubland,309220.0,309212.5
+SSP4_RCP60,2055,Central,3,Grassland and pasture,3420.0,3419.75
+SSP4_RCP60,2055,Central,4,Barren,0.0,0.0
+SSP4_RCP60,2055,Central,5,Cropland,3578750.0,3578744.75
+SSP4_RCP60,2055,Central,6,Categorical urban,68805.0,68799.75
+SSP4_RCP60,2055,Central,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP60,2055,Eastern,1,Water,843088.0,842915.5
+SSP4_RCP60,2055,Eastern,2,Forest and shrubland,376672.0,376682.0
+SSP4_RCP60,2055,Eastern,3,Grassland and pasture,3330.0,3325.0
+SSP4_RCP60,2055,Eastern,4,Barren,0.0,0.0
+SSP4_RCP60,2055,Eastern,5,Cropland,2582203.0,2582225.25
+SSP4_RCP60,2055,Eastern,6,Categorical urban,8617.0,8620.5
+SSP4_RCP60,2055,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP60,2055,Northern,1,Water,170066.0,170035.75
+SSP4_RCP60,2055,Northern,2,Forest and shrubland,5371100.0,5371030.0
+SSP4_RCP60,2055,Northern,3,Grassland and pasture,38382.0,38383.25
+SSP4_RCP60,2055,Northern,4,Barren,0.0,0.0
+SSP4_RCP60,2055,Northern,5,Cropland,2968781.0,2968824.75
+SSP4_RCP60,2055,Northern,6,Categorical urban,4905.0,4905.25
+SSP4_RCP60,2055,Northern,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP60,2055,Western,1,Water,444132.0,444181.75
+SSP4_RCP60,2055,Western,2,Forest and shrubland,481862.0,481877.5
+SSP4_RCP60,2055,Western,3,Grassland and pasture,0.0,0.0
+SSP4_RCP60,2055,Western,4,Barren,0.0,0.0
+SSP4_RCP60,2055,Western,5,Cropland,4591589.0,4591515.0
+SSP4_RCP60,2055,Western,6,Categorical urban,3605.0,3604.5
+SSP4_RCP60,2055,Western,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP60,2060,Central,1,Water,2305330.0,2305274.5
+SSP4_RCP60,2060,Central,2,Forest and shrubland,260095.0,260093.5
+SSP4_RCP60,2060,Central,3,Grassland and pasture,3520.0,3519.75
+SSP4_RCP60,2060,Central,4,Barren,0.0,0.0
+SSP4_RCP60,2060,Central,5,Cropland,3624863.0,3624851.5
+SSP4_RCP60,2060,Central,6,Categorical urban,71717.0,71712.0
+SSP4_RCP60,2060,Central,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP60,2060,Eastern,1,Water,843088.0,842915.5
+SSP4_RCP60,2060,Eastern,2,Forest and shrubland,364277.0,364280.75
+SSP4_RCP60,2060,Eastern,3,Grassland and pasture,2060.0,2060.0
+SSP4_RCP60,2060,Eastern,4,Barren,0.0,0.0
+SSP4_RCP60,2060,Eastern,5,Cropland,2595380.0,2595403.75
+SSP4_RCP60,2060,Eastern,6,Categorical urban,9105.0,9108.25
+SSP4_RCP60,2060,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP60,2060,Northern,1,Water,170066.0,170035.75
+SSP4_RCP60,2060,Northern,2,Forest and shrubland,5313046.0,5312987.75
+SSP4_RCP60,2060,Northern,3,Grassland and pasture,24447.0,24442.0
+SSP4_RCP60,2060,Northern,4,Barren,0.0,0.0
+SSP4_RCP60,2060,Northern,5,Cropland,3040270.0,3040308.25
+SSP4_RCP60,2060,Northern,6,Categorical urban,5405.0,5405.25
+SSP4_RCP60,2060,Northern,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP60,2060,Western,1,Water,444132.0,444181.75
+SSP4_RCP60,2060,Western,2,Forest and shrubland,445216.0,445223.25
+SSP4_RCP60,2060,Western,3,Grassland and pasture,0.0,0.0
+SSP4_RCP60,2060,Western,4,Barren,0.0,0.0
+SSP4_RCP60,2060,Western,5,Cropland,4627835.0,4627769.25
+SSP4_RCP60,2060,Western,6,Categorical urban,4005.0,4004.5
+SSP4_RCP60,2060,Western,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP60,2065,Central,1,Water,2305330.0,2305274.5
+SSP4_RCP60,2065,Central,2,Forest and shrubland,217428.0,217429.75
+SSP4_RCP60,2065,Central,3,Grassland and pasture,3420.0,3419.75
+SSP4_RCP60,2065,Central,4,Barren,0.0,0.0
+SSP4_RCP60,2065,Central,5,Cropland,3664930.0,3664915.25
+SSP4_RCP60,2065,Central,6,Categorical urban,74417.0,74412.0
+SSP4_RCP60,2065,Central,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP60,2065,Eastern,1,Water,843088.0,842915.5
+SSP4_RCP60,2065,Eastern,2,Forest and shrubland,345432.0,345434.5
+SSP4_RCP60,2065,Eastern,3,Grassland and pasture,1840.0,1830.5
+SSP4_RCP60,2065,Eastern,4,Barren,0.0,0.0
+SSP4_RCP60,2065,Eastern,5,Cropland,2613645.0,2613679.5
+SSP4_RCP60,2065,Eastern,6,Categorical urban,9905.0,9908.25
+SSP4_RCP60,2065,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP60,2065,Northern,1,Water,170066.0,170035.75
+SSP4_RCP60,2065,Northern,2,Forest and shrubland,5237879.0,5237818.5
+SSP4_RCP60,2065,Northern,3,Grassland and pasture,18274.0,18277.75
+SSP4_RCP60,2065,Northern,4,Barren,0.0,0.0
+SSP4_RCP60,2065,Northern,5,Cropland,3121110.0,3121141.75
+SSP4_RCP60,2065,Northern,6,Categorical urban,5905.0,5905.25
+SSP4_RCP60,2065,Northern,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP60,2065,Western,1,Water,444132.0,444181.75
+SSP4_RCP60,2065,Western,2,Forest and shrubland,408329.0,408341.5
+SSP4_RCP60,2065,Western,3,Grassland and pasture,0.0,0.0
+SSP4_RCP60,2065,Western,4,Barren,0.0,0.0
+SSP4_RCP60,2065,Western,5,Cropland,4664322.0,4664251.0
+SSP4_RCP60,2065,Western,6,Categorical urban,4405.0,4404.5
+SSP4_RCP60,2065,Western,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP60,2070,Central,1,Water,2305330.0,2305274.5
+SSP4_RCP60,2070,Central,2,Forest and shrubland,158498.0,158501.0
+SSP4_RCP60,2070,Central,3,Grassland and pasture,3320.0,3319.75
+SSP4_RCP60,2070,Central,4,Barren,0.0,0.0
+SSP4_RCP60,2070,Central,5,Cropland,3720460.0,3720444.0
+SSP4_RCP60,2070,Central,6,Categorical urban,77917.0,77912.0
+SSP4_RCP60,2070,Central,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP60,2070,Eastern,1,Water,843088.0,842915.5
+SSP4_RCP60,2070,Eastern,2,Forest and shrubland,316307.0,316294.0
+SSP4_RCP60,2070,Eastern,3,Grassland and pasture,1730.0,1733.25
+SSP4_RCP60,2070,Eastern,4,Barren,0.0,0.0
+SSP4_RCP60,2070,Eastern,5,Cropland,2641780.0,2641817.25
+SSP4_RCP60,2070,Eastern,6,Categorical urban,11005.0,11008.25
+SSP4_RCP60,2070,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP60,2070,Northern,1,Water,170066.0,170035.75
+SSP4_RCP60,2070,Northern,2,Forest and shrubland,5089152.0,5089099.0
+SSP4_RCP60,2070,Northern,3,Grassland and pasture,12990.0,12985.25
+SSP4_RCP60,2070,Northern,4,Barren,0.0,0.0
+SSP4_RCP60,2070,Northern,5,Cropland,3274621.0,3274653.75
+SSP4_RCP60,2070,Northern,6,Categorical urban,6405.0,6405.25
+SSP4_RCP60,2070,Northern,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP60,2070,Western,1,Water,444132.0,444181.75
+SSP4_RCP60,2070,Western,2,Forest and shrubland,340857.0,340864.0
+SSP4_RCP60,2070,Western,3,Grassland and pasture,0.0,0.0
+SSP4_RCP60,2070,Western,4,Barren,0.0,0.0
+SSP4_RCP60,2070,Western,5,Cropland,4731594.0,4731528.5
+SSP4_RCP60,2070,Western,6,Categorical urban,4605.0,4604.5
+SSP4_RCP60,2070,Western,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP60,2075,Central,1,Water,2305330.0,2305274.5
+SSP4_RCP60,2075,Central,2,Forest and shrubland,112020.0,112017.75
+SSP4_RCP60,2075,Central,3,Grassland and pasture,3320.0,3319.75
+SSP4_RCP60,2075,Central,4,Barren,0.0,0.0
+SSP4_RCP60,2075,Central,5,Cropland,3763938.0,3763927.25
+SSP4_RCP60,2075,Central,6,Categorical urban,80917.0,80912.0
+SSP4_RCP60,2075,Central,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP60,2075,Eastern,1,Water,843088.0,842915.5
+SSP4_RCP60,2075,Eastern,2,Forest and shrubland,291707.0,291701.0
+SSP4_RCP60,2075,Eastern,3,Grassland and pasture,1630.0,1630.0
+SSP4_RCP60,2075,Eastern,4,Barren,0.0,0.0
+SSP4_RCP60,2075,Eastern,5,Cropland,2665582.0,2665615.5
+SSP4_RCP60,2075,Eastern,6,Categorical urban,11903.0,11906.25
+SSP4_RCP60,2075,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP60,2075,Northern,1,Water,170066.0,170035.75
+SSP4_RCP60,2075,Northern,2,Forest and shrubland,4925374.0,4925318.25
+SSP4_RCP60,2075,Northern,3,Grassland and pasture,12989.0,12980.75
+SSP4_RCP60,2075,Northern,4,Barren,0.0,0.0
+SSP4_RCP60,2075,Northern,5,Cropland,3438000.0,3438039.0
+SSP4_RCP60,2075,Northern,6,Categorical urban,6805.0,6805.25
+SSP4_RCP60,2075,Northern,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP60,2075,Western,1,Water,444132.0,444181.75
+SSP4_RCP60,2075,Western,2,Forest and shrubland,296412.0,296421.75
+SSP4_RCP60,2075,Western,3,Grassland and pasture,0.0,0.0
+SSP4_RCP60,2075,Western,4,Barren,0.0,0.0
+SSP4_RCP60,2075,Western,5,Cropland,4775939.0,4775870.75
+SSP4_RCP60,2075,Western,6,Categorical urban,4705.0,4704.5
+SSP4_RCP60,2075,Western,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP60,2080,Central,1,Water,2305330.0,2305274.5
+SSP4_RCP60,2080,Central,2,Forest and shrubland,83095.0,83099.25
+SSP4_RCP60,2080,Central,3,Grassland and pasture,3120.0,3119.75
+SSP4_RCP60,2080,Central,4,Barren,0.0,0.0
+SSP4_RCP60,2080,Central,5,Cropland,3790263.0,3790245.75
+SSP4_RCP60,2080,Central,6,Categorical urban,83717.0,83712.0
+SSP4_RCP60,2080,Central,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP60,2080,Eastern,1,Water,843088.0,842915.5
+SSP4_RCP60,2080,Eastern,2,Forest and shrubland,270738.0,270729.0
+SSP4_RCP60,2080,Eastern,3,Grassland and pasture,500.0,500.0
+SSP4_RCP60,2080,Eastern,4,Barren,0.0,0.0
+SSP4_RCP60,2080,Eastern,5,Cropland,2686581.0,2686617.5
+SSP4_RCP60,2080,Eastern,6,Categorical urban,13003.0,13006.25
+SSP4_RCP60,2080,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP60,2080,Northern,1,Water,170066.0,170035.75
+SSP4_RCP60,2080,Northern,2,Forest and shrubland,4778174.0,4778120.5
+SSP4_RCP60,2080,Northern,3,Grassland and pasture,8183.0,8176.5
+SSP4_RCP60,2080,Northern,4,Barren,0.0,0.0
+SSP4_RCP60,2080,Northern,5,Cropland,3589206.0,3589241.0
+SSP4_RCP60,2080,Northern,6,Categorical urban,7605.0,7605.25
+SSP4_RCP60,2080,Northern,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP60,2080,Western,1,Water,444132.0,444181.75
+SSP4_RCP60,2080,Western,2,Forest and shrubland,264313.0,264324.25
+SSP4_RCP60,2080,Western,3,Grassland and pasture,0.0,0.0
+SSP4_RCP60,2080,Western,4,Barren,0.0,0.0
+SSP4_RCP60,2080,Western,5,Cropland,4807838.0,4807768.25
+SSP4_RCP60,2080,Western,6,Categorical urban,4905.0,4904.5
+SSP4_RCP60,2080,Western,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP60,2085,Central,1,Water,2305330.0,2305274.5
+SSP4_RCP60,2085,Central,2,Forest and shrubland,68715.0,68714.25
+SSP4_RCP60,2085,Central,3,Grassland and pasture,2320.0,2319.75
+SSP4_RCP60,2085,Central,4,Barren,0.0,0.0
+SSP4_RCP60,2085,Central,5,Cropland,3801943.0,3801930.75
+SSP4_RCP60,2085,Central,6,Categorical urban,87217.0,87212.0
+SSP4_RCP60,2085,Central,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP60,2085,Eastern,1,Water,843088.0,842915.5
+SSP4_RCP60,2085,Eastern,2,Forest and shrubland,255223.0,255221.0
+SSP4_RCP60,2085,Eastern,3,Grassland and pasture,400.0,400.0
+SSP4_RCP60,2085,Eastern,4,Barren,0.0,0.0
+SSP4_RCP60,2085,Eastern,5,Cropland,2701296.0,2701325.5
+SSP4_RCP60,2085,Eastern,6,Categorical urban,13903.0,13906.25
+SSP4_RCP60,2085,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP60,2085,Northern,1,Water,170066.0,170035.75
+SSP4_RCP60,2085,Northern,2,Forest and shrubland,4625570.0,4625506.25
+SSP4_RCP60,2085,Northern,3,Grassland and pasture,6579.0,6576.75
+SSP4_RCP60,2085,Northern,4,Barren,0.0,0.0
+SSP4_RCP60,2085,Northern,5,Cropland,3742814.0,3742855.0
+SSP4_RCP60,2085,Northern,6,Categorical urban,8205.0,8205.25
+SSP4_RCP60,2085,Northern,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP60,2085,Western,1,Water,444132.0,444181.75
+SSP4_RCP60,2085,Western,2,Forest and shrubland,235857.0,235867.0
+SSP4_RCP60,2085,Western,3,Grassland and pasture,0.0,0.0
+SSP4_RCP60,2085,Western,4,Barren,0.0,0.0
+SSP4_RCP60,2085,Western,5,Cropland,4836094.0,4836025.5
+SSP4_RCP60,2085,Western,6,Categorical urban,5105.0,5104.5
+SSP4_RCP60,2085,Western,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP60,2090,Central,1,Water,2305330.0,2305274.5
+SSP4_RCP60,2090,Central,2,Forest and shrubland,62185.0,62184.25
+SSP4_RCP60,2090,Central,3,Grassland and pasture,1720.0,1719.75
+SSP4_RCP60,2090,Central,4,Barren,0.0,0.0
+SSP4_RCP60,2090,Central,5,Cropland,3805673.0,3805660.75
+SSP4_RCP60,2090,Central,6,Categorical urban,90617.0,90612.0
+SSP4_RCP60,2090,Central,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP60,2090,Eastern,1,Water,843088.0,842915.5
+SSP4_RCP60,2090,Eastern,2,Forest and shrubland,237613.0,237606.25
+SSP4_RCP60,2090,Eastern,3,Grassland and pasture,400.0,400.0
+SSP4_RCP60,2090,Eastern,4,Barren,0.0,0.0
+SSP4_RCP60,2090,Eastern,5,Cropland,2717706.0,2717740.25
+SSP4_RCP60,2090,Eastern,6,Categorical urban,15103.0,15106.25
+SSP4_RCP60,2090,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP60,2090,Northern,1,Water,170066.0,170035.75
+SSP4_RCP60,2090,Northern,2,Forest and shrubland,4486155.0,4486095.5
+SSP4_RCP60,2090,Northern,3,Grassland and pasture,4494.0,4490.0
+SSP4_RCP60,2090,Northern,4,Barren,0.0,0.0
+SSP4_RCP60,2090,Northern,5,Cropland,3884114.0,3884152.5
+SSP4_RCP60,2090,Northern,6,Categorical urban,8405.0,8405.25
+SSP4_RCP60,2090,Northern,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP60,2090,Western,1,Water,444132.0,444181.75
+SSP4_RCP60,2090,Western,2,Forest and shrubland,213540.0,213549.75
+SSP4_RCP60,2090,Western,3,Grassland and pasture,0.0,0.0
+SSP4_RCP60,2090,Western,4,Barren,0.0,0.0
+SSP4_RCP60,2090,Western,5,Cropland,4858211.0,4858142.75
+SSP4_RCP60,2090,Western,6,Categorical urban,5305.0,5304.5
+SSP4_RCP60,2090,Western,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP60,2095,Central,1,Water,2305330.0,2305274.5
+SSP4_RCP60,2095,Central,2,Forest and shrubland,56785.0,56784.25
+SSP4_RCP60,2095,Central,3,Grassland and pasture,1120.0,1119.75
+SSP4_RCP60,2095,Central,4,Barren,0.0,0.0
+SSP4_RCP60,2095,Central,5,Cropland,3808673.0,3808660.75
+SSP4_RCP60,2095,Central,6,Categorical urban,93617.0,93612.0
+SSP4_RCP60,2095,Central,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP60,2095,Eastern,1,Water,843088.0,842915.5
+SSP4_RCP60,2095,Eastern,2,Forest and shrubland,222831.0,222828.0
+SSP4_RCP60,2095,Eastern,3,Grassland and pasture,300.0,300.0
+SSP4_RCP60,2095,Eastern,4,Barren,0.0,0.0
+SSP4_RCP60,2095,Eastern,5,Cropland,2731888.0,2731918.5
+SSP4_RCP60,2095,Eastern,6,Categorical urban,15803.0,15806.25
+SSP4_RCP60,2095,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP60,2095,Northern,1,Water,170066.0,170035.75
+SSP4_RCP60,2095,Northern,2,Forest and shrubland,4375095.0,4375034.5
+SSP4_RCP60,2095,Northern,3,Grassland and pasture,3691.0,3690.75
+SSP4_RCP60,2095,Northern,4,Barren,0.0,0.0
+SSP4_RCP60,2095,Northern,5,Cropland,3995477.0,3995512.75
+SSP4_RCP60,2095,Northern,6,Categorical urban,8905.0,8905.25
+SSP4_RCP60,2095,Northern,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP60,2095,Western,1,Water,444132.0,444181.75
+SSP4_RCP60,2095,Western,2,Forest and shrubland,197283.0,197293.0
+SSP4_RCP60,2095,Western,3,Grassland and pasture,0.0,0.0
+SSP4_RCP60,2095,Western,4,Barren,0.0,0.0
+SSP4_RCP60,2095,Western,5,Cropland,4873468.0,4873399.5
+SSP4_RCP60,2095,Western,6,Categorical urban,6305.0,6304.5
+SSP4_RCP60,2095,Western,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP60,2100,Central,1,Water,2305330.0,2305274.5
+SSP4_RCP60,2100,Central,2,Forest and shrubland,54485.0,54484.25
+SSP4_RCP60,2100,Central,3,Grassland and pasture,1120.0,1119.75
+SSP4_RCP60,2100,Central,4,Barren,0.0,0.0
+SSP4_RCP60,2100,Central,5,Cropland,3808073.0,3808060.75
+SSP4_RCP60,2100,Central,6,Categorical urban,96517.0,96512.0
+SSP4_RCP60,2100,Central,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP60,2100,Eastern,1,Water,843088.0,842915.5
+SSP4_RCP60,2100,Eastern,2,Forest and shrubland,209168.0,209160.5
+SSP4_RCP60,2100,Eastern,3,Grassland and pasture,300.0,300.0
+SSP4_RCP60,2100,Eastern,4,Barren,0.0,0.0
+SSP4_RCP60,2100,Eastern,5,Cropland,2744951.0,2744986.0
+SSP4_RCP60,2100,Eastern,6,Categorical urban,16403.0,16406.25
+SSP4_RCP60,2100,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP60,2100,Northern,1,Water,170066.0,170035.75
+SSP4_RCP60,2100,Northern,2,Forest and shrubland,4270651.0,4270595.75
+SSP4_RCP60,2100,Northern,3,Grassland and pasture,3299.0,3297.25
+SSP4_RCP60,2100,Northern,4,Barren,0.0,0.0
+SSP4_RCP60,2100,Northern,5,Cropland,4099613.0,4099645.0
+SSP4_RCP60,2100,Northern,6,Categorical urban,9605.0,9605.25
+SSP4_RCP60,2100,Northern,7,Permanent snow and ice,0.0,0.0
+SSP4_RCP60,2100,Western,1,Water,444132.0,444181.75
+SSP4_RCP60,2100,Western,2,Forest and shrubland,183122.0,183133.0
+SSP4_RCP60,2100,Western,3,Grassland and pasture,0.0,0.0
+SSP4_RCP60,2100,Western,4,Barren,0.0,0.0
+SSP4_RCP60,2100,Western,5,Cropland,4887329.0,4887259.5
+SSP4_RCP60,2100,Western,6,Categorical urban,6605.0,6604.5
+SSP4_RCP60,2100,Western,7,Permanent snow and ice,0.0,0.0
+SSP5_RCP85,2020,Central,1,Water,2305330.0,2305274.5
+SSP5_RCP85,2020,Central,2,Forest and shrubland,850831.0,850816.0
+SSP5_RCP85,2020,Central,3,Grassland and pasture,136449.0,136451.0
+SSP5_RCP85,2020,Central,4,Barren,0.0,0.0
+SSP5_RCP85,2020,Central,5,Cropland,2927313.0,2927312.5
+SSP5_RCP85,2020,Central,6,Categorical urban,45602.0,45597.25
+SSP5_RCP85,2020,Central,7,Permanent snow and ice,0.0,0.0
+SSP5_RCP85,2020,Eastern,1,Water,843088.0,842915.5
+SSP5_RCP85,2020,Eastern,2,Forest and shrubland,604527.0,604546.0
+SSP5_RCP85,2020,Eastern,3,Grassland and pasture,110796.0,110795.5
+SSP5_RCP85,2020,Eastern,4,Barren,0.0,0.0
+SSP5_RCP85,2020,Eastern,5,Cropland,2250920.0,2250931.0
+SSP5_RCP85,2020,Eastern,6,Categorical urban,4579.0,4580.25
+SSP5_RCP85,2020,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP5_RCP85,2020,Northern,1,Water,170066.0,170035.75
+SSP5_RCP85,2020,Northern,2,Forest and shrubland,5610068.0,5610012.0
+SSP5_RCP85,2020,Northern,3,Grassland and pasture,228108.0,228120.25
+SSP5_RCP85,2020,Northern,4,Barren,0.0,0.0
+SSP5_RCP85,2020,Northern,5,Cropland,2542192.0,2542211.0
+SSP5_RCP85,2020,Northern,6,Categorical urban,2800.0,2800.0
+SSP5_RCP85,2020,Northern,7,Permanent snow and ice,0.0,0.0
+SSP5_RCP85,2020,Western,1,Water,444132.0,444181.75
+SSP5_RCP85,2020,Western,2,Forest and shrubland,947977.0,947965.5
+SSP5_RCP85,2020,Western,3,Grassland and pasture,270069.0,270067.75
+SSP5_RCP85,2020,Western,4,Barren,0.0,0.0
+SSP5_RCP85,2020,Western,5,Cropland,3856810.0,3856764.0
+SSP5_RCP85,2020,Western,6,Categorical urban,2200.0,2199.75
+SSP5_RCP85,2020,Western,7,Permanent snow and ice,0.0,0.0
+SSP5_RCP85,2025,Central,1,Water,2305330.0,2305274.5
+SSP5_RCP85,2025,Central,2,Forest and shrubland,766540.0,766527.75
+SSP5_RCP85,2025,Central,3,Grassland and pasture,120792.0,120791.0
+SSP5_RCP85,2025,Central,4,Barren,0.0,0.0
+SSP5_RCP85,2025,Central,5,Cropland,3024561.0,3024560.75
+SSP5_RCP85,2025,Central,6,Categorical urban,48302.0,48297.25
+SSP5_RCP85,2025,Central,7,Permanent snow and ice,0.0,0.0
+SSP5_RCP85,2025,Eastern,1,Water,843088.0,842915.5
+SSP5_RCP85,2025,Eastern,2,Forest and shrubland,562779.0,562803.5
+SSP5_RCP85,2025,Eastern,3,Grassland and pasture,104231.0,104231.25
+SSP5_RCP85,2025,Eastern,4,Barren,0.0,0.0
+SSP5_RCP85,2025,Eastern,5,Cropland,2298933.0,2298937.75
+SSP5_RCP85,2025,Eastern,6,Categorical urban,4879.0,4880.25
+SSP5_RCP85,2025,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP5_RCP85,2025,Northern,1,Water,170066.0,170035.75
+SSP5_RCP85,2025,Northern,2,Forest and shrubland,5576145.0,5576073.0
+SSP5_RCP85,2025,Northern,3,Grassland and pasture,216297.0,216306.0
+SSP5_RCP85,2025,Northern,4,Barren,0.0,0.0
+SSP5_RCP85,2025,Northern,5,Cropland,2587726.0,2587764.25
+SSP5_RCP85,2025,Northern,6,Categorical urban,3000.0,3000.0
+SSP5_RCP85,2025,Northern,7,Permanent snow and ice,0.0,0.0
+SSP5_RCP85,2025,Western,1,Water,444132.0,444181.75
+SSP5_RCP85,2025,Western,2,Forest and shrubland,860103.0,860080.0
+SSP5_RCP85,2025,Western,3,Grassland and pasture,259491.0,259489.0
+SSP5_RCP85,2025,Western,4,Barren,0.0,0.0
+SSP5_RCP85,2025,Western,5,Cropland,3954962.0,3954928.25
+SSP5_RCP85,2025,Western,6,Categorical urban,2500.0,2499.75
+SSP5_RCP85,2025,Western,7,Permanent snow and ice,0.0,0.0
+SSP5_RCP85,2030,Central,1,Water,2305330.0,2305274.5
+SSP5_RCP85,2030,Central,2,Forest and shrubland,685638.0,685626.5
+SSP5_RCP85,2030,Central,3,Grassland and pasture,110837.0,110835.75
+SSP5_RCP85,2030,Central,4,Barren,0.0,0.0
+SSP5_RCP85,2030,Central,5,Cropland,3113518.0,3113517.25
+SSP5_RCP85,2030,Central,6,Categorical urban,50202.0,50197.25
+SSP5_RCP85,2030,Central,7,Permanent snow and ice,0.0,0.0
+SSP5_RCP85,2030,Eastern,1,Water,843088.0,842915.5
+SSP5_RCP85,2030,Eastern,2,Forest and shrubland,526646.0,526673.0
+SSP5_RCP85,2030,Eastern,3,Grassland and pasture,100471.0,100464.5
+SSP5_RCP85,2030,Eastern,4,Barren,0.0,0.0
+SSP5_RCP85,2030,Eastern,5,Cropland,2338726.0,2338735.0
+SSP5_RCP85,2030,Eastern,6,Categorical urban,4979.0,4980.25
+SSP5_RCP85,2030,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP5_RCP85,2030,Northern,1,Water,170066.0,170035.75
+SSP5_RCP85,2030,Northern,2,Forest and shrubland,5525844.0,5525755.0
+SSP5_RCP85,2030,Northern,3,Grassland and pasture,210859.0,210875.75
+SSP5_RCP85,2030,Northern,4,Barren,0.0,0.0
+SSP5_RCP85,2030,Northern,5,Cropland,2643365.0,2643412.5
+SSP5_RCP85,2030,Northern,6,Categorical urban,3100.0,3100.0
+SSP5_RCP85,2030,Northern,7,Permanent snow and ice,0.0,0.0
+SSP5_RCP85,2030,Western,1,Water,444132.0,444181.75
+SSP5_RCP85,2030,Western,2,Forest and shrubland,776568.0,776540.25
+SSP5_RCP85,2030,Western,3,Grassland and pasture,251687.0,251683.25
+SSP5_RCP85,2030,Western,4,Barren,0.0,0.0
+SSP5_RCP85,2030,Western,5,Cropland,4046301.0,4046273.75
+SSP5_RCP85,2030,Western,6,Categorical urban,2500.0,2499.75
+SSP5_RCP85,2030,Western,7,Permanent snow and ice,0.0,0.0
+SSP5_RCP85,2035,Central,1,Water,2305330.0,2305274.5
+SSP5_RCP85,2035,Central,2,Forest and shrubland,545073.0,545054.75
+SSP5_RCP85,2035,Central,3,Grassland and pasture,80786.0,80786.75
+SSP5_RCP85,2035,Central,4,Barren,0.0,0.0
+SSP5_RCP85,2035,Central,5,Cropland,3281734.0,3281738.0
+SSP5_RCP85,2035,Central,6,Categorical urban,52602.0,52597.25
+SSP5_RCP85,2035,Central,7,Permanent snow and ice,0.0,0.0
+SSP5_RCP85,2035,Eastern,1,Water,843088.0,842915.5
+SSP5_RCP85,2035,Eastern,2,Forest and shrubland,479340.0,479364.5
+SSP5_RCP85,2035,Eastern,3,Grassland and pasture,73433.0,73431.5
+SSP5_RCP85,2035,Eastern,4,Barren,0.0,0.0
+SSP5_RCP85,2035,Eastern,5,Cropland,2412470.0,2412476.5
+SSP5_RCP85,2035,Eastern,6,Categorical urban,5579.0,5580.25
+SSP5_RCP85,2035,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP5_RCP85,2035,Northern,1,Water,170066.0,170035.75
+SSP5_RCP85,2035,Northern,2,Forest and shrubland,5433434.0,5433338.5
+SSP5_RCP85,2035,Northern,3,Grassland and pasture,161543.0,161553.0
+SSP5_RCP85,2035,Northern,4,Barren,0.0,0.0
+SSP5_RCP85,2035,Northern,5,Cropland,2785091.0,2785151.75
+SSP5_RCP85,2035,Northern,6,Categorical urban,3100.0,3100.0
+SSP5_RCP85,2035,Northern,7,Permanent snow and ice,0.0,0.0
+SSP5_RCP85,2035,Western,1,Water,444132.0,444181.75
+SSP5_RCP85,2035,Western,2,Forest and shrubland,662999.0,662988.25
+SSP5_RCP85,2035,Western,3,Grassland and pasture,199105.0,199101.5
+SSP5_RCP85,2035,Western,4,Barren,0.0,0.0
+SSP5_RCP85,2035,Western,5,Cropland,4212152.0,4212107.5
+SSP5_RCP85,2035,Western,6,Categorical urban,2800.0,2799.75
+SSP5_RCP85,2035,Western,7,Permanent snow and ice,0.0,0.0
+SSP5_RCP85,2040,Central,1,Water,2305330.0,2305274.5
+SSP5_RCP85,2040,Central,2,Forest and shrubland,427536.0,427524.25
+SSP5_RCP85,2040,Central,3,Grassland and pasture,55944.0,55939.0
+SSP5_RCP85,2040,Central,4,Barren,0.0,0.0
+SSP5_RCP85,2040,Central,5,Cropland,3421213.0,3421216.25
+SSP5_RCP85,2040,Central,6,Categorical urban,55502.0,55497.25
+SSP5_RCP85,2040,Central,7,Permanent snow and ice,0.0,0.0
+SSP5_RCP85,2040,Eastern,1,Water,843088.0,842915.5
+SSP5_RCP85,2040,Eastern,2,Forest and shrubland,429379.0,429414.25
+SSP5_RCP85,2040,Eastern,3,Grassland and pasture,49961.0,49951.5
+SSP5_RCP85,2040,Eastern,4,Barren,0.0,0.0
+SSP5_RCP85,2040,Eastern,5,Cropland,2485203.0,2485206.75
+SSP5_RCP85,2040,Eastern,6,Categorical urban,6279.0,6280.25
+SSP5_RCP85,2040,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP5_RCP85,2040,Northern,1,Water,170066.0,170035.75
+SSP5_RCP85,2040,Northern,2,Forest and shrubland,5330460.0,5330360.0
+SSP5_RCP85,2040,Northern,3,Grassland and pasture,113509.0,113523.25
+SSP5_RCP85,2040,Northern,4,Barren,0.0,0.0
+SSP5_RCP85,2040,Northern,5,Cropland,2935699.0,2935760.0
+SSP5_RCP85,2040,Northern,6,Categorical urban,3500.0,3500.0
+SSP5_RCP85,2040,Northern,7,Permanent snow and ice,0.0,0.0
+SSP5_RCP85,2040,Western,1,Water,444132.0,444181.75
+SSP5_RCP85,2040,Western,2,Forest and shrubland,554986.0,554974.25
+SSP5_RCP85,2040,Western,3,Grassland and pasture,159842.0,159841.25
+SSP5_RCP85,2040,Western,4,Barren,0.0,0.0
+SSP5_RCP85,2040,Western,5,Cropland,4359128.0,4359081.75
+SSP5_RCP85,2040,Western,6,Categorical urban,3100.0,3099.75
+SSP5_RCP85,2040,Western,7,Permanent snow and ice,0.0,0.0
+SSP5_RCP85,2045,Central,1,Water,2305330.0,2305274.5
+SSP5_RCP85,2045,Central,2,Forest and shrubland,335390.0,335388.5
+SSP5_RCP85,2045,Central,3,Grassland and pasture,39976.0,39974.25
+SSP5_RCP85,2045,Central,4,Barren,0.0,0.0
+SSP5_RCP85,2045,Central,5,Cropland,3528227.0,3528216.75
+SSP5_RCP85,2045,Central,6,Categorical urban,56602.0,56597.25
+SSP5_RCP85,2045,Central,7,Permanent snow and ice,0.0,0.0
+SSP5_RCP85,2045,Eastern,1,Water,843088.0,842915.5
+SSP5_RCP85,2045,Eastern,2,Forest and shrubland,382874.0,382903.0
+SSP5_RCP85,2045,Eastern,3,Grassland and pasture,32234.0,32221.75
+SSP5_RCP85,2045,Eastern,4,Barren,0.0,0.0
+SSP5_RCP85,2045,Eastern,5,Cropland,2549135.0,2549147.75
+SSP5_RCP85,2045,Eastern,6,Categorical urban,6579.0,6580.25
+SSP5_RCP85,2045,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP5_RCP85,2045,Northern,1,Water,170066.0,170035.75
+SSP5_RCP85,2045,Northern,2,Forest and shrubland,5236166.0,5236073.25
+SSP5_RCP85,2045,Northern,3,Grassland and pasture,94284.0,94301.0
+SSP5_RCP85,2045,Northern,4,Barren,0.0,0.0
+SSP5_RCP85,2045,Northern,5,Cropland,3049118.0,3049169.0
+SSP5_RCP85,2045,Northern,6,Categorical urban,3600.0,3600.0
+SSP5_RCP85,2045,Northern,7,Permanent snow and ice,0.0,0.0
+SSP5_RCP85,2045,Western,1,Water,444132.0,444181.75
+SSP5_RCP85,2045,Western,2,Forest and shrubland,471038.0,471047.5
+SSP5_RCP85,2045,Western,3,Grassland and pasture,110637.0,110637.75
+SSP5_RCP85,2045,Western,4,Barren,0.0,0.0
+SSP5_RCP85,2045,Western,5,Cropland,4492281.0,4492212.0
+SSP5_RCP85,2045,Western,6,Categorical urban,3100.0,3099.75
+SSP5_RCP85,2045,Western,7,Permanent snow and ice,0.0,0.0
+SSP5_RCP85,2050,Central,1,Water,2305330.0,2305274.5
+SSP5_RCP85,2050,Central,2,Forest and shrubland,256803.0,256812.75
+SSP5_RCP85,2050,Central,3,Grassland and pasture,27932.0,27931.25
+SSP5_RCP85,2050,Central,4,Barren,0.0,0.0
+SSP5_RCP85,2050,Central,5,Cropland,3617855.0,3617833.0
+SSP5_RCP85,2050,Central,6,Categorical urban,57605.0,57599.75
+SSP5_RCP85,2050,Central,7,Permanent snow and ice,0.0,0.0
+SSP5_RCP85,2050,Eastern,1,Water,843088.0,842915.5
+SSP5_RCP85,2050,Eastern,2,Forest and shrubland,344373.0,344407.25
+SSP5_RCP85,2050,Eastern,3,Grassland and pasture,16905.0,16891.5
+SSP5_RCP85,2050,Eastern,4,Barren,0.0,0.0
+SSP5_RCP85,2050,Eastern,5,Cropland,2602670.0,2602678.25
+SSP5_RCP85,2050,Eastern,6,Categorical urban,6874.0,6875.75
+SSP5_RCP85,2050,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP5_RCP85,2050,Northern,1,Water,170066.0,170035.75
+SSP5_RCP85,2050,Northern,2,Forest and shrubland,5132363.0,5132269.0
+SSP5_RCP85,2050,Northern,3,Grassland and pasture,73420.0,73436.25
+SSP5_RCP85,2050,Northern,4,Barren,0.0,0.0
+SSP5_RCP85,2050,Northern,5,Cropland,3173585.0,3173638.0
+SSP5_RCP85,2050,Northern,6,Categorical urban,3800.0,3800.0
+SSP5_RCP85,2050,Northern,7,Permanent snow and ice,0.0,0.0
+SSP5_RCP85,2050,Western,1,Water,444132.0,444181.75
+SSP5_RCP85,2050,Western,2,Forest and shrubland,397203.0,397210.75
+SSP5_RCP85,2050,Western,3,Grassland and pasture,71823.0,71826.0
+SSP5_RCP85,2050,Western,4,Barren,0.0,0.0
+SSP5_RCP85,2050,Western,5,Cropland,4604730.0,4604660.5
+SSP5_RCP85,2050,Western,6,Categorical urban,3300.0,3299.75
+SSP5_RCP85,2050,Western,7,Permanent snow and ice,0.0,0.0
+SSP5_RCP85,2055,Central,1,Water,2305330.0,2305274.5
+SSP5_RCP85,2055,Central,2,Forest and shrubland,226423.0,226432.25
+SSP5_RCP85,2055,Central,3,Grassland and pasture,23032.0,23031.25
+SSP5_RCP85,2055,Central,4,Barren,0.0,0.0
+SSP5_RCP85,2055,Central,5,Cropland,3651235.0,3651213.5
+SSP5_RCP85,2055,Central,6,Categorical urban,59505.0,59499.75
+SSP5_RCP85,2055,Central,7,Permanent snow and ice,0.0,0.0
+SSP5_RCP85,2055,Eastern,1,Water,843088.0,842915.5
+SSP5_RCP85,2055,Eastern,2,Forest and shrubland,327104.0,327140.25
+SSP5_RCP85,2055,Eastern,3,Grassland and pasture,10305.0,10291.5
+SSP5_RCP85,2055,Eastern,4,Barren,0.0,0.0
+SSP5_RCP85,2055,Eastern,5,Cropland,2626339.0,2626345.25
+SSP5_RCP85,2055,Eastern,6,Categorical urban,7074.0,7075.75
+SSP5_RCP85,2055,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP5_RCP85,2055,Northern,1,Water,170066.0,170035.75
+SSP5_RCP85,2055,Northern,2,Forest and shrubland,5096792.0,5096691.0
+SSP5_RCP85,2055,Northern,3,Grassland and pasture,55193.0,55208.75
+SSP5_RCP85,2055,Northern,4,Barren,0.0,0.0
+SSP5_RCP85,2055,Northern,5,Cropland,3227283.0,3227343.5
+SSP5_RCP85,2055,Northern,6,Categorical urban,3900.0,3900.0
+SSP5_RCP85,2055,Northern,7,Permanent snow and ice,0.0,0.0
+SSP5_RCP85,2055,Western,1,Water,444132.0,444181.75
+SSP5_RCP85,2055,Western,2,Forest and shrubland,370370.0,370377.0
+SSP5_RCP85,2055,Western,3,Grassland and pasture,55169.0,55174.0
+SSP5_RCP85,2055,Western,4,Barren,0.0,0.0
+SSP5_RCP85,2055,Western,5,Cropland,4648117.0,4648046.25
+SSP5_RCP85,2055,Western,6,Categorical urban,3400.0,3399.75
+SSP5_RCP85,2055,Western,7,Permanent snow and ice,0.0,0.0
+SSP5_RCP85,2060,Central,1,Water,2305330.0,2305274.5
+SSP5_RCP85,2060,Central,2,Forest and shrubland,196347.0,196354.75
+SSP5_RCP85,2060,Central,3,Grassland and pasture,17702.0,17701.25
+SSP5_RCP85,2060,Central,4,Barren,0.0,0.0
+SSP5_RCP85,2060,Central,5,Cropland,3685641.0,3685621.0
+SSP5_RCP85,2060,Central,6,Categorical urban,60505.0,60499.75
+SSP5_RCP85,2060,Central,7,Permanent snow and ice,0.0,0.0
+SSP5_RCP85,2060,Eastern,1,Water,843088.0,842915.5
+SSP5_RCP85,2060,Eastern,2,Forest and shrubland,312805.0,312846.25
+SSP5_RCP85,2060,Eastern,3,Grassland and pasture,6150.0,6140.0
+SSP5_RCP85,2060,Eastern,4,Barren,0.0,0.0
+SSP5_RCP85,2060,Eastern,5,Cropland,2644545.0,2644542.5
+SSP5_RCP85,2060,Eastern,6,Categorical urban,7322.0,7324.0
+SSP5_RCP85,2060,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP5_RCP85,2060,Northern,1,Water,170066.0,170035.75
+SSP5_RCP85,2060,Northern,2,Forest and shrubland,5053092.0,5052988.25
+SSP5_RCP85,2060,Northern,3,Grassland and pasture,41643.0,41655.0
+SSP5_RCP85,2060,Northern,4,Barren,0.0,0.0
+SSP5_RCP85,2060,Northern,5,Cropland,3284533.0,3284600.0
+SSP5_RCP85,2060,Northern,6,Categorical urban,3900.0,3900.0
+SSP5_RCP85,2060,Northern,7,Permanent snow and ice,0.0,0.0
+SSP5_RCP85,2060,Western,1,Water,444132.0,444181.75
+SSP5_RCP85,2060,Western,2,Forest and shrubland,347969.0,347975.5
+SSP5_RCP85,2060,Western,3,Grassland and pasture,41022.0,41025.5
+SSP5_RCP85,2060,Western,4,Barren,0.0,0.0
+SSP5_RCP85,2060,Western,5,Cropland,4684565.0,4684496.25
+SSP5_RCP85,2060,Western,6,Categorical urban,3500.0,3499.75
+SSP5_RCP85,2060,Western,7,Permanent snow and ice,0.0,0.0
+SSP5_RCP85,2065,Central,1,Water,2305330.0,2305274.5
+SSP5_RCP85,2065,Central,2,Forest and shrubland,185321.0,185327.75
+SSP5_RCP85,2065,Central,3,Grassland and pasture,15802.0,15801.25
+SSP5_RCP85,2065,Central,4,Barren,0.0,0.0
+SSP5_RCP85,2065,Central,5,Cropland,3698167.0,3698148.0
+SSP5_RCP85,2065,Central,6,Categorical urban,60905.0,60899.75
+SSP5_RCP85,2065,Central,7,Permanent snow and ice,0.0,0.0
+SSP5_RCP85,2065,Eastern,1,Water,843088.0,842915.5
+SSP5_RCP85,2065,Eastern,2,Forest and shrubland,308537.0,308578.25
+SSP5_RCP85,2065,Eastern,3,Grassland and pasture,5000.0,4990.0
+SSP5_RCP85,2065,Eastern,4,Barren,0.0,0.0
+SSP5_RCP85,2065,Eastern,5,Cropland,2649463.0,2649460.5
+SSP5_RCP85,2065,Eastern,6,Categorical urban,7822.0,7824.0
+SSP5_RCP85,2065,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP5_RCP85,2065,Northern,1,Water,170066.0,170035.75
+SSP5_RCP85,2065,Northern,2,Forest and shrubland,5046970.0,5046869.0
+SSP5_RCP85,2065,Northern,3,Grassland and pasture,33494.0,33505.75
+SSP5_RCP85,2065,Northern,4,Barren,0.0,0.0
+SSP5_RCP85,2065,Northern,5,Cropland,3298604.0,3298668.5
+SSP5_RCP85,2065,Northern,6,Categorical urban,4100.0,4100.0
+SSP5_RCP85,2065,Northern,7,Permanent snow and ice,0.0,0.0
+SSP5_RCP85,2065,Western,1,Water,444132.0,444181.75
+SSP5_RCP85,2065,Western,2,Forest and shrubland,341558.0,341565.75
+SSP5_RCP85,2065,Western,3,Grassland and pasture,35524.0,35526.25
+SSP5_RCP85,2065,Western,4,Barren,0.0,0.0
+SSP5_RCP85,2065,Western,5,Cropland,4696474.0,4696405.25
+SSP5_RCP85,2065,Western,6,Categorical urban,3500.0,3499.75
+SSP5_RCP85,2065,Western,7,Permanent snow and ice,0.0,0.0
+SSP5_RCP85,2070,Central,1,Water,2305330.0,2305274.5
+SSP5_RCP85,2070,Central,2,Forest and shrubland,175698.0,175699.0
+SSP5_RCP85,2070,Central,3,Grassland and pasture,12972.0,12976.25
+SSP5_RCP85,2070,Central,4,Barren,0.0,0.0
+SSP5_RCP85,2070,Central,5,Cropland,3709520.0,3709501.75
+SSP5_RCP85,2070,Central,6,Categorical urban,62005.0,61999.75
+SSP5_RCP85,2070,Central,7,Permanent snow and ice,0.0,0.0
+SSP5_RCP85,2070,Eastern,1,Water,843088.0,842915.5
+SSP5_RCP85,2070,Eastern,2,Forest and shrubland,304007.0,304044.75
+SSP5_RCP85,2070,Eastern,3,Grassland and pasture,3580.0,3570.0
+SSP5_RCP85,2070,Eastern,4,Barren,0.0,0.0
+SSP5_RCP85,2070,Eastern,5,Cropland,2655213.0,2655214.0
+SSP5_RCP85,2070,Eastern,6,Categorical urban,8022.0,8024.0
+SSP5_RCP85,2070,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP5_RCP85,2070,Northern,1,Water,170066.0,170035.75
+SSP5_RCP85,2070,Northern,2,Forest and shrubland,5036729.0,5036632.5
+SSP5_RCP85,2070,Northern,3,Grassland and pasture,25620.0,25629.0
+SSP5_RCP85,2070,Northern,4,Barren,0.0,0.0
+SSP5_RCP85,2070,Northern,5,Cropland,3316619.0,3316681.75
+SSP5_RCP85,2070,Northern,6,Categorical urban,4200.0,4200.0
+SSP5_RCP85,2070,Northern,7,Permanent snow and ice,0.0,0.0
+SSP5_RCP85,2070,Western,1,Water,444132.0,444181.75
+SSP5_RCP85,2070,Western,2,Forest and shrubland,337995.0,338003.25
+SSP5_RCP85,2070,Western,3,Grassland and pasture,31348.0,31349.5
+SSP5_RCP85,2070,Western,4,Barren,0.0,0.0
+SSP5_RCP85,2070,Western,5,Cropland,4704213.0,4704144.5
+SSP5_RCP85,2070,Western,6,Categorical urban,3500.0,3499.75
+SSP5_RCP85,2070,Western,7,Permanent snow and ice,0.0,0.0
+SSP5_RCP85,2075,Central,1,Water,2305330.0,2305274.5
+SSP5_RCP85,2075,Central,2,Forest and shrubland,173314.0,173316.5
+SSP5_RCP85,2075,Central,3,Grassland and pasture,11572.0,11576.25
+SSP5_RCP85,2075,Central,4,Barren,0.0,0.0
+SSP5_RCP85,2075,Central,5,Cropland,3711604.0,3711584.25
+SSP5_RCP85,2075,Central,6,Categorical urban,63705.0,63699.75
+SSP5_RCP85,2075,Central,7,Permanent snow and ice,0.0,0.0
+SSP5_RCP85,2075,Eastern,1,Water,843088.0,842915.5
+SSP5_RCP85,2075,Eastern,2,Forest and shrubland,306077.0,306104.25
+SSP5_RCP85,2075,Eastern,3,Grassland and pasture,2410.0,2410.0
+SSP5_RCP85,2075,Eastern,4,Barren,0.0,0.0
+SSP5_RCP85,2075,Eastern,5,Cropland,2653913.0,2653914.5
+SSP5_RCP85,2075,Eastern,6,Categorical urban,8422.0,8424.0
+SSP5_RCP85,2075,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP5_RCP85,2075,Northern,1,Water,170066.0,170035.75
+SSP5_RCP85,2075,Northern,2,Forest and shrubland,5052247.0,5052157.25
+SSP5_RCP85,2075,Northern,3,Grassland and pasture,17690.0,17689.0
+SSP5_RCP85,2075,Northern,4,Barren,0.0,0.0
+SSP5_RCP85,2075,Northern,5,Cropland,3308931.0,3308997.0
+SSP5_RCP85,2075,Northern,6,Categorical urban,4300.0,4300.0
+SSP5_RCP85,2075,Northern,7,Permanent snow and ice,0.0,0.0
+SSP5_RCP85,2075,Western,1,Water,444132.0,444181.75
+SSP5_RCP85,2075,Western,2,Forest and shrubland,338826.0,338834.75
+SSP5_RCP85,2075,Western,3,Grassland and pasture,28848.0,28849.5
+SSP5_RCP85,2075,Western,4,Barren,0.0,0.0
+SSP5_RCP85,2075,Western,5,Cropland,4705482.0,4705413.0
+SSP5_RCP85,2075,Western,6,Categorical urban,3900.0,3899.75
+SSP5_RCP85,2075,Western,7,Permanent snow and ice,0.0,0.0
+SSP5_RCP85,2080,Central,1,Water,2305330.0,2305274.5
+SSP5_RCP85,2080,Central,2,Forest and shrubland,170206.0,170211.75
+SSP5_RCP85,2080,Central,3,Grassland and pasture,9680.0,9679.75
+SSP5_RCP85,2080,Central,4,Barren,0.0,0.0
+SSP5_RCP85,2080,Central,5,Cropland,3715404.0,3715385.5
+SSP5_RCP85,2080,Central,6,Categorical urban,64905.0,64899.75
+SSP5_RCP85,2080,Central,7,Permanent snow and ice,0.0,0.0
+SSP5_RCP85,2080,Eastern,1,Water,843088.0,842915.5
+SSP5_RCP85,2080,Eastern,2,Forest and shrubland,307547.0,307574.25
+SSP5_RCP85,2080,Eastern,3,Grassland and pasture,920.0,920.0
+SSP5_RCP85,2080,Eastern,4,Barren,0.0,0.0
+SSP5_RCP85,2080,Eastern,5,Cropland,2653333.0,2653334.5
+SSP5_RCP85,2080,Eastern,6,Categorical urban,9022.0,9024.0
+SSP5_RCP85,2080,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP5_RCP85,2080,Northern,1,Water,170066.0,170035.75
+SSP5_RCP85,2080,Northern,2,Forest and shrubland,5071530.0,5071437.0
+SSP5_RCP85,2080,Northern,3,Grassland and pasture,11082.0,11083.0
+SSP5_RCP85,2080,Northern,4,Barren,0.0,0.0
+SSP5_RCP85,2080,Northern,5,Cropland,3296156.0,3296223.25
+SSP5_RCP85,2080,Northern,6,Categorical urban,4400.0,4400.0
+SSP5_RCP85,2080,Northern,7,Permanent snow and ice,0.0,0.0
+SSP5_RCP85,2080,Western,1,Water,444132.0,444181.75
+SSP5_RCP85,2080,Western,2,Forest and shrubland,340526.0,340534.25
+SSP5_RCP85,2080,Western,3,Grassland and pasture,26548.0,26549.5
+SSP5_RCP85,2080,Western,4,Barren,0.0,0.0
+SSP5_RCP85,2080,Western,5,Cropland,4705982.0,4705913.5
+SSP5_RCP85,2080,Western,6,Categorical urban,4000.0,3999.75
+SSP5_RCP85,2080,Western,7,Permanent snow and ice,0.0,0.0
+SSP5_RCP85,2085,Central,1,Water,2305330.0,2305274.5
+SSP5_RCP85,2085,Central,2,Forest and shrubland,169900.0,169906.0
+SSP5_RCP85,2085,Central,3,Grassland and pasture,9500.0,9503.75
+SSP5_RCP85,2085,Central,4,Barren,0.0,0.0
+SSP5_RCP85,2085,Central,5,Cropland,3714990.0,3714967.25
+SSP5_RCP85,2085,Central,6,Categorical urban,65805.0,65799.75
+SSP5_RCP85,2085,Central,7,Permanent snow and ice,0.0,0.0
+SSP5_RCP85,2085,Eastern,1,Water,843088.0,842915.5
+SSP5_RCP85,2085,Eastern,2,Forest and shrubland,307347.0,307374.25
+SSP5_RCP85,2085,Eastern,3,Grassland and pasture,720.0,720.0
+SSP5_RCP85,2085,Eastern,4,Barren,0.0,0.0
+SSP5_RCP85,2085,Eastern,5,Cropland,2653733.0,2653734.5
+SSP5_RCP85,2085,Eastern,6,Categorical urban,9022.0,9024.0
+SSP5_RCP85,2085,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP5_RCP85,2085,Northern,1,Water,170066.0,170035.75
+SSP5_RCP85,2085,Northern,2,Forest and shrubland,5073430.0,5073337.0
+SSP5_RCP85,2085,Northern,3,Grassland and pasture,10682.0,10683.0
+SSP5_RCP85,2085,Northern,4,Barren,0.0,0.0
+SSP5_RCP85,2085,Northern,5,Cropland,3294556.0,3294623.25
+SSP5_RCP85,2085,Northern,6,Categorical urban,4500.0,4500.0
+SSP5_RCP85,2085,Northern,7,Permanent snow and ice,0.0,0.0
+SSP5_RCP85,2085,Western,1,Water,444132.0,444181.75
+SSP5_RCP85,2085,Western,2,Forest and shrubland,340232.0,340240.0
+SSP5_RCP85,2085,Western,3,Grassland and pasture,26697.0,26698.75
+SSP5_RCP85,2085,Western,4,Barren,0.0,0.0
+SSP5_RCP85,2085,Western,5,Cropland,4706027.0,4705958.5
+SSP5_RCP85,2085,Western,6,Categorical urban,4100.0,4099.75
+SSP5_RCP85,2085,Western,7,Permanent snow and ice,0.0,0.0
+SSP5_RCP85,2090,Central,1,Water,2305330.0,2305274.5
+SSP5_RCP85,2090,Central,2,Forest and shrubland,169800.0,169806.0
+SSP5_RCP85,2090,Central,3,Grassland and pasture,9900.0,9903.75
+SSP5_RCP85,2090,Central,4,Barren,0.0,0.0
+SSP5_RCP85,2090,Central,5,Cropland,3713790.0,3713767.25
+SSP5_RCP85,2090,Central,6,Categorical urban,66705.0,66699.75
+SSP5_RCP85,2090,Central,7,Permanent snow and ice,0.0,0.0
+SSP5_RCP85,2090,Eastern,1,Water,843088.0,842915.5
+SSP5_RCP85,2090,Eastern,2,Forest and shrubland,307347.0,307374.25
+SSP5_RCP85,2090,Eastern,3,Grassland and pasture,600.0,600.0
+SSP5_RCP85,2090,Eastern,4,Barren,0.0,0.0
+SSP5_RCP85,2090,Eastern,5,Cropland,2653753.0,2653754.5
+SSP5_RCP85,2090,Eastern,6,Categorical urban,9122.0,9124.0
+SSP5_RCP85,2090,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP5_RCP85,2090,Northern,1,Water,170066.0,170035.75
+SSP5_RCP85,2090,Northern,2,Forest and shrubland,5074030.0,5073937.0
+SSP5_RCP85,2090,Northern,3,Grassland and pasture,10102.0,10103.0
+SSP5_RCP85,2090,Northern,4,Barren,0.0,0.0
+SSP5_RCP85,2090,Northern,5,Cropland,3294436.0,3294503.25
+SSP5_RCP85,2090,Northern,6,Categorical urban,4600.0,4600.0
+SSP5_RCP85,2090,Northern,7,Permanent snow and ice,0.0,0.0
+SSP5_RCP85,2090,Western,1,Water,444132.0,444181.75
+SSP5_RCP85,2090,Western,2,Forest and shrubland,339732.0,339740.0
+SSP5_RCP85,2090,Western,3,Grassland and pasture,28897.0,28898.75
+SSP5_RCP85,2090,Western,4,Barren,0.0,0.0
+SSP5_RCP85,2090,Western,5,Cropland,4704227.0,4704158.5
+SSP5_RCP85,2090,Western,6,Categorical urban,4200.0,4199.75
+SSP5_RCP85,2090,Western,7,Permanent snow and ice,0.0,0.0
+SSP5_RCP85,2095,Central,1,Water,2305330.0,2305274.5
+SSP5_RCP85,2095,Central,2,Forest and shrubland,169900.0,169906.0
+SSP5_RCP85,2095,Central,3,Grassland and pasture,9900.0,9903.75
+SSP5_RCP85,2095,Central,4,Barren,0.0,0.0
+SSP5_RCP85,2095,Central,5,Cropland,3713690.0,3713667.25
+SSP5_RCP85,2095,Central,6,Categorical urban,66705.0,66699.75
+SSP5_RCP85,2095,Central,7,Permanent snow and ice,0.0,0.0
+SSP5_RCP85,2095,Eastern,1,Water,843088.0,842915.5
+SSP5_RCP85,2095,Eastern,2,Forest and shrubland,307347.0,307374.25
+SSP5_RCP85,2095,Eastern,3,Grassland and pasture,600.0,600.0
+SSP5_RCP85,2095,Eastern,4,Barren,0.0,0.0
+SSP5_RCP85,2095,Eastern,5,Cropland,2653753.0,2653754.5
+SSP5_RCP85,2095,Eastern,6,Categorical urban,9122.0,9124.0
+SSP5_RCP85,2095,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP5_RCP85,2095,Northern,1,Water,170066.0,170035.75
+SSP5_RCP85,2095,Northern,2,Forest and shrubland,5074030.0,5073937.0
+SSP5_RCP85,2095,Northern,3,Grassland and pasture,10102.0,10103.0
+SSP5_RCP85,2095,Northern,4,Barren,0.0,0.0
+SSP5_RCP85,2095,Northern,5,Cropland,3294436.0,3294503.25
+SSP5_RCP85,2095,Northern,6,Categorical urban,4600.0,4600.0
+SSP5_RCP85,2095,Northern,7,Permanent snow and ice,0.0,0.0
+SSP5_RCP85,2095,Western,1,Water,444132.0,444181.75
+SSP5_RCP85,2095,Western,2,Forest and shrubland,339732.0,339740.0
+SSP5_RCP85,2095,Western,3,Grassland and pasture,28897.0,28898.75
+SSP5_RCP85,2095,Western,4,Barren,0.0,0.0
+SSP5_RCP85,2095,Western,5,Cropland,4704227.0,4704158.5
+SSP5_RCP85,2095,Western,6,Categorical urban,4200.0,4199.75
+SSP5_RCP85,2095,Western,7,Permanent snow and ice,0.0,0.0
+SSP5_RCP85,2100,Central,1,Water,2305330.0,2305274.5
+SSP5_RCP85,2100,Central,2,Forest and shrubland,169900.0,169906.0
+SSP5_RCP85,2100,Central,3,Grassland and pasture,9900.0,9903.75
+SSP5_RCP85,2100,Central,4,Barren,0.0,0.0
+SSP5_RCP85,2100,Central,5,Cropland,3713690.0,3713667.25
+SSP5_RCP85,2100,Central,6,Categorical urban,66705.0,66699.75
+SSP5_RCP85,2100,Central,7,Permanent snow and ice,0.0,0.0
+SSP5_RCP85,2100,Eastern,1,Water,843088.0,842915.5
+SSP5_RCP85,2100,Eastern,2,Forest and shrubland,307347.0,307374.25
+SSP5_RCP85,2100,Eastern,3,Grassland and pasture,600.0,600.0
+SSP5_RCP85,2100,Eastern,4,Barren,0.0,0.0
+SSP5_RCP85,2100,Eastern,5,Cropland,2653753.0,2653754.5
+SSP5_RCP85,2100,Eastern,6,Categorical urban,9122.0,9124.0
+SSP5_RCP85,2100,Eastern,7,Permanent snow and ice,0.0,0.0
+SSP5_RCP85,2100,Northern,1,Water,170066.0,170035.75
+SSP5_RCP85,2100,Northern,2,Forest and shrubland,5074030.0,5073937.0
+SSP5_RCP85,2100,Northern,3,Grassland and pasture,10102.0,10103.0
+SSP5_RCP85,2100,Northern,4,Barren,0.0,0.0
+SSP5_RCP85,2100,Northern,5,Cropland,3294436.0,3294503.25
+SSP5_RCP85,2100,Northern,6,Categorical urban,4600.0,4600.0
+SSP5_RCP85,2100,Northern,7,Permanent snow and ice,0.0,0.0
+SSP5_RCP85,2100,Western,1,Water,444132.0,444181.75
+SSP5_RCP85,2100,Western,2,Forest and shrubland,339832.0,339840.0
+SSP5_RCP85,2100,Western,3,Grassland and pasture,28897.0,28898.75
+SSP5_RCP85,2100,Western,4,Barren,0.0,0.0
+SSP5_RCP85,2100,Western,5,Cropland,4704127.0,4704058.5
+SSP5_RCP85,2100,Western,6,Categorical urban,4200.0,4199.75
+SSP5_RCP85,2100,Western,7,Permanent snow and ice,0.0,0.0

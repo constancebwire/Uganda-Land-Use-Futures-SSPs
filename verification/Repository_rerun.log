@@ -1,0 +1,1 @@
+Fresh aggregate rerun from packaged CSV inputs: 18 output tables matched canonical data within relative tolerance 1e-12 and absolute tolerance 1e-8. Independent 6,804 stock differences and 13,608 matrix marginal checks returned zero residual. Raw external input archives not distributed; source-level verification logs included.

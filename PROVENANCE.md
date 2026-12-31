@@ -1,0 +1,5 @@
+# Research provenance
+
+This version uses published Chen (2022) and Gao–Pesaresi (2021) products, fixed UBOS 2024 census geometry, GLWD v2 and official historical reference accounts. The author did the analysis and manuscript drafting icluding geospatial computation, verification.
+
+The new configuration differs from the earlier repository version 1.0.1 (DOI 10.5281/zenodo.25840533). This package is the proposed first release (v1.0.0) of Uganda-Land-Use-Futures-SSPs, not yet published. The final manuscript review changed the presentation and author information but not the numerical data, figures or analysis code. Data files are aggregate statistical outputs from the cited source products, not new field observations. Source definitions and historical baseline differences are preserved; no projected numbers are interpolated or altered to remove invariant values. See verification/ for original source hashes and numeric QA. Source raster windows and intermediate arrays are deliberately excluded to respect third-party terms.
